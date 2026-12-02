@@ -1,0 +1,9 @@
+{
+  "name": "agenda-oliteinfo",
+  "private": true,
+  "type": "module",
+  "description": "Agenda automática de Olite y su merindad, con reel semanal para Instagram",
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

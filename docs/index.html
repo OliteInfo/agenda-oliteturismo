@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agenda Olite</title>
+<meta name="description" content="Qué hacer en Olite y la Zona Media de Navarra: fiestas, teatro, música, vino, visitas y planes con niños.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#ECE9E4; --surface:#FAF9F7; --ink:#1D2025; --muted:#5C6068; --line:#D3CEC6;
+  --wine:#6E1F35; --on-wine:#FFFFFF; --note:#E2DDD5; --mark:#F4E3A1;
+  --c-fiestas:#B3261E; --c-teatro:#74398F; --c-musica:#1E5C87; --c-vino:#6E1F35; --c-naturaleza:#2F6B45;
+  --c-visitas:#86662A; --c-cultura:#2B6B66; --c-infantil:#BC5317; --c-deporte:#3C6FA0; --c-vida:#555B66;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#16171A; --surface:#202227; --ink:#ECEAE6; --muted:#A4A7AE; --line:#363940;
+    --wine:#E08BA0; --on-wine:#2A0A14; --note:#2A2C31; --mark:#5A4B16;
+    --c-fiestas:#F08A82; --c-teatro:#C79BE0; --c-musica:#83B9E3; --c-vino:#E08BA0; --c-naturaleza:#8FCFA5;
+    --c-visitas:#D9B871; --c-cultura:#7FCBC4; --c-infantil:#F2A06D; --c-deporte:#9DC3EA; --c-vida:#B4B9C2;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#16171A; --surface:#202227; --ink:#ECEAE6; --muted:#A4A7AE; --line:#363940;
+  --wine:#E08BA0; --on-wine:#2A0A14; --note:#2A2C31; --mark:#5A4B16;
+  --c-fiestas:#F08A82; --c-teatro:#C79BE0; --c-musica:#83B9E3; --c-vino:#E08BA0; --c-naturaleza:#8FCFA5;
+  --c-visitas:#D9B871; --c-cultura:#7FCBC4; --c-infantil:#F2A06D; --c-deporte:#9DC3EA; --c-vida:#B4B9C2;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  font-size:17px; line-height:1.45; -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px 60px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--wine);outline-offset:2px;border-radius:4px}
+a{color:var(--wine)}
+[hidden]{display:none !important}
+
+.brandbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
+.brand img{height:42px;width:auto;display:block;border-radius:6px;background:#fff}
+.brand .wordmark{font-family:"Alegreya",Georgia,serif;font-weight:700;font-size:1.35rem}
+.brandnav{display:flex;gap:16px;font-size:.93rem}
+.brandnav a{color:var(--ink);text-decoration:none}
+.brandnav a:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:560px){.brandnav .opt-link{display:none}}
+header.top{padding:24px 0 8px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+h1{font-family:"Alegreya", Georgia, serif;font-weight:700;font-size:clamp(2.1rem,7vw,2.8rem);line-height:1;margin:0;letter-spacing:-.01em}
+h1 small{display:block;font-size:.42em;font-weight:500;font-style:italic;color:var(--muted);margin-top:6px;letter-spacing:0}
+.today{color:var(--muted);margin:8px 0 0;font-size:1rem}
+.btn-propose{flex:none;border:0;background:var(--wine);color:var(--on-wine);padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.note{background:var(--note);border-radius:10px;padding:10px 14px;font-size:.92rem;color:var(--muted);margin:16px 0 4px}
+
+.controls{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;margin:0 -20px;padding:12px 20px 10px;border-bottom:1px solid var(--line)}
+.where{display:flex;gap:8px;margin-bottom:10px}
+.where select{flex:1;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:9px 12px;font-weight:700}
+.near{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:9px 12px;cursor:pointer;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.near[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.near svg{width:18px;height:18px}
+.near-msg{font-size:.9rem;color:var(--muted);margin:-4px 0 10px}
+.when{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px}
+.when button{flex:1;border:0;background:none;padding:8px 4px;border-radius:9px;cursor:pointer;font-weight:500;font-size:.95rem;color:var(--muted)}
+.when button[aria-pressed="true"]{background:var(--ink);color:var(--bg);font-weight:700}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;cursor:pointer;font-size:.93rem;white-space:nowrap}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed="true"]{background:var(--c, var(--ink));border-color:var(--c, var(--ink));color:var(--surface)}
+.chip[aria-pressed="true"] .dot{background:var(--surface)}
+
+.day{display:grid;grid-template-columns:64px 1fr;gap:0 14px;padding:22px 0 6px;border-bottom:1px solid var(--line)}
+.day-num{font-family:"Alegreya", Georgia, serif;font-style:italic;font-weight:700;color:var(--wine);font-size:3.1rem;line-height:.9;text-align:right;font-variant-numeric:lining-nums}
+.day-label{font-size:.9rem;color:var(--muted);text-align:right;margin-top:6px;line-height:1.2}
+.day-label strong{display:block;color:var(--ink);font-weight:700}
+.events{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:2px 0 16px}
+.ev + .ev{border-top:1px dashed var(--line);padding-top:14px}
+.ev-open{all:unset;cursor:pointer;display:block;grid-column:1}
+.ev-open:focus-visible{outline:2px solid var(--wine);outline-offset:4px;border-radius:4px}
+.ev-time{font-weight:700;font-variant-numeric:tabular-nums;font-size:.95rem}
+.ev-title{font-family:"Alegreya", Georgia, serif;font-weight:700;font-size:1.25rem;line-height:1.2;margin:1px 0 3px}
+.ev-place{color:var(--muted);font-size:.95rem}
+.ev-place b{color:var(--ink);font-weight:700}
+.ev-until{color:var(--muted);font-size:.9rem;font-style:italic}
+.tags{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--c);font-weight:700}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.fav{grid-column:2;grid-row:1;align-self:start;border:0;background:none;cursor:pointer;padding:6px;border-radius:50%;color:var(--muted);line-height:0}
+.fav svg{width:22px;height:22px}
+.fav[aria-pressed="true"]{color:var(--wine)}
+.fav[aria-pressed="true"] path{fill:currentColor}
+
+.empty{padding:48px 8px;text-align:center;color:var(--muted)}
+.empty strong{display:block;font-family:"Alegreya",Georgia,serif;font-size:1.3rem;color:var(--ink);margin-bottom:6px}
+.empty button{margin-top:14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;cursor:pointer}
+
+footer{color:var(--muted);font-size:.9rem;padding:30px 0 0}
+footer p{margin:0 0 12px;max-width:60ch}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot-links a,.foot-links button{color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}
+
+/* Páginas legales */
+.page{padding:28px 0 20px;max-width:62ch}
+.page h1{font-size:2.1rem;margin-bottom:6px}
+.page h2{font-family:"Alegreya",Georgia,serif;font-size:1.35rem;margin:28px 0 6px}
+.page h3{font-size:1.02rem;margin:18px 0 4px}
+.page p,.page li{line-height:1.55}
+.page .updated{color:var(--muted);font-size:.92rem}
+.back{display:inline-block;margin-bottom:14px;font-weight:700;text-decoration:none}
+.ph{background:var(--mark);border-radius:4px;padding:0 4px}
+.src-list{padding-left:20px}
+.src-list li{margin-bottom:8px}
+
+/* Diálogos */
+dialog{border:0;padding:0;background:var(--surface);color:var(--ink);width:min(560px,100%);max-height:88vh;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,10,12,.5)}
+@media (max-width:600px){
+  dialog{margin:auto 0 0;max-width:100%;border-radius:18px 18px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}
+}
+.sheet{padding:22px 22px 26px;overflow:auto;max-height:88vh}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sheet h2{font-family:"Alegreya",Georgia,serif;font-size:1.65rem;line-height:1.15;margin:0}
+.close{border:0;background:var(--note);border-radius:50%;width:36px;height:36px;flex:none;cursor:pointer;font-size:1.2rem;line-height:1}
+.facts{margin:16px 0;display:grid;gap:10px}
+.fact{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start}
+.fact svg{width:20px;height:20px;color:var(--muted);margin-top:2px}
+.desc{margin:0 0 14px;max-width:60ch}
+.source{font-size:.9rem;color:var(--muted);margin:0 0 18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 16px;cursor:pointer;font-weight:700;text-decoration:none;color:var(--ink);font-size:.95rem}
+.act.primary{background:var(--wine);border-color:var(--wine);color:var(--on-wine)}
+
+form.propose{display:grid;gap:14px;margin-top:16px}
+label{display:grid;gap:5px;font-weight:700;font-size:.93rem}
+label span.opt{font-weight:400;color:var(--muted)}
+input,select,textarea{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;font-weight:400;width:100%;font-size:1rem}
+textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-weight:400}
+.check input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--wine)}
+.help{color:var(--muted);font-size:.92rem;margin:6px 0 0}
+.done p{margin:10px 0 18px;max-width:52ch}
+ol.install{padding-left:22px}
+ol.install li{margin-bottom:6px}
+
+/* Cookies */
+.consent{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(0,0,0,.12);padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px))}
+.consent-in{max-width:680px;margin:0 auto}
+.consent p{margin:0 0 12px;font-size:.95rem}
+.consent .actions .act{flex:1;text-align:center;min-width:120px}
+.consent .more{display:inline-block;margin-top:10px;font-size:.92rem;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--ink)}
+.opt-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.opt-row p{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
+.switch{position:relative;width:48px;height:28px;flex:none}
+.switch input{opacity:0;position:absolute;inset:0;margin:0;cursor:pointer;z-index:1}
+.switch span{position:absolute;inset:0;border-radius:999px;background:var(--line);transition:background .15s}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--surface);transition:transform .15s}
+.switch input:checked + span{background:var(--wine)}
+.switch input:checked + span::after{transform:translateX(20px)}
+.switch input:disabled + span{opacity:.6}
+.switch input:focus-visible + span{outline:2px solid var(--wine);outline-offset:2px}
+
+@media (prefers-reduced-motion:no-preference){
+  dialog[open] .sheet{animation:up .22s ease-out}
+  @keyframes up{from{transform:translateY(16px);opacity:.4}to{transform:none;opacity:1}}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Barra de marca: enlaza con oliteinfo.com -->
+  <div class="brandbar">
+    <a class="brand" href="https://oliteinfo.com/" aria-label="Oliteinfo, ir a la web principal">
+      <img src="https://oliteinfo.com/wp-content/uploads/2021/12/logo-web-olite.jpg" alt="Oliteinfo" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="wordmark" hidden>Oliteinfo</span>
+    </a>
+    <nav class="brandnav" aria-label="Oliteinfo">
+      <a class="opt-link" href="https://oliteinfo.com/conoce-olite/">Conoce Olite</a>
+      <a class="opt-link" href="https://oliteinfo.com/planifica-tu-viaje-a-olite/">Planifica tu viaje</a>
+      <a href="https://oliteinfo.com/">oliteinfo.com</a>
+    </nav>
+  </div>
+
+  <!-- Vista: agenda -->
+  <div id="view-agenda">
+    <header class="top">
+      <div>
+        <h1>Agenda Olite<small>Olite y su merindad</small></h1>
+        <p class="today" id="today"></p>
+      </div>
+    </header>
+
+
+    <div class="controls">
+      <div class="where">
+        <select id="where" aria-label="Dónde"></select>
+        <button class="near" id="near" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+          Cerca de mí
+        </button>
+      </div>
+      <p class="near-msg" id="nearMsg" hidden></p>
+      <div class="when" role="group" aria-label="Cuándo">
+        <button type="button" data-when="proximos" aria-pressed="true">Próximos</button>
+        <button type="button" data-when="hoy" aria-pressed="false">Hoy</button>
+        <button type="button" data-when="finde" aria-pressed="false">Este finde</button>
+        <button type="button" data-when="guardados" aria-pressed="false">Guardados</button>
+      </div>
+      <div class="cats" id="cats" role="group" aria-label="Tipo de evento"></div>
+    </div>
+
+    <main id="list" aria-live="polite"></main>
+  </div>
+
+  <!-- Vista: privacidad -->
+  <article class="page" id="view-privacidad" hidden>
+    <a class="back" href="#">← Volver a la agenda</a>
+    <h1>Privacidad y cookies</h1>
+    <p class="updated">Última actualización: <span id="updated1"></span></p>
+
+    <h2>En pocas palabras</h2>
+    <p>Esta agenda no tiene cuentas de usuario ni publicidad. La analítica solo se activa si la aceptas; si la rechazas, no se carga. Puedes cambiar de opinión cuando quieras desde «Configurar cookies», al pie de cada página.</p>
+
+    <h2>Responsable</h2>
+    <p><span class="ph">[Tu nombre o el de tu empresa]</span>, titular de oliteinfo.com. Contacto: <span class="ph">[tu email]</span>.</p>
+
+    <h2>Qué datos se tratan y para qué</h2>
+    <h3>Estadísticas de visitas</h3>
+    <p>Si aceptas las cookies de analítica, usamos Google Analytics 4 (Google Ireland Limited) para saber qué páginas y eventos se consultan más, con datos técnicos del navegador y una ubicación aproximada. Sirve para mejorar la agenda. Base jurídica: tu consentimiento (art. 6.1.a del RGPD). Si no lo das, la herramienta no se carga.</p>
+    <h3>Eventos guardados</h3>
+    <p>Cuando guardas un evento con la estrella, se apunta solo en el almacenamiento de tu propio navegador. No se envía a ningún servidor y desaparece si borras los datos del sitio. Como es una función que tú pides, no requiere consentimiento.</p>
+    <h3>Ubicación («Cerca de mí»)</h3>
+    <p>Solo si pulsas ese botón, el navegador te pide permiso para usar tu ubicación. La distancia a cada evento se calcula en tu dispositivo: tu posición no se envía ni se guarda.</p>
+    <h3>Alojamiento y enlaces</h3>
+    <p>La agenda está alojada en GitHub Pages (GitHub, Inc.), que registra datos técnicos de conexión, como la dirección IP, para prestar el servicio. Los enlaces a mapas, entradas o webs de organizadores llevan a sitios con sus propias políticas.</p>
+
+    <h2 id="cookies">Cookies</h2>
+    <p>La única cookie opcional es la de analítica (Google Analytics: <code>_ga</code> y <code>_ga_*</code>), y solo se instala si la aceptas. Tu elección se guarda en el almacenamiento del navegador para no volver a preguntarte.</p>
+    <p><button class="act primary" type="button" data-open-cookies>Cambiar mis preferencias de cookies</button></p>
+
+    <h2>Tus derechos</h2>
+    <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a <span class="ph">[tu email]</span>. Si crees que no se han tratado bien, puedes reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+
+    <h2>Cambios</h2>
+    <p>Si cambia algo de lo anterior, por ejemplo si se añaden cuentas de usuario, actualizaremos esta página y su fecha.</p>
+  </article>
+
+  <!-- Vista: aviso legal -->
+  <article class="page" id="view-aviso-legal" hidden>
+    <a class="back" href="#">← Volver a la agenda</a>
+    <h1>Aviso legal</h1>
+    <p class="updated">Última actualización: <span id="updated2"></span></p>
+
+    <h2>Titular</h2>
+    <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI), se informa de que esta web pertenece a <span class="ph">[nombre y apellidos o razón social]</span>, con NIF <span class="ph">[NIF]</span>, domicilio en <span class="ph">[dirección]</span> y correo de contacto <span class="ph">[tu email]</span>.</p>
+
+    <h2>Qué es esta agenda</h2>
+    <p>Un servicio informativo que reúne eventos de Olite y la Zona Media de Navarra a partir de agendas públicas y de propuestas de vecinos y asociaciones. No organizamos los eventos ni vendemos entradas.</p>
+
+    <h2>Exactitud de la información</h2>
+    <p>Los eventos se recogen de forma automática de fuentes públicas, sin revisión manual, y fechas, horarios y precios pueden cambiar. Comprueba siempre los datos en la fuente original que aparece en cada evento. No nos hacemos responsables de cambios o cancelaciones decididos por los organizadores.</p>
+
+    <h2>Contenidos de terceros</h2>
+    <p>Los textos e imágenes de cada evento pertenecen a sus organizadores o fuentes, y se citan en cada ficha. Si eres titular de algún contenido y quieres que lo retiremos o corrijamos, escríbenos a <span class="ph">[tu email]</span>.</p>
+
+
+    <h2>Legislación</h2>
+    <p>Esta web se rige por la legislación española.</p>
+  </article>
+
+  <!-- Vista: fuentes -->
+  <article class="page" id="view-fuentes" hidden>
+    <a class="back" href="#">← Volver a la agenda</a>
+    <h1>De dónde salen los eventos</h1>
+    <p>Un programa recoge cada mañana, de forma automática, los eventos que publican estas agendas públicas. Cada evento indica su fuente y enlaza a ella.</p>
+    <ul class="src-list">
+      <li><strong>Ayuntamiento de Olite-Erriberri</strong> (olite.es): sección de eventos y noticias municipales.</li>
+      <li><strong>Consorcio Zona Media</strong> (navarramedia.es): Red de Actividades Turístico-Culturales, fiestas temáticas y actividades de la comarca.</li>
+      <li><strong>Navarra Media | Nafar Erdialdea</strong> (visitnavarramedia.com): web turística del destino.</li>
+      <li><strong>Festival de Teatro de Olite</strong> (festivalteatroolite.es): programación del festival en Olite y los pueblos que lo acogen.</li>
+      <li><strong>Oficina de Turismo de Olite</strong>: visitas guiadas y recursos turísticos.</li>
+      <li><strong>Ayuntamientos de la Merindad de Olite</strong>: Artajona, Barásoain, Beire, Berbinzana, Caparroso, Falces, Funes, Garínoain, Larraga, Leoz, Marcilla, Mendigorría, Milagro, Miranda de Arga, Murillo el Cuende, Murillo el Fruto, Olóriz, Orísoain, Peralta, Pitillas, Pueyo, San Martín de Unx, Santacara, Tafalla, Ujué y Unzué.</li>
+    </ul>
+    <p>Comprueba siempre fechas, horarios y precios en la fuente original.</p>
+  </article>
+
+  <footer>
+    <p>Una sección de Oliteinfo. Eventos recogidos de agendas públicas y de asociaciones de Olite y su merindad. Comprueba siempre los datos en la fuente original.</p>
+    <nav class="foot-links" aria-label="Información">
+      <a href="#fuentes">Fuentes de datos</a>
+      <a href="#privacidad">Privacidad y cookies</a>
+      <button type="button" data-open-cookies>Configurar cookies</button>
+      <a href="#aviso-legal">Aviso legal</a>
+      <button type="button" id="openInstall">Instalar en el móvil</button>
+      <a href="https://oliteinfo.com" target="_blank" rel="noopener">oliteinfo.com</a>
+    </nav>
+  </footer>
+</div>
+
+<!-- Aviso de cookies (primera visita) -->
+<div class="consent" id="consentBar" role="region" aria-label="Aviso de cookies" hidden>
+  <div class="consent-in">
+    <p>Usamos cookies de analítica solo si las aceptas, para saber qué eventos interesan más. Los eventos que guardes se quedan en tu móvil.</p>
+    <div class="actions">
+      <button class="act" type="button" id="cRefuse">Rechazar</button>
+      <button class="act" type="button" id="cAccept">Aceptar</button>
+    </div>
+    <button class="more" type="button" data-open-cookies>Configurar o leer más</button>
+  </div>
+</div>
+
+<dialog id="cookies" aria-labelledby="cTitle">
+  <div class="sheet">
+    <div class="sheet-head">
+      <h2 id="cTitle">Preferencias de cookies</h2>
+      <button class="close" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    <div class="opt-row">
+      <div><strong>Necesarias</strong><p>Recuerdan tu elección de cookies y los eventos que guardas. Siempre activas.</p></div>
+      <label class="switch" aria-label="Necesarias, siempre activas"><input type="checkbox" checked disabled><span></span></label>
+    </div>
+    <div class="opt-row">
+      <div><strong>Analítica</strong><p>Google Analytics 4: estadísticas anónimas de uso. Solo se carga si la activas.</p></div>
+      <label class="switch" aria-label="Analítica"><input type="checkbox" id="cAnalytics"><span></span></label>
+    </div>
+    <p class="help">Más detalles en <a href="#privacidad" data-close>Privacidad y cookies</a>.</p>
+    <div class="actions" style="margin-top:16px">
+      <button class="act" type="button" id="cRefuse2">Rechazar todas</button>
+      <button class="act primary" type="button" id="cSave">Guardar preferencias</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="install" aria-labelledby="iTitle">
+  <div class="sheet">
+    <div class="sheet-head">
+      <h2 id="iTitle">Tenla en tu móvil</h2>
+      <button class="close" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    <h3>iPhone o iPad (Safari)</h3>
+    <ol class="install">
+      <li>Pulsa el botón <strong>Compartir</strong>, el cuadrado con la flecha hacia arriba.</li>
+      <li>Elige <strong>Añadir a pantalla de inicio</strong>.</li>
+      <li>Pulsa <strong>Añadir</strong>. Aparecerá con su icono, como una app más.</li>
+    </ol>
+    <h3>Android (Chrome)</h3>
+    <ol class="install">
+      <li>Abre el menú de los tres puntos, arriba a la derecha.</li>
+      <li>Elige <strong>Añadir a pantalla de inicio</strong> o <strong>Instalar aplicación</strong>.</li>
+    </ol>
+    <p class="help">Si la abriste desde Instagram o WhatsApp, ábrela antes en el navegador desde el menú de esa app.</p>
+  </div>
+</dialog>
+
+<dialog id="detail" aria-labelledby="dTitle"><div class="sheet" id="detailBody"></div></dialog>
+
+
+<script>
+/* ---------- Configuración ---------- */
+const GA_ID = ''; // Pon aquí tu ID de Google Analytics 4 (G-XXXXXXX) cuando lo tengas
+const LEGAL_UPDATED = '1 de diciembre de 2026';
+
+const CATS = [
+  {id:'fiestas',    name:'Fiestas y tradiciones'},
+  {id:'teatro',     name:'Teatro'},
+  {id:'musica',     name:'Música'},
+  {id:'vino',       name:'Vino y gastronomía'},
+  {id:'visitas',    name:'Visitas y patrimonio'},
+  {id:'naturaleza', name:'Naturaleza y rutas'},
+  {id:'cultura',    name:'Exposiciones y cultura'},
+  {id:'infantil',   name:'Infantil y familias'},
+  {id:'deporte',    name:'Deporte'},
+  {id:'vida',       name:'Vida local'}
+];
+const catById = Object.fromEntries(CATS.map(c => [c.id, c]));
+
+// Pueblos (coordenadas aproximadas)
+// Los 27 municipios de la Merindad de Olite (coordenadas aproximadas)
+const TOWNS = {
+  olite:       {name:'Olite-Erriberri',    lat:42.482, lng:-1.650},
+  artajona:    {name:'Artajona',           lat:42.588, lng:-1.765},
+  barasoain:   {name:'Barásoain',          lat:42.604, lng:-1.648},
+  beire:       {name:'Beire',              lat:42.454, lng:-1.621},
+  berbinzana:  {name:'Berbinzana',         lat:42.527, lng:-1.834},
+  caparroso:   {name:'Caparroso',          lat:42.341, lng:-1.648},
+  falces:      {name:'Falces',             lat:42.389, lng:-1.795},
+  funes:       {name:'Funes',              lat:42.316, lng:-1.801},
+  garinoain:   {name:'Garínoain',          lat:42.595, lng:-1.652},
+  larraga:     {name:'Larraga',            lat:42.559, lng:-1.848},
+  leoz:        {name:'Leoz',               lat:42.622, lng:-1.556},
+  marcilla:    {name:'Marcilla',           lat:42.329, lng:-1.738},
+  mendigorria: {name:'Mendigorría',        lat:42.627, lng:-1.835},
+  milagro:     {name:'Milagro',            lat:42.241, lng:-1.767},
+  miranda:     {name:'Miranda de Arga',    lat:42.483, lng:-1.828},
+  murillocuende:{name:'Murillo el Cuende', lat:42.395, lng:-1.593},
+  murillofruto:{name:'Murillo el Fruto',   lat:42.394, lng:-1.466},
+  oloriz:      {name:'Olóriz',             lat:42.637, lng:-1.613},
+  orisoain:    {name:'Orísoain',           lat:42.611, lng:-1.609},
+  peralta:     {name:'Peralta',            lat:42.336, lng:-1.800},
+  pitillas:    {name:'Pitillas',           lat:42.419, lng:-1.583},
+  pueyo:       {name:'Pueyo',              lat:42.567, lng:-1.646},
+  sanmartin:   {name:'San Martín de Unx',  lat:42.525, lng:-1.562},
+  santacara:   {name:'Santacara',          lat:42.375, lng:-1.545},
+  tafalla:     {name:'Tafalla',            lat:42.528, lng:-1.674},
+  ujue:        {name:'Ujué',               lat:42.500, lng:-1.500},
+  unzue:       {name:'Unzué',              lat:42.651, lng:-1.627}
+};
+
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+const day = off => { const d = new Date(TODAY); d.setDate(d.getDate() + off); return d; };
+
+/* ---------- Eventos: los deja cada mañana el robot en eventos.json ---------- */
+let EVENTS = [];
+let loadState = 'loading'; // loading | ok | error
+
+function fromJson(e){
+  const s = String(e.inicio || ''), en = String(e.fin || s);
+  if (!/^\d{4}-\d{2}-\d{2}/.test(s)) return null;
+  const start = new Date(s.slice(0, 10) + 'T00:00:00'), end = new Date(en.slice(0, 10) + 'T00:00:00');
+  let h = 'Todo el día';
+  if (!e.todoElDia){
+    const a = s.slice(11, 16).replace(/^0/, ''), b = en.slice(11, 16).replace(/^0/, '');
+    h = a + (en.slice(0, 10) === s.slice(0, 10) && b && b !== a ? ' a ' + b : '');
+  }
+  const c = (e.categorias || []).filter(x => catById[x]);
+  if (!c.length) c.push('vida');
+  const town = TOWNS[e.pueblo] ? e.pueblo : null;
+  return {
+    id: e.id, t: e.titulo, c, town, townName: town ? TOWNS[town].name : (e.puebloNombre || ''),
+    start, end, h, p: e.lugar || '', d: e.descripcion || '', price: e.precio || '',
+    src: e.fuente || '', srcUrl: e.fuenteUrl || '', url: e.enlace || ''
+  };
+}
+
+async function loadEvents(){
+  loadState = 'loading'; render();
+  try {
+    const r = await fetch('eventos.json?v=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    EVENTS = (j.eventos || []).map(fromJson).filter(Boolean);
+    loadState = 'ok';
+  } catch (err){
+    console.error('No se pudo cargar la agenda:', err);
+    loadState = 'error';
+  }
+  render();
+}
+
+/* ---------- Estado y almacenamiento local ---------- */
+const state = { when:'proximos', cat:null, where:'olite', pos:null };
+const store = {
+  get(k, f){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch(e){ return f; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+let favs = new Set(store.get('olite-favs', []));
+const saveFavs = () => store.set('olite-favs', [...favs]);
+
+/* ---------- Utilidades ---------- */
+const fmt = o => new Intl.DateTimeFormat('es-ES', o);
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const sameDay = (a,b) => a.getTime() === b.getTime();
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function km(a, b){
+  const R = 6371, toR = x => x * Math.PI / 180;
+  const dLat = toR(b.lat - a.lat), dLng = toR(b.lng - a.lng);
+  const h = Math.sin(dLat/2)**2 + Math.cos(toR(a.lat)) * Math.cos(toR(b.lat)) * Math.sin(dLng/2)**2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+document.getElementById('today').textContent = cap(fmt({weekday:'long', day:'numeric', month:'long'}).format(TODAY));
+document.getElementById('updated1').textContent = LEGAL_UPDATED;
+document.getElementById('updated2').textContent = LEGAL_UPDATED;
+
+/* ---------- Filtros ---------- */
+function weekendRange(){
+  const wd = TODAY.getDay();
+  const start = new Date(TODAY);
+  if (wd >= 1 && wd <= 4) start.setDate(start.getDate() + (5 - wd));
+  const end = new Date(TODAY);
+  end.setDate(end.getDate() + (wd === 0 ? 0 : 7 - wd));
+  return [start, end];
+}
+function rangeFor(when){
+  if (when === 'hoy') return [TODAY, TODAY];
+  if (when === 'finde') return weekendRange();
+  return [TODAY, new Date(8640000000000000)];
+}
+const NEAR_KM = 25;
+
+function visibleEvents(){
+  const [rs, re] = rangeFor(state.when);
+  return EVENTS
+    .filter(ev => ev.end >= rs && ev.start <= re)
+    .filter(ev => state.when !== 'guardados' || favs.has(ev.id))
+    .filter(ev => !state.cat || ev.c.includes(state.cat))
+    .map(ev => ({...ev, dist: state.pos && ev.town ? km(state.pos, TOWNS[ev.town]) : null}))
+    .filter(ev => state.pos ? (ev.dist != null && ev.dist <= NEAR_KM) : (state.where === 'zona' || ev.town === state.where))
+    .map(ev => ({...ev, shown: ev.start < rs ? rs : ev.start}))
+    .sort((a,b) => a.shown - b.shown || a.h.localeCompare(b.h, 'es', {numeric:true}));
+}
+
+/* ---------- Pintar la agenda ---------- */
+const starSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+const tagsHtml = ev => `<div class="tags">${ev.c.map(id => `<span class="tag" style="--c:var(--c-${id})">${esc(catById[id].name)}</span>`).join('')}</div>`;
+function placeHtml(ev){
+  const town = ev.townName;
+  let s = (ev.p && ev.p !== town ? esc(ev.p) + ', ' : '') + '<b>' + esc(town) + '</b>';
+  if (ev.dist != null) s += ` (a ${ev.dist < 1 ? 'menos de 1' : Math.round(ev.dist)} km)`;
+  return s;
+}
+
+function render(){
+  const list = document.getElementById('list');
+  if (loadState === 'loading'){ list.innerHTML = '<div class="empty"><strong>Cargando la agenda…</strong></div>'; return; }
+  if (loadState === 'error'){ list.innerHTML = '<div class="empty"><strong>No se ha podido cargar la agenda</strong>Revisa tu conexión e inténtalo de nuevo.<br><button type="button" data-fix="retry">Reintentar</button></div>'; return; }
+  const evs = visibleEvents();
+  if (!evs.length){
+    let title, body, btn = '';
+    if (state.when === 'guardados'){ title = 'Aún no has guardado nada'; body = 'Toca la estrella de un evento para tenerlo aquí a mano.'; }
+    else if (state.cat){ title = 'Nada de este tipo por ahora'; body = 'Prueba con otra fecha u otro tipo de evento.'; btn = '<button type="button" data-fix="cat">Ver todos los tipos</button>'; }
+    else if (!state.pos && state.where !== 'zona'){ title = 'No hay eventos aquí en estas fechas'; body = 'Mira lo que hay en el resto de la merindad.'; btn = '<button type="button" data-fix="zona">Ver toda la merindad</button>'; }
+    else { title = 'No hay eventos en estas fechas'; body = 'La agenda se actualiza cada día. Prueba con otras fechas o vuelve pronto.'; }
+    list.innerHTML = `<div class="empty"><strong>${title}</strong>${body}${btn ? '<br>' + btn : ''}</div>`;
+    return;
+  }
+  const groups = [];
+  for (const ev of evs){
+    const last = groups[groups.length - 1];
+    if (last && sameDay(last.date, ev.shown)) last.items.push(ev);
+    else groups.push({date: ev.shown, items:[ev]});
+  }
+  list.innerHTML = groups.map(g => {
+    const wd = sameDay(g.date, TODAY) ? 'Hoy' : sameDay(g.date, day(1)) ? 'Mañana' : cap(fmt({weekday:'long'}).format(g.date));
+    return `<section class="day" aria-label="${esc(fmt({weekday:'long', day:'numeric', month:'long'}).format(g.date))}">
+      <div><div class="day-num">${g.date.getDate()}</div><div class="day-label"><strong>${wd}</strong>${fmt({month:'short'}).format(g.date).replace('.','')}</div></div>
+      <ul class="events">${g.items.map(ev => `
+        <li class="ev">
+          <button class="ev-open" type="button" data-id="${ev.id}">
+            <div class="ev-time">${esc(ev.h)}</div>
+            <div class="ev-title">${esc(ev.t)}</div>
+            <div class="ev-place">${placeHtml(ev)}</div>
+            ${!sameDay(ev.start, ev.end) ? `<div class="ev-until">Hasta el ${fmt({day:'numeric', month:'long'}).format(ev.end)}</div>` : ''}
+            ${tagsHtml(ev)}
+          </button>
+          <button class="fav" type="button" data-fav="${ev.id}" aria-pressed="${favs.has(ev.id)}" aria-label="${favs.has(ev.id) ? 'Quitar de guardados' : 'Guardar'}: ${esc(ev.t)}">${starSvg}</button>
+        </li>`).join('')}
+      </ul>
+    </section>`;
+  }).join('');
+}
+
+function renderCats(){
+  document.getElementById('cats').innerHTML =
+    `<button class="chip" type="button" data-cat="" aria-pressed="${!state.cat}">Todos</button>` +
+    CATS.map(c => `<button class="chip" type="button" data-cat="${c.id}" style="--c:var(--c-${c.id})" aria-pressed="${state.cat === c.id}"><span class="dot"></span>${esc(c.name)}</button>`).join('');
+}
+
+function renderWhere(){
+  const others = Object.entries(TOWNS).filter(([k]) => k !== 'olite').sort((a,b) => a[1].name.localeCompare(b[1].name, 'es'));
+  document.getElementById('where').innerHTML =
+    `<option value="olite">Olite</option><option value="zona">Toda la Merindad de Olite</option>` +
+    `<optgroup label="Otros pueblos">${others.map(([k,t]) => `<option value="${k}">${esc(t.name)}</option>`).join('')}</optgroup>`;
+  document.getElementById('where').value = state.where;
+}
+
+function toggleFav(id){ favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); }
+
+/* ---------- Ficha del evento ---------- */
+const icon = {
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+  eur:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 6.5A7 7 0 1017 17.5M4 10h9M4 14h9"/></svg>'
+};
+function openDetail(id){
+  const ev = EVENTS.find(e => e.id === id);
+  const town = ev.townName;
+  const dateTxt = sameDay(ev.start, ev.end)
+    ? cap(fmt({weekday:'long', day:'numeric', month:'long'}).format(ev.start))
+    : `Del ${fmt({day:'numeric', month:'long'}).format(ev.start)} al ${fmt({day:'numeric', month:'long'}).format(ev.end)}`;
+  const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${ev.p}, ${town}, Navarra`);
+  const saved = favs.has(ev.id);
+  document.getElementById('detailBody').innerHTML = `
+    <div class="sheet-head">
+      <h2 id="dTitle">${esc(ev.t)}</h2>
+      <button class="close" type="button" data-close aria-label="Cerrar">×</button>
+    </div>
+    ${tagsHtml(ev)}
+    <div class="facts">
+      <div class="fact">${icon.cal}<div>${dateTxt}<br><span style="color:var(--muted)">${esc(ev.h)}</span></div></div>
+      <div class="fact">${icon.pin}<div>${esc(ev.p)}<br><span style="color:var(--muted)">${esc(town)}</span></div></div>
+      ${ev.price ? `<div class="fact">${icon.eur}<div>${esc(ev.price)}</div></div>` : ''}
+    </div>
+    <p class="desc">${esc(ev.d)}</p>
+    <p class="source">Fuente: ${ev.srcUrl ? `<a href="${esc(ev.srcUrl)}" target="_blank" rel="noopener">${esc(ev.src)}</a>` : esc(ev.src)}. Comprueba fecha, hora y precio con el organizador.</p>
+    <div class="actions">
+      <button class="act primary" type="button" id="dFav" aria-pressed="${saved}">${saved ? 'Guardado' : 'Guardar'}</button>
+      <a class="act" href="${mapUrl}" target="_blank" rel="noopener">Ver en el mapa</a>
+      ${ev.url ? `<a class="act" href="${esc(ev.url)}" target="_blank" rel="noopener">Más información</a>` : ''}
+    </div>`;
+  document.getElementById('dFav').onclick = e => {
+    toggleFav(ev.id);
+    const now = favs.has(ev.id);
+    e.currentTarget.textContent = now ? 'Guardado' : 'Guardar';
+    e.currentTarget.setAttribute('aria-pressed', now);
+    render();
+  };
+  document.getElementById('detail').showModal();
+}
+
+/* ---------- Cerca de mí (permiso solo al pulsar) ---------- */
+const nearBtn = document.getElementById('near'), nearMsg = document.getElementById('nearMsg');
+function setNearMsg(t){ nearMsg.textContent = t; nearMsg.hidden = !t; }
+nearBtn.onclick = () => {
+  if (state.pos){
+    state.pos = null; nearBtn.setAttribute('aria-pressed', 'false'); setNearMsg('');
+    document.getElementById('where').disabled = false; render(); return;
+  }
+  if (!('geolocation' in navigator)){ setNearMsg('Tu navegador no permite usar la ubicación.'); return; }
+  setNearMsg('Buscando tu ubicación…');
+  navigator.geolocation.getCurrentPosition(p => {
+    state.pos = {lat:p.coords.latitude, lng:p.coords.longitude};
+    nearBtn.setAttribute('aria-pressed', 'true');
+    document.getElementById('where').disabled = true;
+    setNearMsg(`Eventos a menos de ${NEAR_KM} km de ti. Tu ubicación no sale de tu móvil.`);
+    render();
+  }, () => {
+    setNearMsg('No se ha podido usar tu ubicación. Revisa el permiso de ubicación del navegador o elige un pueblo.');
+  }, {timeout:10000, maximumAge:600000});
+};
+
+/* ---------- Cookies y analítica ---------- */
+const consentBar = document.getElementById('consentBar');
+const cookiesDlg = document.getElementById('cookies');
+let gaLoaded = false;
+function loadAnalytics(){
+  if (!GA_ID || gaLoaded) return;
+  gaLoaded = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', GA_ID, {anonymize_ip:true});
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+}
+function setConsent(analytics){
+  store.set('olite-consent', {analytics, fecha:new Date().toISOString()});
+  consentBar.hidden = true;
+  if (analytics) loadAnalytics();
+  else if (gaLoaded) location.reload(); // al retirar el consentimiento se descarga la analítica
+}
+const consent = store.get('olite-consent', null);
+if (!consent) consentBar.hidden = false;
+else if (consent.analytics) loadAnalytics();
+
+document.getElementById('cAccept').onclick = () => setConsent(true);
+document.getElementById('cRefuse').onclick = () => setConsent(false);
+document.getElementById('cRefuse2').onclick = () => { setConsent(false); cookiesDlg.close(); };
+document.getElementById('cSave').onclick = () => { setConsent(document.getElementById('cAnalytics').checked); cookiesDlg.close(); };
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-open-cookies]')){
+    const c = store.get('olite-consent', null);
+    document.getElementById('cAnalytics').checked = !!(c && c.analytics);
+    cookiesDlg.showModal();
+  }
+});
+
+/* ---------- Vistas (agenda, privacidad, aviso legal, fuentes) ---------- */
+const VIEWS = ['privacidad', 'aviso-legal', 'fuentes'];
+function route(){
+  const h = location.hash.slice(1);
+  const v = VIEWS.includes(h) ? h : (h === 'cookies' ? 'privacidad' : 'agenda');
+  ['agenda', ...VIEWS].forEach(n => document.getElementById('view-' + n).hidden = n !== v);
+  if (v !== 'agenda') window.scrollTo(0, 0);
+  document.title = v === 'agenda' ? 'Agenda Olite'
+    : ({'privacidad':'Privacidad y cookies', 'aviso-legal':'Aviso legal', 'fuentes':'Fuentes de datos'})[v] + ' · Agenda Olite';
+}
+window.addEventListener('hashchange', route);
+
+/* ---------- Eventos de la interfaz ---------- */
+document.querySelector('.when').addEventListener('click', e => {
+  const b = e.target.closest('button[data-when]'); if (!b) return;
+  state.when = b.dataset.when;
+  document.querySelectorAll('.when button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+document.getElementById('cats').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  state.cat = b.dataset.cat || null; renderCats(); render();
+});
+document.getElementById('where').addEventListener('change', e => { state.where = e.target.value; render(); });
+document.getElementById('list').addEventListener('click', e => {
+  const fix = e.target.closest('[data-fix]');
+  if (fix){
+    if (fix.dataset.fix === 'cat'){ state.cat = null; renderCats(); }
+    if (fix.dataset.fix === 'zona'){ state.where = 'zona'; renderWhere(); }
+    if (fix.dataset.fix === 'retry'){ loadEvents(); return; }
+    render(); return;
+  }
+  const f = e.target.closest('[data-fav]');
+  if (f){ toggleFav(+f.dataset.fav); render(); return; }
+  const o = e.target.closest('.ev-open');
+  if (o) openDetail(+o.dataset.id);
+});
+document.querySelectorAll('dialog').forEach(d => {
+  d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+});
+document.getElementById('openInstall').onclick = () => document.getElementById('install').showModal();
+
+renderWhere();
+renderCats();
+route();
+loadEvents();
+</script>
+</body>
+</html>

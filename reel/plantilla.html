@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reel semanal de Oliteinfo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --ground:#8B1A1F; --main:#F4ECEA; --second:#FFFFFF; --accent:#161616;
+  --deep:color-mix(in srgb, var(--ground) 82%, var(--accent)); --deeper:color-mix(in srgb, var(--ground) 64%, var(--accent));
+  --blush:color-mix(in srgb, var(--main) 84%, var(--ground)); --glow:color-mix(in srgb, var(--ground) 88%, var(--main)); }
+* { box-sizing:border-box }
+html, body { margin:0; background:#000 }
+#stage { position:relative; width:1080px; height:1920px; overflow:hidden; color:var(--second); font-family:'Outfit', 'Helvetica Neue', Arial, sans-serif; background:var(--ground) }
+.air { position:absolute; inset:0; background:radial-gradient(70% 45% at 50% 30%, var(--glow), var(--ground) 70%) }
+.art { position:absolute; inset:0; width:100%; height:100% }
+.scene { position:absolute; inset:0; opacity:0 }
+.plate { position:absolute; background:#fff; border-radius:40px; padding:44px 48px; box-shadow:0 22px 50px rgba(0,0,0,.28) }
+.plate img { display:block; width:100% }
+.title { position:absolute; left:90px; width:900px; margin:0; font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:150px; line-height:.92; letter-spacing:-.03em }
+.title span { display:inline-block }
+.sub { position:absolute; left:90px; margin:0; font-size:44px; color:var(--blush) }
+.day { position:absolute; left:90px; top:380px; margin:0; font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:170px; line-height:.9; letter-spacing:-.035em }
+.list { position:absolute; left:90px; top:640px; width:900px; display:flex; flex-direction:column; gap:26px }
+.card { background:var(--main); color:var(--accent); border-radius:36px; padding:34px 40px; display:flex; gap:32px; align-items:center; box-shadow:0 18px 40px rgba(0,0,0,.25) }
+.card-time { font-weight:700; font-size:48px; color:var(--ground); flex-shrink:0; min-width:150px; text-align:center; line-height:1.05 }
+.card-title { margin:0; font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:50px; line-height:1.04; letter-spacing:-.02em }
+.card-place { margin:8px 0 0; font-size:32px; color:color-mix(in srgb, var(--accent) 72%, var(--main)) }
+.more { font-size:36px; color:var(--blush); padding-left:8px }
+.url { position:absolute; left:0; right:0; margin:0; text-align:center; font-weight:700 }
+.foot { position:absolute; left:0; right:0; top:1440px; margin:0; text-align:center; font-size:40px; font-weight:700; letter-spacing:.03em; text-shadow:0 2px 12px rgba(0,0,0,.35) }
+.cover-list { position:absolute; left:90px; top:1000px; width:900px; display:flex; flex-direction:column; gap:18px }
+.cover-row { display:flex; gap:24px; align-items:baseline; font-size:40px }
+.cover-row b { min-width:250px; white-space:nowrap; color:var(--blush); font-weight:700 }
+.cover-row span { font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:44px; line-height:1.1 }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="air"></div>
+  <svg class="art" id="back" viewBox="0 0 1080 1920"></svg>
+  <svg class="art" id="front" viewBox="0 0 1080 1920"></svg>
+  <div id="scenes"></div>
+  <p class="foot" id="foot"></p>
+</div>
+<script>
+/* ---------- Utilidades de animación ---------- */
+const clamp01 = x => Math.max(0, Math.min(1, x));
+const seg = (t, a, b) => clamp01((t - a) / (b - a));
+const lerp = (a, b, p) => a + (b - a) * p;
+const eo = p => 1 - Math.pow(1 - p, 3);
+const eio = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const eob = (p, s = 1.6) => p <= 0 ? 0 : 1 + (s + 1) * Math.pow(p - 1, 3) + s * Math.pow(p - 1, 2);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function rng(seed){ let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+/* ---------- La silueta del Palacio Real (la misma del reel diseñado) ---------- */
+function battle(x1, x2, y, base, mw, gap, mh){
+  let d = `M${x1} ${base} V${y}`, x = x1;
+  while (x + mw <= x2){ d += ` v-${mh} h${mw} v${mh}`; x += mw; if (x + gap + mw <= x2){ d += ` h${gap}`; x += gap; } else break; }
+  return d + ` H${x2} V${base} Z`;
+}
+function skyline(){
+  const B = battle, F = 'var(--deep)', N = 'var(--deeper)', p = (d, f) => `<path d="${d}" style="fill:${f}"/>`;
+  const slit = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w / 2}" style="fill:var(--ground);opacity:.5"/>`;
+  let f = '<g transform="translate(0 70)">';
+  f += p(B(230, 400, 1160, 1760, 16, 12, 18), F) + p(B(222, 262, 1110, 1200, 12, 8, 14), F) + p(B(368, 408, 1110, 1200, 12, 8, 14), F);
+  f += p(B(430, 530, 1220, 1760, 14, 10, 16), F);
+  f += `<rect x="420" y="1190" width="24" height="80" rx="12" style="fill:${F}"/><rect x="516" y="1190" width="24" height="80" rx="12" style="fill:${F}"/>`;
+  f += p(B(560, 660, 1250, 1760, 14, 10, 16), F);
+  f += `<rect x="700" y="1330" width="64" height="430" style="fill:${F}"/>` + p('M690 1336 L732 1216 L774 1336 Z', F) + `<rect x="730" y="1196" width="4" height="24" style="fill:${F}"/>`;
+  f += `<rect x="826" y="1310" width="112" height="450" style="fill:${F}"/>` + p('M812 1318 L882 1130 L952 1318 Z', F) + `<rect x="880" y="1100" width="4" height="34" style="fill:${F}"/>`;
+  f += `<rect x="990" y="1250" width="44" height="510" rx="6" style="fill:${F}"/><rect x="0" y="1600" width="1080" height="400" style="fill:${F}"/></g>`;
+  let n = '<g transform="translate(0 70)">';
+  n += p(B(30, 520, 1480, 1990, 16, 13, 22), N) + p(B(170, 330, 1330, 1500, 15, 11, 20), N);
+  n += `<rect x="312" y="1340" width="34" height="170" rx="14" style="fill:${N}"/>`;
+  n += `<rect x="128" y="1200" width="50" height="340" rx="10" style="fill:${N}"/>` + p(B(118, 188, 1196, 1232, 10, 6, 12), N);
+  n += `<rect x="10" y="1500" width="60" height="500" style="fill:${N}"/>`;
+  n += p(B(500, 600, 1090, 1500, 14, 9, 16), N) + p(B(492, 608, 1090, 1118, 12, 8, 12), N);
+  n += p(B(590, 820, 1240, 1990, 16, 12, 22), N) + p(B(808, 930, 1390, 1990, 14, 10, 18), N);
+  n += p(B(930, 1004, 1350, 1990, 12, 8, 16), N) + p('M960 1338 L967 1296 L974 1338 Z', N) + p(B(1000, 1090, 1530, 1990, 14, 10, 16), N);
+  n += slit(147, 1300, 10, 40) + slit(147, 1400, 10, 40) + slit(246, 1390, 26, 46) + slit(546, 1180, 10, 44) + slit(546, 1300, 10, 44);
+  n += slit(640, 1330, 34, 80) + slit(730, 1330, 34, 80) + slit(864, 1460, 10, 40) + slit(962, 1420, 10, 40) + '</g>';
+  return { far: f, near: n };
+}
+
+/* ---------- Montaje ---------- */
+const S = { scenes: [], total: 0, motes: [] };
+const LOGO = '../docs/logo-oliteinfo.png';
+
+function cardHtml(ev){
+  return `<div class="card"><span class="card-time">${esc(ev.hora)}</span><div><p class="card-title">${esc(ev.titulo)}</p><p class="card-place">${esc(ev.lugar)}</p></div></div>`;
+}
+
+/** datos: { url, dias: [{ nombre: 'Viernes 5', eventos: [{hora, titulo, lugar}], mas: 0 }] } */
+window.preparar = async function(datos, modo){
+  const sky = skyline(), r = rng(7);
+  S.motes = Array.from({ length: 14 }, () => ({ x: 60 + r() * 960, y: 300 + r() * 1300, s: 6 + r() * 10, sp: 14 + r() * 22, ph: r() * 6 }));
+  document.getElementById('back').innerHTML = S.motes.map(() => '<circle style="fill:var(--main);opacity:.10"/>').join('') + sky.far;
+  document.getElementById('front').innerHTML = sky.near;
+  document.getElementById('foot').textContent = modo === 'portada' ? datos.url : '';
+  const box = document.getElementById('scenes');
+  box.innerHTML = '';
+  S.scenes = [];
+  const add = (tipo, dur, html, extra = {}) => {
+    const el = document.createElement('div');
+    el.className = 'scene'; el.innerHTML = html; box.append(el);
+    S.scenes.push({ tipo, dur, el, start: S.scenes.reduce((a, s) => a + s.dur, 0), ...extra });
+  };
+
+  if (modo === 'portada'){
+    const filas = datos.dias.flatMap(d => d.eventos.map(ev => ({ dia: d.corto, ...ev }))).slice(0, 7);
+    add('portada', 1, `<div class="plate" style="left:190px;top:260px;width:700px"><img src="${LOGO}" alt=""></div>
+      <h1 class="title" style="top:620px">Este finde en Olite</h1>
+      <div class="cover-list">${filas.map(f => `<div class="cover-row"><b>${esc(f.dia)} ${esc(f.hora)}</b><span>${esc(f.titulo)}</span></div>`).join('')}</div>`);
+    document.getElementById('foot').style.top = '1720px';
+  } else {
+    add('abre', 3, `<div class="plate" style="left:130px;top:330px;width:820px"><img src="${LOGO}" alt=""></div>
+      <h1 class="title" style="top:760px">${'Este finde en Olite'.split(' ').map(w => `<span>${w}</span>`).join(' ')}</h1>
+      <p class="sub" style="top:1060px">y en los pueblos de su merindad</p>`);
+    datos.dias.forEach(d => {
+      const n = d.eventos.length;
+      add('dia', 2.6 + 1.3 * n, `<h2 class="day">${esc(d.nombre)}</h2>
+        <div class="list">${d.eventos.map(cardHtml).join('')}${d.mas ? `<p class="more">y ${d.mas} ${d.mas === 1 ? 'plan' : 'planes'} más</p>` : ''}</div>`);
+    });
+    add('cierre', 3.5, `<div class="plate" style="left:110px;top:500px;width:860px"><img src="${LOGO}" alt=""></div>
+      <p class="sub url" style="top:900px">Descubre Olite en</p>
+      <p class="url" style="top:980px;font-size:64px">${esc(datos.url)}</p>`);
+  }
+  S.total = S.scenes.reduce((a, s) => a + s.dur, 0);
+  await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(res => { i.onload = i.onerror = res; })));
+  await document.fonts.ready;
+  return S.total;
+};
+
+/* ---------- Dibujar el instante t (en segundos) ---------- */
+window.dibujar = function(t){
+  const T = S.total;
+  // Fondo: empuje lento de cámara en dos planos y uvas que suben.
+  const p = eio(clamp01(t / Math.max(T, 1)));
+  document.getElementById('back').style.transform = `translateY(${(-8 * p).toFixed(1)}px) scale(${(1.01 + .02 * p).toFixed(4)})`;
+  document.getElementById('front').style.transform = `translateY(${(-22 * p).toFixed(1)}px) scale(${(1.02 + .04 * p).toFixed(4)})`;
+  const circles = document.querySelectorAll('#back > circle');
+  S.motes.forEach((m, i) => { const c = circles[i]; c.setAttribute('cx', (m.x + 14 * Math.sin(t * .6 + m.ph)).toFixed(1)); c.setAttribute('cy', (m.y - m.sp * t).toFixed(1)); c.setAttribute('r', m.s.toFixed(1)); });
+
+  S.scenes.forEach((s, i) => {
+    const lt = t - s.start;
+    const visible = s.tipo === 'portada' || (lt >= -0.3 && lt < s.dur + 0.3);
+    if (!visible){ s.el.style.opacity = 0; return; }
+    // Fundido corto entre escenas.
+    const fin = i === S.scenes.length - 1 ? 1 : 1 - seg(lt, s.dur - .15, s.dur + .15);
+    const ini = i === 0 ? 1 : seg(lt, -.15, .15);
+    s.el.style.opacity = s.tipo === 'portada' ? 1 : Math.min(ini, fin);
+    const q = sel => s.el.querySelector(sel);
+
+    if (s.tipo === 'abre'){
+      const pl = q('.plate'), pp = seg(lt, -.5, .25);
+      pl.style.opacity = eo(seg(lt, -.5, -.1));
+      pl.style.transform = `translateY(${lerp(40, 0, eo(pp)).toFixed(1)}px) scale(${(lerp(.92, 1, eob(pp, 1.5)) + .008 * Math.sin(t * 2.1)).toFixed(4)})`;
+      s.el.querySelectorAll('.title span').forEach((w, k) => { const a = seg(lt, .2 + k * .11, .7 + k * .11); w.style.opacity = eo(a); w.style.transform = `translateX(${lerp(30, 0, eo(a)).toFixed(1)}px)`; });
+      const sb = seg(lt, 1.1, 1.6); q('.sub').style.opacity = eo(sb); q('.sub').style.transform = `translateY(${lerp(24, 0, eo(sb)).toFixed(1)}px)`;
+    }
+    if (s.tipo === 'dia'){
+      const dy = seg(lt, .05, .55); q('.day').style.opacity = eo(dy); q('.day').style.transform = `translateX(${lerp(40, 0, eo(dy)).toFixed(1)}px)`;
+      s.el.querySelectorAll('.card').forEach((c, k) => {
+        const a = .5 + k * .45, pc = seg(lt, a, a + .6);
+        c.style.opacity = eo(seg(lt, a, a + .25));
+        c.style.transform = `translateX(${lerp(720, 0, eob(pc, 1.4)).toFixed(1)}px) scale(${(1 + .006 * Math.sin(t * 2 + k)).toFixed(4)})`;
+      });
+      const m = q('.more'); if (m) m.style.opacity = eo(seg(lt, 1.6, 2));
+    }
+    if (s.tipo === 'cierre'){
+      const pl = q('.plate'), pp = seg(lt, .05, .75);
+      pl.style.opacity = eo(seg(lt, .05, .35));
+      pl.style.transform = `scale(${(lerp(.8, 1, eob(pp, 1.6)) + .008 * Math.sin(t * 2.1)).toFixed(4)})`;
+      const urls = s.el.querySelectorAll('.url');
+      urls[0].style.opacity = eo(seg(lt, .6, 1));
+      const u = seg(lt, .8, 1.25); urls[1].style.opacity = eo(u); urls[1].style.transform = `translateY(${lerp(20, 0, eo(u)).toFixed(1)}px)`;
+    }
+  });
+  // La dirección de abajo se oculta en el cierre, donde ya sale en grande.
+  const cierre = S.scenes.find(s => s.tipo === 'cierre');
+  document.getElementById('foot').style.opacity = cierre ? 1 - seg(t, cierre.start - .15, cierre.start + .15) : 1;
+};
+</script>
+</body>
+</html>
