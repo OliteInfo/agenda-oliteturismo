@@ -1,12 +1,81 @@
 [
-  { "activa": true,  "nombre": "Consorcio Zona Media",        "tipo": "tec",      "url": "https://navarramedia.es",            "pueblo": "" },
-  { "activa": false, "nombre": "Ayuntamiento de Olite",       "tipo": "explorar", "url": "https://www.olite.es",               "pueblo": "olite" },
-  { "activa": false, "nombre": "Turismo de Navarra",          "tipo": "explorar", "url": "https://www.visitnavarra.es",        "pueblo": "" },
-  { "activa": false, "nombre": "Festival de Teatro de Olite", "tipo": "explorar", "url": "https://www.festivalteatroolite.es", "pueblo": "olite" },
-  { "activa": false, "nombre": "Reyna de Copas",              "tipo": "explorar", "url": "https://www.reynadecopasolite.com",  "pueblo": "olite" },
-  { "activa": false, "nombre": "D.O. Navarra",                "tipo": "explorar", "url": "https://navarrawine.com",            "pueblo": "" },
-  { "activa": false, "nombre": "Ayuntamiento de Tafalla",     "tipo": "explorar", "url": "https://www.tafalla.es",             "pueblo": "tafalla" },
-  { "activa": false, "nombre": "Ayuntamiento de Artajona",    "tipo": "explorar", "url": "https://www.artajona.net",           "pueblo": "artajona" },
-  { "activa": false, "nombre": "Ayuntamiento de Falces",      "tipo": "explorar", "url": "https://www.falces.org/2020",        "pueblo": "falces" },
-  { "activa": false, "nombre": "Ayuntamiento de Barásoain",   "tipo": "explorar", "url": "https://barasoain.net",              "pueblo": "barasoain" }
+  {
+    "activa": true,
+    "nombre": "Consorcio Zona Media",
+    "tipo": "tec",
+    "url": "https://navarramedia.es",
+    "pueblo": ""
+  },
+  {
+    "activa": false,
+    "nombre": "Ayuntamiento de Olite",
+    "tipo": "explorar",
+    "url": "https://www.olite.es",
+    "pueblo": "olite",
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Turismo de Navarra",
+    "tipo": "sin datos",
+    "url": "https://www.visitnavarra.es",
+    "pueblo": "",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Festival de Teatro de Olite",
+    "tipo": "sin datos",
+    "url": "https://www.festivalteatroolite.es",
+    "pueblo": "olite",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Reyna de Copas",
+    "tipo": "sin datos",
+    "url": "https://www.reynadecopasolite.com",
+    "pueblo": "olite",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "D.O. Navarra",
+    "tipo": "sin datos",
+    "url": "https://navarrawine.com",
+    "pueblo": "",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Ayuntamiento de Tafalla",
+    "tipo": "explorar",
+    "url": "https://www.tafalla.es",
+    "pueblo": "tafalla",
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Ayuntamiento de Artajona",
+    "tipo": "explorar",
+    "url": "https://www.artajona.net",
+    "pueblo": "artajona",
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Ayuntamiento de Falces",
+    "tipo": "sin datos",
+    "url": "https://www.falces.org/2020",
+    "pueblo": "falces",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  },
+  {
+    "activa": false,
+    "nombre": "Ayuntamiento de Barásoain",
+    "tipo": "sin datos",
+    "url": "https://barasoain.net",
+    "pueblo": "barasoain",
+    "nota": "Sin eventos en formato ordenado (2026-12-02)"
+  }
 ]
