@@ -7,10 +7,10 @@
     "pueblo": ""
   },
   {
-    "activa": false,
+    "activa": true,
     "nombre": "Ayuntamiento de Olite",
     "tipo": "explorar",
-    "url": "https://www.olite.es",
+    "url": "https://www.olite.es/eventos/?ical=1",
     "pueblo": "olite",
     "nota": "La web no responde; se volverá a probar mañana (2026-12-03)"
   },
