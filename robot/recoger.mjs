@@ -3,11 +3,15 @@
 // de la Merindad de Olite que están completos, no han pasado y no se repiten, y escribe
 // docs/eventos.json, que es lo que lee la app. Coste cero: sin IA y sin servidores.
 //
-// Formatos que entiende (todos gratuitos y con datos ordenados):
-//   tec    → agendas WordPress con The Events Calendar
-//   ical   → calendarios iCal (el formato de Google Calendar)
-//   jsonld → páginas de eventos con "etiquetas para Google" (schema.org Event)
+// Formatos que entiende:
+//   tec      → agendas WordPress con The Events Calendar (datos ordenados)
+//   ical     → calendarios iCal (el formato de Google Calendar)
+//   jsonld   → páginas de eventos con "etiquetas para Google" (schema.org Event)
+//   noticias → noticias de webs WordPress; la IA gratuita de Google (Gemini) saca los eventos
+//   pagina   → texto de una página de agenda o actividades; también lo lee la IA
 // Las fuentes con tipo "explorar" se prueban solas y se apunta qué formato tienen.
+// La IA solo se usa si existe el secreto GEMINI_API_KEY, y solo con textos nuevos o cambiados:
+// lo ya leído se guarda en robot/cache-ia.json para no gastar cupo.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -21,6 +25,11 @@ const RUTA_FUENTES = new URL('./fuentes.json', import.meta.url);
 const RUTA_EVENTOS = new URL('../docs/eventos.json', import.meta.url);
 const RUTA_INFORME = new URL('./informe.md', import.meta.url);
 const RUTA_ICAL = new URL('../docs/eventos.ics', import.meta.url);
+const RUTA_CACHE = new URL('./cache-ia.json', import.meta.url);
+const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
+const DIAS_NOTICIAS = 45;       // noticias publicadas o cambiadas en los últimos días
+const MAX_LLAMADAS_IA = 40;     // tope de consultas a la IA por ejecución (cupo gratuito)
+const PAUSA_IA = 6000;          // milisegundos entre consultas, para no pasar del límite por minuto
 const AGENTE = 'Mozilla/5.0 (compatible; RobotAgendaOliteinfo/3.0; +https://oliteinfo.com)';
 
 const huella = s => createHash('md5').update(String(s)).digest('hex').slice(0, 16);
@@ -188,6 +197,148 @@ async function leerJsonLd(f) {
   return crudos.map(o => deJsonLd(o.x, o.pagina)).filter(n => n && !vistos.has(n.id) && vistos.add(n.id));
 }
 
+/* ---------- Lectura con IA (Gemini, nivel gratuito) ---------- */
+const espera = ms => new Promise(r => setTimeout(r, ms));
+const ia = { modelos: null, llamadas: 0, agotada: false, nota: '' };
+let cache = {};
+
+function htmlATexto(html) {
+  return limpiar(String(html || '')
+    .replace(/<(script|style|noscript|svg|nav|header|footer|form)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(br|\/p|\/div|\/li|\/h\d|\/tr)[^>]*>/gi, '. '));
+}
+
+async function modelosGemini() {
+  if (ia.modelos) return ia.modelos;
+  ia.modelos = [];
+  if (process.env.GEMINI_MODEL) return (ia.modelos = [process.env.GEMINI_MODEL]);
+  try {
+    const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': GEMINI_KEY } });
+    const j = await r.json();
+    const nombres = (j.models || [])
+      .filter(m => (m.supportedGenerationMethods || []).includes('generateContent'))
+      .map(m => m.name.replace(/^models\//, ''))
+      .filter(n => /gemini/i.test(n) && !/embed|image|imagen|tts|audio|live|veo|robotics|computer|learnlm/i.test(n));
+    // Preferencia: modelos rápidos y ligeros (más cupo gratuito), estables antes que de prueba.
+    const puntos = n => (/lite/i.test(n) ? 0 : /flash|hydrogen/i.test(n) ? 1 : 3) + (/preview|exp/i.test(n) ? 2 : 0) + (/latest/i.test(n) ? 0.5 : 0);
+    ia.modelos = nombres.sort((a, b) => puntos(a) - puntos(b)).slice(0, 5);
+  } catch (e) {
+    ia.nota = 'No se pudo consultar la lista de modelos de la IA: ' + e.message;
+  }
+  if (!ia.modelos.length && !ia.nota) ia.nota = 'La clave de la IA no da acceso a ningún modelo';
+  return ia.modelos;
+}
+
+const INSTRUCCIONES = `Eres un asistente que extrae eventos de textos de webs de Navarra (España) para una agenda.
+Devuelve SOLO un objeto JSON con esta forma: {"eventos":[{"titulo":"","fecha_inicio":"AAAA-MM-DD","hora_inicio":"HH:MM o null","fecha_fin":"AAAA-MM-DD o null","hora_fin":"HH:MM o null","lugar":"","pueblo":"","precio":"","descripcion":"","confianza":"alta o baja"}]}
+Reglas:
+- Incluye solo actividades abiertas al público con una fecha concreta: conciertos, teatro, fiestas, visitas, catas, ferias, exposiciones, rutas, talleres, deporte, etc.
+- No incluyas convocatorias de subvenciones, plazos administrativos, ofertas de empleo ni noticias sobre algo que ya ha pasado.
+- Si el texto dice "este sábado", "el próximo día 12" o similar, calcula la fecha usando la fecha de publicación del texto.
+- No inventes nada. Si falta la fecha o no estás seguro de ella, pon "confianza":"baja".
+- "pueblo" es el municipio donde se celebra (por ejemplo "Olite", "Tafalla", "Ujué"). "lugar" es el sitio concreto (plaza, iglesia, casa de cultura...).
+- Si un evento tiene varias sesiones en días distintos, crea un evento por cada día.
+- "descripcion": una frase breve, con tus propias palabras, de máximo 200 caracteres.
+- "titulo": breve y claro, en español, sin mayúsculas innecesarias.
+- Si no hay eventos, devuelve {"eventos":[]}.`;
+
+async function iaExtraer(texto, contexto) {
+  if (!GEMINI_KEY || ia.agotada) return null;
+  if (ia.llamadas >= MAX_LLAMADAS_IA) { ia.agotada = true; ia.nota = `Tope de ${MAX_LLAMADAS_IA} consultas a la IA en esta ejecución; el resto se leerá mañana`; return null; }
+  const modelos = await modelosGemini();
+  const prompt = `${INSTRUCCIONES}\n\nFecha de hoy: ${horaNavarra().slice(0, 10)}\n${contexto}\n\nTEXTO:\n${texto}`;
+  for (const modelo of modelos) {
+    if (ia.llamadas) await espera(PAUSA_IA);
+    ia.llamadas++;
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
+        body: JSON.stringify({
+          contents: [{ role: 'user', parts: [{ text: prompt }] }],
+          generationConfig: { temperature: 0, responseMimeType: 'application/json' },
+        }),
+        signal: AbortSignal.timeout(90000),
+      });
+      const j = await r.json();
+      if (!r.ok) {
+        // Cupo agotado o modelo no disponible: se prueba el siguiente modelo.
+        ia.nota = `La IA (${modelo}) respondió ${r.status}: ${(j.error && j.error.message || '').slice(0, 120)}`;
+        continue;
+      }
+      const salida = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').replace(/```json|```/g, '').trim();
+      const datos = JSON.parse(salida || '{"eventos":[]}');
+      ia.nota = '';
+      return Array.isArray(datos) ? datos : (datos.eventos || []);
+    } catch (e) {
+      ia.nota = `Error con la IA (${modelo}): ${e.message}`;
+    }
+  }
+  ia.agotada = true;
+  return null;
+}
+
+/** Pasa los eventos de la IA al formato común del robot. */
+function deIa(lista, origen) {
+  const out = [];
+  for (const e of lista || []) {
+    if (!e || !e.titulo || !/^\d{4}-\d{2}-\d{2}$/.test(e.fecha_inicio || '')) continue;
+    const hi = /^\d{1,2}:\d{2}$/.test(e.hora_inicio || '') ? e.hora_inicio.padStart(5, '0') : null;
+    const ff = /^\d{4}-\d{2}-\d{2}$/.test(e.fecha_fin || '') ? e.fecha_fin : e.fecha_inicio;
+    const hf = /^\d{1,2}:\d{2}$/.test(e.hora_fin || '') ? e.hora_fin.padStart(5, '0') : null;
+    out.push({
+      id: huella(origen.id + '|' + e.titulo + '|' + e.fecha_inicio),
+      titulo: limpiar(e.titulo),
+      inicio: `${e.fecha_inicio} ${hi || '00:00'}:00`,
+      fin: hf ? `${ff} ${hf}:00` : hi && ff === e.fecha_inicio ? `${ff} ${hi}:00` : `${ff} 23:59:59`,
+      todoElDia: !hi,
+      lugar: limpiar(e.lugar), textosPueblo: [e.pueblo, e.lugar],
+      descripcion: limpiar(e.descripcion), enlace: origen.enlace, precio: limpiar(e.precio),
+      dudoso: e.confianza === 'baja',
+    });
+  }
+  return out;
+}
+
+/** Lee con la IA un texto, o reutiliza lo leído si no ha cambiado. */
+async function leerConIa(claveCache, texto, contexto, origen) {
+  const firma = huella(texto);
+  const previo = cache[claveCache];
+  if (previo && previo.firma === firma) { previo.usado = horaNavarra().slice(0, 10); return deIa(previo.eventos, origen); }
+  const eventos = await iaExtraer(texto, contexto);
+  if (eventos === null) return previo ? deIa(previo.eventos, origen) : [];
+  cache[claveCache] = { firma, eventos, usado: horaNavarra().slice(0, 10) };
+  return deIa(eventos, origen);
+}
+
+/* ---------- Noticias de WordPress ---------- */
+async function leerNoticias(f) {
+  const base = f.url.replace(/\/+$/, '');
+  const desde = new Date(Date.now() - DIAS_NOTICIAS * 864e5).toISOString().slice(0, 19);
+  const r = await get(`${base}/wp-json/wp/v2/posts?per_page=30&modified_after=${desde}&orderby=modified&order=desc&_fields=id,date,modified,link,title,content`);
+  if (!r.ok) return [];
+  let posts;
+  try { posts = JSON.parse(r.text); } catch { return []; }
+  const out = [];
+  for (const p of Array.isArray(posts) ? posts : []) {
+    const titulo = limpiar(p.title?.rendered);
+    const texto = recortar(titulo + '. ' + htmlATexto(p.content?.rendered), 6000);
+    const contexto = `Fuente: ${f.nombre}. Fecha de publicación del texto: ${String(p.date).slice(0, 10)}.`;
+    out.push(...await leerConIa(`${f.nombre}|post|${p.id}`, texto, contexto, { id: `${f.nombre}|${p.id}`, enlace: p.link || base }));
+  }
+  return out;
+}
+
+/* ---------- Página de agenda o actividades ---------- */
+async function leerPagina(f) {
+  const r = await get(f.url);
+  if (!r.ok) return [];
+  const texto = recortar(htmlATexto(r.text), 12000);
+  if (texto.length < 200) return [];
+  const contexto = `Fuente: ${f.nombre} (${f.url}). Es el texto de una página web; la fecha de publicación es desconocida, así que usa la fecha de hoy como referencia y no incluyas eventos anteriores a hoy.`;
+  return leerConIa(`${f.nombre}|pagina|${f.url}`, texto, contexto, { id: `${f.nombre}|pagina`, enlace: f.url });
+}
+
 /* ---------- Explorador: averigua qué formato tiene una web ---------- */
 async function explorar(url) {
   const base = url.replace(/\/+$/, '');
@@ -219,6 +370,12 @@ async function explorar(url) {
     }
   }
   if (!responde) return { tipo: 'explorar', url: base, nota: 'La web no responde; se volverá a probar mañana' };
+  if (GEMINI_KEY) {
+    r = await get(`${base}/wp-json/wp/v2/posts?per_page=1&_fields=id`);
+    if (r.ok && r.text.trim().startsWith('[')) return { tipo: 'noticias', url: base, nota: 'Noticias de WordPress, leídas con la IA' };
+    const agenda = conEnlaces.find(c => /agenda|eventos|actividades/.test(c.url));
+    return { tipo: 'pagina', url: agenda ? agenda.url : base, nota: 'Página leída con la IA' };
+  }
   return { tipo: 'sin datos', url: base, nota: 'Sin eventos en formato ordenado' };
 }
 
@@ -227,6 +384,7 @@ function preparar(n, f, ahora, limite) {
   const titulo = limpiar(n.titulo);
   if (!titulo) return { motivo: 'sin título' };
   if (n.cancelado) return { motivo: 'cancelado' };
+  if (n.dudoso) return { motivo: 'dato dudoso' };
   const pueblo = buscarPueblo([...(n.textosPueblo || []), n.lugar, titulo, n.descripcion]) || f.pueblo || '';
   if (!PUEBLOS[pueblo]) return { motivo: 'fuera de la merindad o sin pueblo claro' };
   if (!/^\d{4}-\d{2}-\d{2}/.test(n.inicio || '')) return { motivo: 'fecha no válida' };
@@ -277,6 +435,8 @@ function calendarioIcal(eventos, ahora) {
 
 /* ---------- Principal ---------- */
 const fuentes = JSON.parse(await readFile(RUTA_FUENTES, 'utf8'));
+try { cache = JSON.parse(await readFile(RUTA_CACHE, 'utf8')); } catch { cache = {}; }
+const TIPOS = ['tec', 'ical', 'jsonld', 'noticias', 'pagina'];
 const ahora = horaNavarra();
 const hoy = ahora.slice(0, 10);
 const limite = sumarDias(hoy, DIAS_ADELANTE);
@@ -288,7 +448,7 @@ for (const f of fuentes) {
   if (f.tipo === 'sin datos' && hoy.endsWith('-01')) f.tipo = 'explorar'; // el día 1 de cada mes se vuelven a probar
   if (f.tipo !== 'explorar') continue;
   const res = await explorar(f.url);
-  Object.assign(f, { tipo: res.tipo, url: res.tipo === 'explorar' ? f.url : res.url, nota: `${res.nota} (${hoy})`, activa: ['tec', 'ical', 'jsonld'].includes(res.tipo) });
+  Object.assign(f, { tipo: res.tipo, url: res.tipo === 'explorar' ? f.url : res.url, nota: `${res.nota} (${hoy})`, activa: TIPOS.includes(res.tipo) });
   cambios = true;
   console.log(`Explorada ${f.nombre}: ${res.nota}`);
 }
@@ -297,10 +457,15 @@ if (cambios) await writeFile(RUTA_FUENTES, JSON.stringify(fuentes, null, 2) + '\
 // 2. Leer las fuentes activas, por orden: si un evento se repite, se queda el de la fuente que va antes.
 const eventos = [];
 const ya = new Set();
-for (const f of fuentes.filter(f => f.activa && ['tec', 'ical', 'jsonld'].includes(f.tipo))) {
+for (const f of fuentes.filter(f => f.activa && TIPOS.includes(f.tipo))) {
   let lista = [], nota = '';
   try {
-    lista = f.tipo === 'tec' ? await leerTec(f, hoy, limite) : f.tipo === 'ical' ? await leerIcal(f) : await leerJsonLd(f);
+    if (['noticias', 'pagina'].includes(f.tipo) && !GEMINI_KEY) throw new Error('falta la clave GEMINI_API_KEY');
+    lista = f.tipo === 'tec' ? await leerTec(f, hoy, limite)
+      : f.tipo === 'ical' ? await leerIcal(f)
+      : f.tipo === 'jsonld' ? await leerJsonLd(f)
+      : f.tipo === 'noticias' ? await leerNoticias(f)
+      : await leerPagina(f);
   } catch (e) {
     nota = 'Error: ' + e.message;
   }
@@ -324,6 +489,11 @@ eventos.sort((a, b) => a.inicio.localeCompare(b.inicio));
 await writeFile(RUTA_EVENTOS, JSON.stringify({ generado: ahora, total: eventos.length, eventos }, null, 1) + '\n');
 await writeFile(RUTA_ICAL, calendarioIcal(eventos, ahora));
 informe.push(`\nTotal en la agenda: ${eventos.length} eventos.\n`);
+informe.push(GEMINI_KEY ? `Consultas a la IA en esta ejecución: ${ia.llamadas}${ia.modelos && ia.modelos.length ? ' (modelo: ' + ia.modelos[0] + ')' : ''}.${ia.nota ? ' Aviso: ' + ia.nota + '.' : ''}\n` : 'La IA no está activada (falta el secreto GEMINI_API_KEY).\n');
+// La caché guarda solo lo usado en los últimos 90 días.
+const corte = sumarDias(hoy, -90);
+for (const k of Object.keys(cache)) if ((cache[k].usado || '') < corte) delete cache[k];
+await writeFile(RUTA_CACHE, JSON.stringify(cache) + '\n');
 const noActivas = fuentes.filter(f => !f.activa);
 if (noActivas.length) informe.push('Fuentes no activas: ' + noActivas.map(f => `${f.nombre} (${f.nota || f.tipo})`).join('; ') + '\n');
 await writeFile(RUTA_INFORME, informe.join('\n'));
