@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última ejecución: 2026-12-03 08:38:57 (hora de Navarra)
+Última ejecución: 2026-12-03 21:22:39 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
