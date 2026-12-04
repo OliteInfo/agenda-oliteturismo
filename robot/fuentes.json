@@ -1,5 +1,6 @@
 [
-  {
+  {  { "activa": true, "nombre": "Definde (Diario de Navarra)", "tipo": "pagina", "url": "https://navarra.definde.com/eventos", "pueblo": "" },
+  { "activa": false, "nombre": "Cultura Navarra", "tipo": "explorar", "url": "https://www.culturanavarra.es", "pueblo": "" },
     "activa": true,
     "nombre": "Consorcio Zona Media",
     "tipo": "noticias",
