@@ -1,5 +1,62 @@
 {
- "generado": "2026-12-03 22:33:15",
- "total": 0,
- "eventos": []
+ "generado": "2026-12-04 07:18:32",
+ "total": 3,
+ "eventos": [
+  {
+   "id": "1f68dde9b758c5e4",
+   "fuente": "Turismo de Navarra",
+   "fuenteUrl": "https://www.visitnavarra.es/agenda",
+   "titulo": "Tubala Brass Week",
+   "inicio": "2026-12-04 00:00:00",
+   "fin": "2026-12-06 23:59:59",
+   "todoElDia": true,
+   "lugar": "Tafalla",
+   "pueblo": "tafalla",
+   "puebloNombre": "Tafalla",
+   "categorias": [
+    "musica"
+   ],
+   "precio": "",
+   "descripcion": "Festival de música dedicado a los instrumentos de viento metal en Tafalla.",
+   "enlace": "https://www.visitnavarra.es/agenda"
+  },
+  {
+   "id": "d19ff2df16064e1a",
+   "fuente": "Turismo de Navarra",
+   "fuenteUrl": "https://www.visitnavarra.es/agenda",
+   "titulo": "Navidad en Olite",
+   "inicio": "2026-12-15 00:00:00",
+   "fin": "2027-01-06 23:59:59",
+   "todoElDia": true,
+   "lugar": "Olite",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "",
+   "descripcion": "Programación especial de Navidad en la localidad de Olite.",
+   "enlace": "https://www.visitnavarra.es/agenda"
+  },
+  {
+   "id": "d072e81cac039bf9",
+   "fuente": "D.O. Navarra",
+   "fuenteUrl": "https://navarrawine.com",
+   "titulo": "Ruta Syrah - Navargira",
+   "inicio": "2027-01-16 09:00:00",
+   "fin": "2027-01-16 09:00:00",
+   "todoElDia": false,
+   "lugar": "Salida desde Pamplona y Tafalla",
+   "pueblo": "tafalla",
+   "puebloNombre": "Tafalla",
+   "categorias": [
+    "musica",
+    "vino",
+    "naturaleza"
+   ],
+   "precio": "60 euros",
+   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
+   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
+  }
+ ]
 }

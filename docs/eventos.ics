@@ -22,4 +22,44 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:1f68dde9b758c5e4@agenda-oliteinfo
+DTSTAMP:20261204T062958Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:Tubala Brass Week
+LOCATION:Tafalla
+DESCRIPTION:Festival de música dedicado a los instrumentos de viento metal
+  en Tafalla.\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y prec
+ io con el organizador.
+URL:https://www.visitnavarra.es/agenda
+CATEGORIES:musica
+END:VEVENT
+BEGIN:VEVENT
+UID:d19ff2df16064e1a@agenda-oliteinfo
+DTSTAMP:20261204T062958Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270107
+SUMMARY:Navidad en Olite
+LOCATION:Olite\, Olite-Erriberri
+DESCRIPTION:Programación especial de Navidad en la localidad de Olite.\n\n
+ Fuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el organi
+ zador.
+URL:https://www.visitnavarra.es/agenda
+CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
+UID:d072e81cac039bf9@agenda-oliteinfo
+DTSTAMP:20261204T062958Z
+DTSTART;TZID=Europe/Madrid:20270116T090000
+SUMMARY:Ruta Syrah - Navargira
+LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
+DESCRIPTION:Ruta enoturística que incluye visitas guiadas\, paseo entre vi
+ ñas\, comida local y cata con música en directo en la Ribera Baja.\n\nPre
+ cio: 60 euros\n\nFuente: D.O. Navarra. Comprueba fecha\, hora y precio co
+ n el organizador.
+URL:https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino
+ -patrimonio-y-musica/
+CATEGORIES:musica,vino,naturaleza
+END:VEVENT
 END:VCALENDAR

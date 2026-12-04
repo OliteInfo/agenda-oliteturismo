@@ -12,7 +12,7 @@
     "tipo": "explorar",
     "url": "https://www.olite.es",
     "pueblo": "olite",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-03)"
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
   },
   {
     "activa": true,
@@ -52,7 +52,7 @@
     "tipo": "explorar",
     "url": "https://www.tafalla.es",
     "pueblo": "tafalla",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-03)"
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
   },
   {
     "activa": false,
@@ -60,7 +60,7 @@
     "tipo": "explorar",
     "url": "https://www.artajona.net",
     "pueblo": "artajona",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-03)"
+    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
   },
   {
     "activa": true,
