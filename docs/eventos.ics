@@ -23,21 +23,34 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f68dde9b758c5e4@agenda-oliteinfo
-DTSTAMP:20261204T062958Z
-DTSTART;VALUE=DATE:20261204
+UID:a87164dd377f8621@agenda-oliteinfo
+DTSTAMP:20261205T213418Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Maximo Abete - Puente foral y de la Constitución
+LOCATION:Bodegas Maximo Abete\, San Martín de Unx
+DESCRIPTION:Actividades en bodega durante el puente foral y de la Constitu
+ ción.\n\nFuente: Visita Navarra Media (agenda del Consorcio). Comprueba f
+ echa\, hora y precio con el organizador.
+URL:https://visitnavarramedia.com/agenda/
+CATEGORIES:vino
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2e1ba97347ce98@agenda-oliteinfo
+DTSTAMP:20261205T213418Z
+DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Tubala Brass Week
 LOCATION:Tafalla
-DESCRIPTION:Festival de música dedicado a los instrumentos de viento metal
-  en Tafalla.\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y prec
- io con el organizador.
-URL:https://www.visitnavarra.es/agenda
+DESCRIPTION:Festival internacional de música para instrumentos de viento m
+ etal en Tafalla.\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y 
+ precio con el organizador.
+URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261204T062958Z
+DTSTAMP:20261205T213418Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
@@ -45,12 +58,12 @@ LOCATION:Olite\, Olite-Erriberri
 DESCRIPTION:Programación especial de Navidad en la localidad de Olite.\n\n
  Fuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el organi
  zador.
-URL:https://www.visitnavarra.es/agenda
+URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261204T062958Z
+DTSTAMP:20261205T213418Z
 DTSTART;TZID=Europe/Madrid:20270116T090000
 SUMMARY:Ruta Syrah - Navargira
 LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
