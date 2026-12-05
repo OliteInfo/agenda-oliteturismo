@@ -1,84 +1,17 @@
-[  { "activa": true, "nombre": "Visita Navarra Media (agenda del Consorcio)", "tipo": "pagina", "url": "https://visitnavarramedia.com/agenda/", "pueblo": "" },
-  { "activa": true, "nombre": "Cultura Navarra", "tipo": "pagina", "url": "https://www.culturanavarra.es/es/agenda", "pueblo": "" },
-  { "activa": true, "nombre": "Definde (Diario de Navarra)", "tipo": "pagina", "url": "https://navarra.definde.com/eventos", "pueblo": "" },
-  {  { "activa": true, "nombre": "Definde (Diario de Navarra)", "tipo": "pagina", "url": "https://navarra.definde.com/eventos", "pueblo": "" },
-  { "activa": false, "nombre": "Cultura Navarra", "tipo": "explorar", "url": "https://www.culturanavarra.es", "pueblo": "" },
-    "activa": true,
-    "nombre": "Consorcio Zona Media",
-    "tipo": "noticias",
-    "url": "https://navarramedia.es",
-    "pueblo": ""
-  },
-  {
-    "activa": false,
-    "nombre": "Ayuntamiento de Olite",
-    "tipo": "explorar",
-    "url": "https://www.olite.es",
-    "pueblo": "olite",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
-  },
-  {
-    "activa": true,
-    "nombre": "Turismo de Navarra",
-    "tipo": "pagina",
-    "url": "https://www.visitnavarra.es/agenda",
-    "pueblo": "",
-    "nota": "Página leída con la IA (2026-12-03)"
-  },
-  {
-    "activa": true,
-    "nombre": "Festival de Teatro de Olite",
-    "tipo": "pagina",
-    "url": "https://www.festivalteatroolite.es/eventos",
-    "pueblo": "olite",
-    "nota": "Página leída con la IA (2026-12-03)"
-  },
-  {
-    "activa": true,
-    "nombre": "Reyna de Copas",
-    "tipo": "pagina",
-    "url": "https://www.reynadecopasolite.com",
-    "pueblo": "olite",
-    "nota": "Página leída con la IA (2026-12-03)"
-  },
-  {
-    "activa": true,
-    "nombre": "D.O. Navarra",
-    "tipo": "noticias",
-    "url": "https://navarrawine.com",
-    "pueblo": "",
-    "nota": "Noticias de WordPress, leídas con la IA (2026-12-03)"
-  },
-  {
-    "activa": false,
-    "nombre": "Ayuntamiento de Tafalla",
-    "tipo": "explorar",
-    "url": "https://www.tafalla.es",
-    "pueblo": "tafalla",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
-  },
-  {
-    "activa": false,
-    "nombre": "Ayuntamiento de Artajona",
-    "tipo": "explorar",
-    "url": "https://www.artajona.net",
-    "pueblo": "artajona",
-    "nota": "La web no responde; se volverá a probar mañana (2026-12-04)"
-  },
-  {
-    "activa": true,
-    "nombre": "Ayuntamiento de Falces",
-    "tipo": "pagina",
-    "url": "https://www.falces.org/2020/eventos",
-    "pueblo": "falces",
-    "nota": "Página leída con la IA (2026-12-03)"
-  },
-  {
-    "activa": true,
-    "nombre": "Ayuntamiento de Barásoain",
-    "tipo": "noticias",
-    "url": "https://barasoain.net",
-    "pueblo": "barasoain",
-    "nota": "Noticias de WordPress, leídas con la IA (2026-12-03)"
-  }
+[
+  { "activa": true,  "nombre": "Visita Navarra Media (agenda del Consorcio)", "tipo": "pagina",   "url": "https://visitnavarramedia.com/agenda/",       "pueblo": "" },
+  { "activa": true,  "nombre": "Consorcio Zona Media",                        "tipo": "noticias", "url": "https://navarramedia.es",                    "pueblo": "" },
+  { "activa": true,  "nombre": "Turismo de Navarra",                          "tipo": "pagina",   "url": "https://www.visitnavarra.es/es/agenda",      "pueblo": "" },
+  { "activa": true,  "nombre": "Cultura Navarra",                             "tipo": "pagina",   "url": "https://www.culturanavarra.es/es/agenda",    "pueblo": "" },
+  { "activa": true,  "nombre": "Festival de Teatro de Olite",                 "tipo": "pagina",   "url": "https://www.festivalteatroolite.es/",        "pueblo": "olite" },
+  { "activa": true,  "nombre": "Reyna de Copas",                              "tipo": "pagina",   "url": "https://www.reynadecopasolite.com/",         "pueblo": "olite" },
+  { "activa": true,  "nombre": "D.O. Navarra",                                "tipo": "noticias", "url": "https://navarrawine.com",                    "pueblo": "" },
+  { "activa": true,  "nombre": "Ayuntamiento de Falces",                      "tipo": "pagina",   "url": "https://www.falces.org/2020",                "pueblo": "falces" },
+  { "activa": true,  "nombre": "Ayuntamiento de Barásoain",                   "tipo": "noticias", "url": "https://barasoain.net",                      "pueblo": "barasoain" },
+  { "activa": true,  "nombre": "Definde (Diario de Navarra)",                 "tipo": "pagina",   "url": "https://navarra.definde.com/eventos",        "pueblo": "" },
+  { "activa": false, "nombre": "Ayuntamiento de Olite",                       "tipo": "explorar", "url": "https://www.olite.es",                       "pueblo": "olite" },
+  { "activa": false, "nombre": "Ayuntamiento de Tafalla",                     "tipo": "explorar", "url": "https://www.tafalla.es",                     "pueblo": "tafalla" },
+  { "activa": false, "nombre": "Ayuntamiento de Artajona",                    "tipo": "explorar", "url": "https://www.artajona.net",                   "pueblo": "artajona" },
+  { "activa": false, "nombre": "Ayuntamiento de Peralta",                     "tipo": "explorar", "url": "https://www.ayuntoperalta.com",              "pueblo": "peralta" },
+  { "activa": false, "nombre": "Ayuntamiento de Marcilla",                    "tipo": "explorar", "url": "https://www.marcilla.es",                    "pueblo": "marcilla" }
 ]
