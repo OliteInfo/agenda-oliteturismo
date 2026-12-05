@@ -7,12 +7,12 @@
 <meta name="description" content="Qué hacer en Olite y la Zona Media de Navarra: fiestas, teatro, música, vino, visitas y planes con niños.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light;
-  --bg:#ECE9E4; --surface:#FAF9F7; --ink:#1D2025; --muted:#5C6068; --line:#D3CEC6;
-  --wine:#6E1F35; --on-wine:#FFFFFF; --note:#E2DDD5; --mark:#F4E3A1;
+  --bg:#F6F1EF; --surface:#FFFFFF; --ink:#161616; --muted:#5A5A5A; --line:#E4D9D6;
+  --wine:#8B1A1F; --on-wine:#FFFFFF; --note:#F4ECEA; --mark:#F4E3A1; --head:#8B1A1F; --head-deep:#5E1014; --head-soft:#F3DADB;
   --c-fiestas:#B3261E; --c-teatro:#74398F; --c-musica:#1E5C87; --c-vino:#6E1F35; --c-naturaleza:#2F6B45;
   --c-visitas:#86662A; --c-cultura:#2B6B66; --c-infantil:#BC5317; --c-deporte:#3C6FA0; --c-vida:#555B66;
   box-sizing:border-box;
@@ -22,16 +22,16 @@
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     color-scheme: dark;
-    --bg:#16171A; --surface:#202227; --ink:#ECEAE6; --muted:#A4A7AE; --line:#363940;
-    --wine:#E08BA0; --on-wine:#2A0A14; --note:#2A2C31; --mark:#5A4B16;
+    --bg:#151314; --surface:#221E20; --ink:#EEE8E6; --muted:#B5ABA9; --line:#3A3133;
+    --wine:#EC939C; --on-wine:#2A0A10; --note:#2E2628; --mark:#5A4B16; --head:#6E1418; --head-deep:#4A0C10; --head-soft:#F3DADB;
     --c-fiestas:#F08A82; --c-teatro:#C79BE0; --c-musica:#83B9E3; --c-vino:#E08BA0; --c-naturaleza:#8FCFA5;
     --c-visitas:#D9B871; --c-cultura:#7FCBC4; --c-infantil:#F2A06D; --c-deporte:#9DC3EA; --c-vida:#B4B9C2;
   }
 }
 :root[data-theme="dark"]{
   color-scheme: dark;
-  --bg:#16171A; --surface:#202227; --ink:#ECEAE6; --muted:#A4A7AE; --line:#363940;
-  --wine:#E08BA0; --on-wine:#2A0A14; --note:#2A2C31; --mark:#5A4B16;
+  --bg:#151314; --surface:#221E20; --ink:#EEE8E6; --muted:#B5ABA9; --line:#3A3133;
+  --wine:#EC939C; --on-wine:#2A0A10; --note:#2E2628; --mark:#5A4B16; --head:#6E1418; --head-deep:#4A0C10; --head-soft:#F3DADB;
   --c-fiestas:#F08A82; --c-teatro:#C79BE0; --c-musica:#83B9E3; --c-vino:#E08BA0; --c-naturaleza:#8FCFA5;
   --c-visitas:#D9B871; --c-cultura:#7FCBC4; --c-infantil:#F2A06D; --c-deporte:#9DC3EA; --c-vida:#B4B9C2;
 }
@@ -39,7 +39,7 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{
   margin:0; background:var(--bg); color:var(--ink);
-  font-family:"Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  font-family:"Outfit", "Segoe UI", system-ui, sans-serif;
   font-size:17px; line-height:1.45; -webkit-font-smoothing:antialiased;
 }
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
@@ -52,13 +52,13 @@ a{color:var(--wine)}
 .brandbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
 .brand img{height:42px;width:auto;display:block;border-radius:6px;background:#fff}
-.brand .wordmark{font-family:"Alegreya",Georgia,serif;font-weight:700;font-size:1.35rem}
+.brand .wordmark{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:1.35rem}
 .brandnav{display:flex;gap:16px;font-size:.93rem}
 .brandnav a{color:var(--ink);text-decoration:none}
 .brandnav a:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){.brandnav .opt-link{display:none}}
 header.top{padding:24px 0 8px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
-h1{font-family:"Alegreya", Georgia, serif;font-weight:700;font-size:clamp(2.1rem,7vw,2.8rem);line-height:1;margin:0;letter-spacing:-.01em}
+h1{font-family:"Fraunces", Georgia, serif;font-weight:700;font-size:clamp(2.1rem,7vw,2.8rem);line-height:1;margin:0;letter-spacing:-.01em}
 h1 small{display:block;font-size:.42em;font-weight:500;font-style:italic;color:var(--muted);margin-top:6px;letter-spacing:0}
 .today{color:var(--muted);margin:8px 0 0;font-size:1rem}
 .btn-propose{flex:none;border:0;background:var(--wine);color:var(--on-wine);padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
@@ -82,7 +82,7 @@ h1 small{display:block;font-size:.42em;font-weight:500;font-style:italic;color:v
 .chip[aria-pressed="true"] .dot{background:var(--surface)}
 
 .day{display:grid;grid-template-columns:64px 1fr;gap:0 14px;padding:22px 0 6px;border-bottom:1px solid var(--line)}
-.day-num{font-family:"Alegreya", Georgia, serif;font-style:italic;font-weight:700;color:var(--wine);font-size:3.1rem;line-height:.9;text-align:right;font-variant-numeric:lining-nums}
+.day-num{font-family:"Fraunces", Georgia, serif;font-style:italic;font-weight:700;color:var(--wine);font-size:3.1rem;line-height:.9;text-align:right;font-variant-numeric:lining-nums}
 .day-label{font-size:.9rem;color:var(--muted);text-align:right;margin-top:6px;line-height:1.2}
 .day-label strong{display:block;color:var(--ink);font-weight:700}
 .events{list-style:none;margin:0;padding:0}
@@ -91,7 +91,7 @@ h1 small{display:block;font-size:.42em;font-weight:500;font-style:italic;color:v
 .ev-open{all:unset;cursor:pointer;display:block;grid-column:1}
 .ev-open:focus-visible{outline:2px solid var(--wine);outline-offset:4px;border-radius:4px}
 .ev-time{font-weight:700;font-variant-numeric:tabular-nums;font-size:.95rem}
-.ev-title{font-family:"Alegreya", Georgia, serif;font-weight:700;font-size:1.25rem;line-height:1.2;margin:1px 0 3px}
+.ev-title{font-family:"Fraunces", Georgia, serif;font-weight:700;font-size:1.25rem;line-height:1.2;margin:1px 0 3px}
 .ev-place{color:var(--muted);font-size:.95rem}
 .ev-place b{color:var(--ink);font-weight:700}
 .ev-until{color:var(--muted);font-size:.9rem;font-style:italic}
@@ -104,7 +104,7 @@ h1 small{display:block;font-size:.42em;font-weight:500;font-style:italic;color:v
 .fav[aria-pressed="true"] path{fill:currentColor}
 
 .empty{padding:48px 8px;text-align:center;color:var(--muted)}
-.empty strong{display:block;font-family:"Alegreya",Georgia,serif;font-size:1.3rem;color:var(--ink);margin-bottom:6px}
+.empty strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.3rem;color:var(--ink);margin-bottom:6px}
 .empty button{margin-top:14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;cursor:pointer}
 
 footer{color:var(--muted);font-size:.9rem;padding:30px 0 0}
@@ -115,7 +115,7 @@ footer p{margin:0 0 12px;max-width:60ch}
 /* Páginas legales */
 .page{padding:28px 0 20px;max-width:62ch}
 .page h1{font-size:2.1rem;margin-bottom:6px}
-.page h2{font-family:"Alegreya",Georgia,serif;font-size:1.35rem;margin:28px 0 6px}
+.page h2{font-family:"Fraunces",Georgia,serif;font-size:1.35rem;margin:28px 0 6px}
 .page h3{font-size:1.02rem;margin:18px 0 4px}
 .page p,.page li{line-height:1.55}
 .page .updated{color:var(--muted);font-size:.92rem}
@@ -132,7 +132,7 @@ dialog::backdrop{background:rgba(10,10,12,.5)}
 }
 .sheet{padding:22px 22px 26px;overflow:auto;max-height:88vh}
 .sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.sheet h2{font-family:"Alegreya",Georgia,serif;font-size:1.65rem;line-height:1.15;margin:0}
+.sheet h2{font-family:"Fraunces",Georgia,serif;font-size:1.65rem;line-height:1.15;margin:0}
 .close{border:0;background:var(--note);border-radius:50%;width:36px;height:36px;flex:none;cursor:pointer;font-size:1.2rem;line-height:1}
 .facts{margin:16px 0;display:grid;gap:10px}
 .fact{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start}
@@ -177,6 +177,39 @@ ol.install li{margin-bottom:6px}
   dialog[open] .sheet{animation:up .22s ease-out}
   @keyframes up{from{transform:translateY(16px);opacity:.4}to{transform:none;opacity:1}}
 }
+
+/* ---------- Diseño A: granate, como los reels ---------- */
+.brandbar{display:none}
+.hero{background:var(--head);color:#FFFFFF;margin:0 calc(50% - 50vw);padding:18px max(20px, calc(50vw - 320px)) 0;display:flex;flex-direction:column;gap:14px}
+.hero-top{display:flex;justify-content:space-between;align-items:center}
+.hero-logo img{height:34px;width:auto;display:block;background:#FFFFFF;border-radius:8px;padding:4px 8px}
+.hero h1{margin:0;font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(2.4rem,9vw,3.2rem);line-height:1;letter-spacing:-.02em;color:#FFFFFF}
+.hero .today{margin:6px 0 0;color:var(--head-soft);font-size:.95rem}
+.hero label{display:flex;flex-direction:column;gap:5px;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--head-soft)}
+.hero select{height:46px;border-radius:12px;border:0;padding:0 12px;font-size:1rem;font-weight:700;letter-spacing:0;text-transform:none;color:#161616;background:#FFFFFF}
+.hero .near{width:44px;height:44px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:transparent;color:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.hero .near[aria-pressed="true"]{background:#FFFFFF;color:var(--head)}
+.hero .near svg{width:20px;height:20px}
+.hero .near-msg{margin:0;color:var(--head-soft)}
+.hero-sky{display:block;width:calc(100% + 2 * max(20px, calc(50vw - 320px)));margin:0 calc(-1 * max(20px, calc(50vw - 320px)));height:56px}
+.controls{border-bottom:0;padding-top:14px}
+.when{background:none;border:0;padding:0;gap:8px;overflow-x:auto;scrollbar-width:none}
+.when::-webkit-scrollbar{display:none}
+.when button{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:500}
+.when button[aria-pressed="true"]{background:var(--wine);border-color:var(--wine);color:var(--on-wine);font-weight:700}
+.list{display:flex;flex-direction:column;gap:12px;padding-top:6px}
+.cardev{display:grid;grid-template-columns:58px 1fr auto;gap:14px;align-items:start;background:var(--surface);border-radius:18px;padding:14px;box-shadow:0 2px 10px rgba(80,20,25,.08);margin-top:12px}
+.stamp{border-radius:12px;background:var(--note);color:var(--wine);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 0;line-height:1}
+.stamp.hoy{background:var(--wine);color:var(--on-wine)}
+.stamp b{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:1.6rem}
+.stamp span{font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:.08em;margin-top:3px}
+.cardev .ev-open{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+.ev-meta{font-size:.82rem;font-weight:700;color:var(--wine)}
+.cardev .ev-title{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:1.15rem;line-height:1.15;margin:0}
+.cardev .ev-place{font-size:.9rem;color:var(--muted)}
+.cardev .ev-place b{color:var(--muted);font-weight:500}
+.cardev .fav{grid-column:3;grid-row:1;padding:4px}
+.cardev .stamp{grid-column:1;grid-row:1}
 </style>
 </head>
 <body>
@@ -197,23 +230,23 @@ ol.install li{margin-bottom:6px}
 
   <!-- Vista: agenda -->
   <div id="view-agenda">
-    <header class="top">
-      <div>
-        <h1>Agenda Olite<small>Olite y su merindad</small></h1>
-        <p class="today" id="today"></p>
-      </div>
-    </header>
-
-
-    <div class="controls">
-      <div class="where">
-        <select id="where" aria-label="Dónde"></select>
-        <button class="near" id="near" type="button" aria-pressed="false">
+    <header class="hero">
+      <div class="hero-top">
+        <a class="hero-logo" href="https://oliteinfo.com/" aria-label="Oliteinfo, ir a la web principal"><img src="logo-oliteinfo.png" alt="Oliteinfo"></a>
+        <button class="near" id="near" type="button" aria-pressed="false" aria-label="Eventos cerca de mí">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
-          Cerca de mí
         </button>
       </div>
+      <div>
+        <h1>Agenda Olite</h1>
+        <p class="today" id="today"></p>
+      </div>
+      <label>Dónde<select id="where"></select></label>
       <p class="near-msg" id="nearMsg" hidden></p>
+      <svg class="hero-sky" viewBox="0 0 390 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V52h9.2v4h9.2v-4h9.2v4h9.2v-4h9.2V80Z M38 80V30h4.4v4h4.4v-4h4.4v4h4.4v-4h4.4V80Z M70 80V44h12v4h12v-4h12v4h12v-4h12V80Z M122 80V18h6v4h6v-4h6v4h6v-4h6V80Z M160 80V38h14v4h14v-4h14v4h14v-4h14V80Z M238 80V46h5.2v4h5.2v-4h5.2v4h5.2v-4h5.2V80Z M274 80V40h8v4h8v-4h8v4h8v-4h8V80Z M320 80V50h6v4h6v-4h6v4h6v-4h6V80Z M356 80V56h8v4h8v-4h8v4h8v-4h8V80Z M262 46 L276 16 L290 46Z M300 40 L316 6 L332 40Z" fill="var(--head-deep)"/></svg>
+    </header>
+
+    <div class="controls">
       <div class="when" role="group" aria-label="Cuándo">
         <button type="button" data-when="proximos" aria-pressed="true">Próximos</button>
         <button type="button" data-when="hoy" aria-pressed="false">Hoy</button>
@@ -223,7 +256,7 @@ ol.install li{margin-bottom:6px}
       <div class="cats" id="cats" role="group" aria-label="Tipo de evento"></div>
     </div>
 
-    <main id="list" aria-live="polite"></main>
+    <main id="list" class="list" aria-live="polite"></main>
   </div>
 
   <!-- Vista: privacidad -->
@@ -538,29 +571,24 @@ function render(){
     list.innerHTML = `<div class="empty"><strong>${title}</strong>${body}${btn ? '<br>' + btn : ''}</div>`;
     return;
   }
-  const groups = [];
-  for (const ev of evs){
-    const last = groups[groups.length - 1];
-    if (last && sameDay(last.date, ev.shown)) last.items.push(ev);
-    else groups.push({date: ev.shown, items:[ev]});
-  }
-  list.innerHTML = groups.map(g => {
-    const wd = sameDay(g.date, TODAY) ? 'Hoy' : sameDay(g.date, day(1)) ? 'Mañana' : cap(fmt({weekday:'long'}).format(g.date));
-    return `<section class="day" aria-label="${esc(fmt({weekday:'long', day:'numeric', month:'long'}).format(g.date))}">
-      <div><div class="day-num">${g.date.getDate()}</div><div class="day-label"><strong>${wd}</strong>${fmt({month:'short'}).format(g.date).replace('.','')}</div></div>
-      <ul class="events">${g.items.map(ev => `
-        <li class="ev">
-          <button class="ev-open" type="button" data-id="${ev.id}">
-            <div class="ev-time">${esc(ev.h)}</div>
-            <div class="ev-title">${esc(ev.t)}</div>
-            <div class="ev-place">${placeHtml(ev)}</div>
-            ${!sameDay(ev.start, ev.end) ? `<div class="ev-until">Hasta el ${fmt({day:'numeric', month:'long'}).format(ev.end)}</div>` : ''}
-            ${tagsHtml(ev)}
-          </button>
-          <button class="fav" type="button" data-fav="${ev.id}" aria-pressed="${favs.has(ev.id)}" aria-label="${favs.has(ev.id) ? 'Quitar de guardados' : 'Guardar'}: ${esc(ev.t)}">${starSvg}</button>
-        </li>`).join('')}
-      </ul>
-    </section>`;
+  const mes = d => fmt({month:'short'}).format(d).replace('.', '');
+  list.innerHTML = evs.map(ev => {
+    const hoy = sameDay(ev.shown, TODAY), manana = sameDay(ev.shown, day(1));
+    const varios = !sameDay(ev.start, ev.end);
+    const partes = [];
+    if (hoy) partes.push('Hoy'); else if (manana) partes.push('Mañana');
+    if (varios) partes.push('Hasta el ' + fmt({day:'numeric', month:'long'}).format(ev.end));
+    else partes.push(ev.h);
+    partes.push(catById[ev.c[0]].name);
+    return `<article class="cardev">
+      <div class="stamp${hoy ? ' hoy' : ''}" aria-hidden="true"><b>${ev.shown.getDate()}</b><span>${mes(ev.shown)}</span></div>
+      <button class="ev-open" type="button" data-id="${ev.id}" aria-label="${esc(ev.t)}, ${esc(fmt({weekday:'long', day:'numeric', month:'long'}).format(ev.shown))}">
+        <span class="ev-meta">${esc(partes.join(' · '))}</span>
+        <span class="ev-title">${esc(ev.t)}</span>
+        <span class="ev-place">${placeHtml(ev)}</span>
+      </button>
+      <button class="fav" type="button" data-fav="${ev.id}" aria-pressed="${favs.has(ev.id)}" aria-label="${favs.has(ev.id) ? 'Quitar de guardados' : 'Guardar'}: ${esc(ev.t)}">${starSvg}</button>
+    </article>`;
   }).join('');
 }
 
