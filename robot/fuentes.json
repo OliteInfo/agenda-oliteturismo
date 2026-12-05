@@ -1,4 +1,6 @@
-[
+[  { "activa": true, "nombre": "Visita Navarra Media (agenda del Consorcio)", "tipo": "pagina", "url": "https://visitnavarramedia.com/agenda/", "pueblo": "" },
+  { "activa": true, "nombre": "Cultura Navarra", "tipo": "pagina", "url": "https://www.culturanavarra.es/es/agenda", "pueblo": "" },
+  { "activa": true, "nombre": "Definde (Diario de Navarra)", "tipo": "pagina", "url": "https://navarra.definde.com/eventos", "pueblo": "" },
   {  { "activa": true, "nombre": "Definde (Diario de Navarra)", "tipo": "pagina", "url": "https://navarra.definde.com/eventos", "pueblo": "" },
   { "activa": false, "nombre": "Cultura Navarra", "tipo": "explorar", "url": "https://www.culturanavarra.es", "pueblo": "" },
     "activa": true,
