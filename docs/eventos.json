@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05 22:23:08",
- "total": 4,
+ "generado": "2026-12-06 00:24:55",
+ "total": 5,
  "eventos": [
   {
    "id": "a87164dd377f8621",
@@ -55,6 +55,24 @@
    "precio": "",
    "descripcion": "Programación especial de Navidad en la localidad de Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
+  },
+  {
+   "id": "471e7d8f9bb67628",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Olentzero",
+   "inicio": "2026-12-24 18:00:00",
+   "fin": "2026-12-24 18:00:00",
+   "todoElDia": false,
+   "lugar": "Recorrido por el pueblo, Plaza y Casa de Cultura",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "fiestas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Recorrido del Olentzero por las calles de Olite, con bailables en la Plaza y final en la Casa de Cultura.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "d072e81cac039bf9",

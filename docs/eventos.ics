@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a87164dd377f8621@agenda-oliteinfo
-DTSTAMP:20261205T213418Z
+DTSTAMP:20261205T235403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Maximo Abete - Puente foral y de la Constitución
@@ -37,7 +37,7 @@ CATEGORIES:vino
 END:VEVENT
 BEGIN:VEVENT
 UID:6b2e1ba97347ce98@agenda-oliteinfo
-DTSTAMP:20261205T213418Z
+DTSTAMP:20261205T235403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Tubala Brass Week
@@ -50,7 +50,7 @@ CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261205T213418Z
+DTSTAMP:20261205T235403Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
@@ -62,8 +62,22 @@ URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
+UID:471e7d8f9bb67628@agenda-oliteinfo
+DTSTAMP:20261205T235403Z
+DTSTART;TZID=Europe/Madrid:20261224T180000
+SUMMARY:Olentzero
+LOCATION:Recorrido por el pueblo\, Plaza y Casa de Cultura\, Olite-Erriber
+ ri
+DESCRIPTION:Recorrido del Olentzero por las calles de Olite\, con bailable
+ s en la Plaza y final en la Casa de Cultura.\n\nPrecio: Gratuito\n\nFuent
+ e: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con el
+  organizador.
+URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
+CATEGORIES:fiestas
+END:VEVENT
+BEGIN:VEVENT
 UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261205T213418Z
+DTSTAMP:20261205T235403Z
 DTSTART;TZID=Europe/Madrid:20270116T090000
 SUMMARY:Ruta Syrah - Navargira
 LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
