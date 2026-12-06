@@ -1,0 +1,7 @@
+# EVENTOS COPIADOS A MANO
+# Pega debajo de estas líneas el texto que copies de la web del Ayuntamiento de Olite
+# (https://www.olite.es/eventos/) o de cualquier cartel, bando o programa.
+# No hace falta ordenarlo: el robot lo lee cada mañana y saca los eventos solo.
+# Las líneas que empiezan por # no se leen.
+# Consejo: cada vez, borra el texto antiguo y pega la lista completa de eventos que salga en la web.
+

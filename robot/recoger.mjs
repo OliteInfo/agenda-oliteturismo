@@ -9,6 +9,8 @@
 //   jsonld   → páginas de eventos con "etiquetas para Google" (schema.org Event)
 //   noticias → noticias de webs WordPress; la IA gratuita de Google (Gemini) saca los eventos
 //   pagina   → texto de una página de agenda o actividades; también lo lee la IA
+//   texto    → texto pegado a mano en un archivo del repositorio (por ejemplo, copiado de una web
+//              que no deja entrar al robot); también lo lee la IA
 // Las fuentes con tipo "explorar" se prueban solas y se apunta qué formato tienen.
 // La IA solo se usa si existe el secreto GEMINI_API_KEY, y solo con textos nuevos o cambiados:
 // lo ya leído se guarda en robot/cache-ia.json para no gastar cupo.
@@ -339,6 +341,29 @@ async function leerPagina(f) {
   return leerConIa(`${f.nombre}|pagina|${f.url}`, texto, contexto, { id: `${f.nombre}|pagina`, enlace: f.url });
 }
 
+/* ---------- Texto pegado a mano en un archivo del repositorio ---------- */
+async function leerTexto(f) {
+  let bruto = '';
+  try { bruto = await readFile(new URL('../' + f.archivo, import.meta.url), 'utf8'); } catch { return []; }
+  // Se ignoran las líneas de instrucciones, que empiezan por #.
+  const texto = bruto.split('\n').filter(l => !l.trim().startsWith('#')).join('\n').trim();
+  if (texto.length < 20) return [];
+  // Si es muy largo, se lee por trozos, cortando por líneas en blanco.
+  const trozos = [];
+  let actual = '';
+  for (const parte of texto.split(/\n\s*\n/)) {
+    if ((actual + '\n\n' + parte).length > 8000 && actual) { trozos.push(actual); actual = parte; }
+    else actual = actual ? actual + '\n\n' + parte : parte;
+  }
+  if (actual) trozos.push(actual);
+  const contexto = `Fuente: ${f.nombre}. Es texto copiado a mano de ${f.url}; la fecha de publicación es desconocida, así que usa la fecha de hoy como referencia y no incluyas eventos anteriores a hoy.` + (f.pueblo ? ` Si no se indica otro pueblo, los eventos son de ${PUEBLOS[f.pueblo]?.nombre || f.pueblo}.` : '');
+  const out = [];
+  for (let i = 0; i < trozos.length; i++) {
+    out.push(...await leerConIa(`${f.nombre}|texto|${i}`, recortar(trozos[i], 9000), contexto, { id: `${f.nombre}|texto|${i}`, enlace: f.url }));
+  }
+  return out;
+}
+
 /* ---------- Explorador: averigua qué formato tiene una web ---------- */
 async function explorar(url) {
   const base = url.replace(/\/+$/, '');
@@ -436,7 +461,7 @@ function calendarioIcal(eventos, ahora) {
 /* ---------- Principal ---------- */
 const fuentes = JSON.parse(await readFile(RUTA_FUENTES, 'utf8'));
 try { cache = JSON.parse(await readFile(RUTA_CACHE, 'utf8')); } catch { cache = {}; }
-const TIPOS = ['tec', 'ical', 'jsonld', 'noticias', 'pagina'];
+const TIPOS = ['tec', 'ical', 'jsonld', 'noticias', 'pagina', 'texto'];
 const ahora = horaNavarra();
 const hoy = ahora.slice(0, 10);
 const limite = sumarDias(hoy, DIAS_ADELANTE);
@@ -460,11 +485,12 @@ const ya = new Set();
 for (const f of fuentes.filter(f => f.activa && TIPOS.includes(f.tipo))) {
   let lista = [], nota = '';
   try {
-    if (['noticias', 'pagina'].includes(f.tipo) && !GEMINI_KEY) throw new Error('falta la clave GEMINI_API_KEY');
+    if (['noticias', 'pagina', 'texto'].includes(f.tipo) && !GEMINI_KEY) throw new Error('falta la clave GEMINI_API_KEY');
     lista = f.tipo === 'tec' ? await leerTec(f, hoy, limite)
       : f.tipo === 'ical' ? await leerIcal(f)
       : f.tipo === 'jsonld' ? await leerJsonLd(f)
       : f.tipo === 'noticias' ? await leerNoticias(f)
+      : f.tipo === 'texto' ? await leerTexto(f)
       : await leerPagina(f);
   } catch (e) {
     nota = 'Error: ' + e.message;
