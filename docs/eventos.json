@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-06 07:10:14",
- "total": 5,
+ "generado": "2026-12-06 23:24:20",
+ "total": 8,
  "eventos": [
   {
    "id": "a87164dd377f8621",
@@ -39,6 +39,60 @@
    "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
+   "id": "21a7dc389d8b6d7d",
+   "fuente": "Ayuntamiento de Olite (olite.es)",
+   "fuenteUrl": "https://www.olite.es/eventos/",
+   "titulo": "Exposición Corte & Esencia",
+   "inicio": "2026-12-06 16:00:00",
+   "fin": "2026-12-13 20:00:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura / Kultur etxea",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "cultura"
+   ],
+   "precio": "No indicado",
+   "descripcion": "Exposición artística abierta al público en la Casa de Cultura.",
+   "enlace": "https://www.olite.es/eventos/"
+  },
+  {
+   "id": "3e19b81ac4606d57",
+   "fuente": "Ayuntamiento de Olite (olite.es)",
+   "fuenteUrl": "https://www.olite.es/eventos/",
+   "titulo": "Txotxongilo eta objektu antzerkia",
+   "inicio": "2026-12-11 18:00:00",
+   "fin": "2026-12-11 18:00:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura / Kultur etxea",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "teatro"
+   ],
+   "precio": "No indicado",
+   "descripcion": "Espectáculo de teatro de marionetas y objetos.",
+   "enlace": "https://www.olite.es/eventos/"
+  },
+  {
+   "id": "b91a9bc8394aaeba",
+   "fuente": "Ayuntamiento de Olite (olite.es)",
+   "fuenteUrl": "https://www.olite.es/eventos/",
+   "titulo": "Curso contra rumores y discursos de odio",
+   "inicio": "2026-12-11 18:00:00",
+   "fin": "2026-12-15 20:00:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura / Kultur etxea",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "No indicado",
+   "descripcion": "Taller formativo para combatir discursos de odio, dirigido a mayores de 17 años.",
+   "enlace": "https://www.olite.es/eventos/"
+  },
+  {
    "id": "d19ff2df16064e1a",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
@@ -70,8 +124,8 @@
    "categorias": [
     "fiestas"
    ],
-   "precio": "Gratuito",
-   "descripcion": "Recorrido del Olentzero por las calles del pueblo con bailables en la plaza y final en la Casa de Cultura.",
+   "precio": "",
+   "descripcion": "Recorrido del Olentzero por las calles del pueblo, con bailables en la plaza y final en la Casa de Cultura.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {

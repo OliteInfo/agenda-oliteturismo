@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a87164dd377f8621@agenda-oliteinfo
-DTSTAMP:20261206T063447Z
+DTSTAMP:20261206T224815Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Maximo Abete - Puente foral y de la Constitución
@@ -37,7 +37,7 @@ CATEGORIES:vino
 END:VEVENT
 BEGIN:VEVENT
 UID:ded6708a29e421d2@agenda-oliteinfo
-DTSTAMP:20261206T063447Z
+DTSTAMP:20261206T224815Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Tubala Brass Week
@@ -49,8 +49,46 @@ URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
+UID:21a7dc389d8b6d7d@agenda-oliteinfo
+DTSTAMP:20261206T224815Z
+DTSTART;TZID=Europe/Madrid:20261206T160000
+DTEND;TZID=Europe/Madrid:20261213T200000
+SUMMARY:Exposición Corte & Esencia
+LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
+DESCRIPTION:Exposición artística abierta al público en la Casa de Cultura.
+ \n\nPrecio: No indicado\n\nFuente: Ayuntamiento de Olite (olite.es). Comp
+ rueba fecha\, hora y precio con el organizador.
+URL:https://www.olite.es/eventos/
+CATEGORIES:cultura
+END:VEVENT
+BEGIN:VEVENT
+UID:3e19b81ac4606d57@agenda-oliteinfo
+DTSTAMP:20261206T224815Z
+DTSTART;TZID=Europe/Madrid:20261211T180000
+SUMMARY:Txotxongilo eta objektu antzerkia
+LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
+DESCRIPTION:Espectáculo de teatro de marionetas y objetos.\n\nPrecio: No i
+ ndicado\n\nFuente: Ayuntamiento de Olite (olite.es). Comprueba fecha\, ho
+ ra y precio con el organizador.
+URL:https://www.olite.es/eventos/
+CATEGORIES:teatro
+END:VEVENT
+BEGIN:VEVENT
+UID:b91a9bc8394aaeba@agenda-oliteinfo
+DTSTAMP:20261206T224815Z
+DTSTART;TZID=Europe/Madrid:20261211T180000
+DTEND;TZID=Europe/Madrid:20261215T200000
+SUMMARY:Curso contra rumores y discursos de odio
+LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
+DESCRIPTION:Taller formativo para combatir discursos de odio\, dirigido a 
+ mayores de 17 años.\n\nPrecio: No indicado\n\nFuente: Ayuntamiento de Oli
+ te (olite.es). Comprueba fecha\, hora y precio con el organizador.
+URL:https://www.olite.es/eventos/
+CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261206T063447Z
+DTSTAMP:20261206T224815Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
@@ -63,20 +101,19 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:471e7d8f9bb67628@agenda-oliteinfo
-DTSTAMP:20261206T063447Z
+DTSTAMP:20261206T224815Z
 DTSTART;TZID=Europe/Madrid:20261224T180000
 SUMMARY:Olentzero
 LOCATION:Recorrido por el pueblo y Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Recorrido del Olentzero por las calles del pueblo con bailable
- s en la plaza y final en la Casa de Cultura.\n\nPrecio: Gratuito\n\nFuent
- e: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con el
-  organizador.
+DESCRIPTION:Recorrido del Olentzero por las calles del pueblo\, con bailab
+ les en la plaza y final en la Casa de Cultura.\n\nFuente: Olite.com.es (a
+ genda de Olite). Comprueba fecha\, hora y precio con el organizador.
 URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
 CATEGORIES:fiestas
 END:VEVENT
 BEGIN:VEVENT
 UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261206T063447Z
+DTSTAMP:20261206T224815Z
 DTSTART;TZID=Europe/Madrid:20270116T090000
 SUMMARY:Ruta Syrah - Navargira
 LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
