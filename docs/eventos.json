@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 00:24:55",
+ "generado": "2026-12-06 07:10:14",
  "total": 5,
  "eventos": [
   {
@@ -21,11 +21,11 @@
    "enlace": "https://visitnavarramedia.com/agenda/"
   },
   {
-   "id": "6b2e1ba97347ce98",
+   "id": "ded6708a29e421d2",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
    "titulo": "Tubala Brass Week",
-   "inicio": "2026-12-05 00:00:00",
+   "inicio": "2026-12-06 00:00:00",
    "fin": "2026-12-06 23:59:59",
    "todoElDia": true,
    "lugar": "Tafalla",
@@ -34,8 +34,8 @@
    "categorias": [
     "musica"
    ],
-   "precio": "",
-   "descripcion": "Festival internacional de música para instrumentos de viento metal en Tafalla.",
+   "precio": "Consultar",
+   "descripcion": "Festival de música de viento metal que se celebra en Tafalla.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
@@ -52,8 +52,8 @@
    "categorias": [
     "vida"
    ],
-   "precio": "",
-   "descripcion": "Programación especial de Navidad en la localidad de Olite.",
+   "precio": "Consultar",
+   "descripcion": "Eventos y celebraciones navideñas en la localidad de Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
@@ -64,14 +64,14 @@
    "inicio": "2026-12-24 18:00:00",
    "fin": "2026-12-24 18:00:00",
    "todoElDia": false,
-   "lugar": "Recorrido por el pueblo, Plaza y Casa de Cultura",
+   "lugar": "Recorrido por el pueblo y Casa de Cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "fiestas"
    ],
    "precio": "Gratuito",
-   "descripcion": "Recorrido del Olentzero por las calles de Olite, con bailables en la Plaza y final en la Casa de Cultura.",
+   "descripcion": "Recorrido del Olentzero por las calles del pueblo con bailables en la plaza y final en la Casa de Cultura.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
