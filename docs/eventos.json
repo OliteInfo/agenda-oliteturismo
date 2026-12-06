@@ -1,43 +1,7 @@
 {
- "generado": "2026-12-06 23:24:20",
- "total": 8,
+ "generado": "2026-12-07 00:02:37",
+ "total": 6,
  "eventos": [
-  {
-   "id": "a87164dd377f8621",
-   "fuente": "Visita Navarra Media (agenda del Consorcio)",
-   "fuenteUrl": "https://visitnavarramedia.com/agenda/",
-   "titulo": "Maximo Abete - Puente foral y de la Constitución",
-   "inicio": "2026-12-05 00:00:00",
-   "fin": "2026-12-06 23:59:59",
-   "todoElDia": true,
-   "lugar": "Bodegas Maximo Abete",
-   "pueblo": "sanmartin",
-   "puebloNombre": "San Martín de Unx",
-   "categorias": [
-    "vino"
-   ],
-   "precio": "",
-   "descripcion": "Actividades en bodega durante el puente foral y de la Constitución.",
-   "enlace": "https://visitnavarramedia.com/agenda/"
-  },
-  {
-   "id": "ded6708a29e421d2",
-   "fuente": "Turismo de Navarra",
-   "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
-   "titulo": "Tubala Brass Week",
-   "inicio": "2026-12-06 00:00:00",
-   "fin": "2026-12-06 23:59:59",
-   "todoElDia": true,
-   "lugar": "Tafalla",
-   "pueblo": "tafalla",
-   "puebloNombre": "Tafalla",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "Consultar",
-   "descripcion": "Festival de música de viento metal que se celebra en Tafalla.",
-   "enlace": "https://www.visitnavarra.es/es/agenda"
-  },
   {
    "id": "21a7dc389d8b6d7d",
    "fuente": "Ayuntamiento de Olite (olite.es)",
@@ -118,14 +82,14 @@
    "inicio": "2026-12-24 18:00:00",
    "fin": "2026-12-24 18:00:00",
    "todoElDia": false,
-   "lugar": "Recorrido por el pueblo y Casa de Cultura",
+   "lugar": "Recorrido por el pueblo, Plaza y Casa de Cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "fiestas"
    ],
-   "precio": "",
-   "descripcion": "Recorrido del Olentzero por las calles del pueblo, con bailables en la plaza y final en la Casa de Cultura.",
+   "precio": "Gratuito",
+   "descripcion": "Recorrido del Olentzero por las calles de Olite, con bailables en la Plaza y final en la Casa de Cultura.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
