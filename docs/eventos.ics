@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:21a7dc389d8b6d7d@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;TZID=Europe/Madrid:20261206T160000
 DTEND;TZID=Europe/Madrid:20261213T200000
 SUMMARY:Exposición Corte & Esencia
@@ -37,7 +37,7 @@ CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
 UID:3e19b81ac4606d57@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;TZID=Europe/Madrid:20261211T180000
 SUMMARY:Txotxongilo eta objektu antzerkia
 LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
@@ -49,7 +49,7 @@ CATEGORIES:teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:b91a9bc8394aaeba@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;TZID=Europe/Madrid:20261211T180000
 DTEND;TZID=Europe/Madrid:20261215T200000
 SUMMARY:Curso contra rumores y discursos de odio
@@ -62,34 +62,33 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
 LOCATION:Olite\, Olite-Erriberri
-DESCRIPTION:Eventos y celebraciones navideñas en la localidad de Olite.\n\
- nPrecio: Consultar\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora 
- y precio con el organizador.
+DESCRIPTION:Eventos y celebraciones navideñas en el municipio de Olite.\n\
+ nFuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el organ
+ izador.
 URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:471e7d8f9bb67628@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;TZID=Europe/Madrid:20261224T180000
 SUMMARY:Olentzero
-LOCATION:Recorrido por el pueblo\, Plaza y Casa de Cultura\, Olite-Erriber
- ri
-DESCRIPTION:Recorrido del Olentzero por las calles de Olite\, con bailable
- s en la Plaza y final en la Casa de Cultura.\n\nPrecio: Gratuito\n\nFuent
- e: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con el
-  organizador.
+LOCATION:Recorrido por el pueblo y Casa de Cultura\, Olite-Erriberri
+DESCRIPTION:Recorrido del Olentzero por el pueblo con bailables en la plaz
+ a y final en la Casa de Cultura.\n\nPrecio: Gratuito\n\nFuente: Olite.com
+ .es (agenda de Olite). Comprueba fecha\, hora y precio con el organizador
+ .
 URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
 CATEGORIES:fiestas
 END:VEVENT
 BEGIN:VEVENT
 UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261206T232541Z
+DTSTAMP:20261207T065841Z
 DTSTART;TZID=Europe/Madrid:20270116T090000
 SUMMARY:Ruta Syrah - Navargira
 LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
