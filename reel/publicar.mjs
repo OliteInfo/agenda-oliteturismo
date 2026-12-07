@@ -1,4 +1,5 @@
-// Publica en Instagram el último reel fabricado (docs/media/ultimo.json), por la vía oficial de Meta.
+// Publica en Instagram el último vídeo fabricado (docs/media/ultimo.json), por la vía oficial de Meta:
+// como historia, como reel o las dos cosas, según reel/config.json.
 // Necesita dos secretos en GitHub: IG_TOKEN (el token generado en la app de Meta) e IG_USER_ID
 // (el número de la cuenta de Instagram). URL_PUBLICA la pone el propio flujo de trabajo.
 //
@@ -51,16 +52,29 @@ for (let i = 0; ; i++) {
   await espera(15000);
 }
 
-// 4. Crear la publicación, esperar a que Instagram procese el vídeo y publicarla.
-const contenedor = await llamar('POST', `/${IG_USER_ID}/media`, {
-  media_type: 'REELS', video_url: video, cover_url: portada, caption: ultimo.texto, share_to_feed: 'true',
-});
-for (let i = 0; ; i++) {
-  await espera(15000);
-  const { status_code } = await llamar('GET', `/${contenedor.id}`, { fields: 'status_code' });
-  if (status_code === 'FINISHED') break;
-  if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error('Instagram no ha podido procesar el vídeo: ' + status_code);
-  if (i > 40) throw new Error('Instagram tarda demasiado en procesar el vídeo.');
+// 4. Publicar según reel/config.json: como historia, como reel o las dos cosas.
+const config = JSON.parse(await readFile(RAIZ + 'reel/config.json', 'utf8'));
+
+async function publicar(nombre, datos) {
+  const contenedor = await llamar('POST', `/${IG_USER_ID}/media`, datos);
+  // Instagram procesa el vídeo antes de dejar publicarlo.
+  for (let i = 0; ; i++) {
+    await espera(15000);
+    const { status_code } = await llamar('GET', `/${contenedor.id}`, { fields: 'status_code' });
+    if (status_code === 'FINISHED') break;
+    if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram no ha podido procesar el vídeo (${nombre}): ${status_code}`);
+    if (i > 40) throw new Error(`Instagram tarda demasiado en procesar el vídeo (${nombre}).`);
+  }
+  const publicado = await llamar('POST', `/${IG_USER_ID}/media_publish`, { creation_id: contenedor.id });
+  console.log(`${nombre} publicado en Instagram. Identificador: ${publicado.id}`);
 }
-const publicado = await llamar('POST', `/${IG_USER_ID}/media_publish`, { creation_id: contenedor.id });
-console.log('Reel publicado en Instagram. Identificador:', publicado.id);
+
+if (config.publicarHistoria !== false) {
+  await publicar('Historia', { media_type: 'STORIES', video_url: video });
+}
+if (config.publicarReel) {
+  await publicar('Reel', {
+    media_type: 'REELS', video_url: video, cover_url: portada, caption: ultimo.texto,
+    share_to_feed: config.reelEnFeed ? 'true' : 'false',
+  });
+}

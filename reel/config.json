@@ -1,5 +1,8 @@
 {
   "direccionVisible": "oliteinfo.com",
   "eventosPorDia": 3,
-  "hashtags": "#Olite #Erriberri #Navarra #ZonaMedia #NavarraMedia #QueHacerEnNavarra #PlanesEnNavarra #Oliteinfo"
+  "hashtags": "#Olite #Erriberri #Navarra #ZonaMedia #NavarraMedia #QueHacerEnNavarra #PlanesEnNavarra #Oliteinfo",
+  "publicarHistoria": true,
+  "publicarReel": false,
+  "reelEnFeed": false
 }
