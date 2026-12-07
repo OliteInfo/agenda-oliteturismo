@@ -1,33 +1,49 @@
 // Publica en Instagram el último reel fabricado (docs/media/ultimo.json), por la vía oficial de Meta.
-// Necesita estas claves secretas en GitHub: IG_TOKEN (permiso de publicación) e IG_USER_ID (número de la cuenta).
-// URL_PUBLICA es la dirección pública de la app (la pone el propio flujo de trabajo).
-// Al terminar renueva el permiso, que caduca a los 60 días, y lo deja en /tmp/nuevo-token.txt.
+// Necesita dos secretos en GitHub: IG_TOKEN (el token generado en la app de Meta) e IG_USER_ID
+// (el número de la cuenta de Instagram). URL_PUBLICA la pone el propio flujo de trabajo.
+//
+// Con SOLO_COMPROBAR=1 no publica nada: solo comprueba que el token funciona y muestra la cuenta.
+//
+// Sirve para los dos tipos de token de Meta: el del inicio de sesión unificado o de Facebook
+// (empieza por EA… y no caduca) y el del inicio de sesión de Instagram (empieza por IG…).
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 
 const RAIZ = new URL('..', import.meta.url).pathname;
-const { IG_TOKEN, IG_USER_ID, URL_PUBLICA } = process.env;
-const VERSION = process.env.IG_API_VERSION ? '/' + process.env.IG_API_VERSION : '';
-const API = 'https://graph.instagram.com' + VERSION;
+const IG_TOKEN = (process.env.IG_TOKEN || '').trim();
+const IG_USER_ID = (process.env.IG_USER_ID || '').trim();
+const VERSION = process.env.IG_API_VERSION || 'v27.0';
 const espera = ms => new Promise(r => setTimeout(r, ms));
 
-if (!IG_TOKEN || !IG_USER_ID) throw new Error('Faltan las claves IG_TOKEN o IG_USER_ID en los secretos del repositorio.');
-const ultimo = JSON.parse(await readFile(RAIZ + 'docs/media/ultimo.json', 'utf8'));
-const base = URL_PUBLICA.replace(/\/+$/, '') + '/';
-const video = base + ultimo.video, portada = base + ultimo.portada;
+if (!IG_TOKEN || !IG_USER_ID) throw new Error('Faltan los secretos IG_TOKEN o IG_USER_ID en GitHub (Settings → Secrets and variables → Actions).');
+
+const esInstagram = IG_TOKEN.startsWith('IG');
+const API = esInstagram ? 'https://graph.instagram.com' : `https://graph.facebook.com/${VERSION}`;
 
 async function llamar(metodo, ruta, datos = {}) {
-  const url = new URL(API + ruta);
-  const cuerpo = new URLSearchParams({ ...datos, access_token: IG_TOKEN });
+  const parametros = new URLSearchParams({ ...datos, access_token: IG_TOKEN });
   const r = metodo === 'GET'
-    ? await fetch(url + '?' + cuerpo)
-    : await fetch(url, { method: 'POST', body: cuerpo });
-  const j = await r.json();
-  if (!r.ok || j.error) throw new Error(`Instagram respondió ${r.status}: ${JSON.stringify(j.error || j)}`);
+    ? await fetch(`${API}${ruta}?${parametros}`)
+    : await fetch(`${API}${ruta}`, { method: 'POST', body: parametros });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) {
+    const e = j.error || {};
+    throw new Error(`Instagram respondió ${r.status}: ${e.message || JSON.stringify(j)}${e.code ? ' (código ' + e.code + ')' : ''}`);
+  }
   return j;
 }
 
-// 1. Esperar a que el vídeo esté ya publicado en la web (GitHub Pages tarda un poco).
+// 1. Comprobar que el token funciona y es de la cuenta correcta.
+const cuenta = await llamar('GET', `/${IG_USER_ID}`, { fields: 'username' });
+console.log(`Conexión con Instagram correcta: cuenta @${cuenta.username} (${esInstagram ? 'token de Instagram' : 'token de Meta'}).`);
+if (process.env.SOLO_COMPROBAR) process.exit(0);
+
+// 2. Datos del último reel.
+const ultimo = JSON.parse(await readFile(RAIZ + 'docs/media/ultimo.json', 'utf8'));
+const base = String(process.env.URL_PUBLICA || '').replace(/\/+$/, '') + '/';
+const video = base + ultimo.video, portada = base + ultimo.portada;
+
+// 3. Esperar a que el vídeo esté publicado en la web (GitHub Pages tarda un poco).
 for (let i = 0; ; i++) {
   const r = await fetch(video, { method: 'HEAD' }).catch(() => null);
   if (r && r.ok) break;
@@ -35,7 +51,7 @@ for (let i = 0; ; i++) {
   await espera(15000);
 }
 
-// 2. Crear la publicación, esperar a que Instagram procese el vídeo y publicarla.
+// 4. Crear la publicación, esperar a que Instagram procese el vídeo y publicarla.
 const contenedor = await llamar('POST', `/${IG_USER_ID}/media`, {
   media_type: 'REELS', video_url: video, cover_url: portada, caption: ultimo.texto, share_to_feed: 'true',
 });
@@ -48,13 +64,3 @@ for (let i = 0; ; i++) {
 }
 const publicado = await llamar('POST', `/${IG_USER_ID}/media_publish`, { creation_id: contenedor.id });
 console.log('Reel publicado en Instagram. Identificador:', publicado.id);
-
-// 3. Renovar el permiso para que no caduque nunca.
-try {
-  const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(IG_TOKEN)}`);
-  const j = await r.json();
-  if (j.access_token) { await writeFile('/tmp/nuevo-token.txt', j.access_token); console.log('Permiso renovado.'); }
-  else console.log('No se ha podido renovar el permiso:', JSON.stringify(j.error || j));
-} catch (e) {
-  console.log('No se ha podido renovar el permiso:', e.message);
-}
