@@ -1,0 +1,74 @@
+name: Reel semanal para Instagram
+
+on:
+  schedule:
+    - cron: '0 8 * * 4'    # cada jueves hacia las 9:00 en invierno (10:00 en verano), hora de Navarra
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: 'Publicar en Instagram (desmárcalo para fabricar solo el vídeo y revisarlo)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: agenda
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Comprobar la conexión con Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          SOLO_COMPROBAR: '1'
+        run: node reel/publicar.mjs
+
+      - name: Instalar el navegador y ffmpeg
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Fabricar el reel
+        id: reel
+        run: node reel/fabricar.mjs
+
+      - name: Guardar el reel
+        run: |
+          git config user.name "robot-agenda"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Reel semanal $(date -u +%F)"
+          git pull --rebase -X theirs
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publicar la app y el vídeo
+        id: despliegue
+        uses: actions/deploy-pages@v4
+
+      - name: Publicar en Instagram
+        if: steps.reel.outputs.hay_reel == 'true' && (github.event_name == 'schedule' || inputs.publicar)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          URL_PUBLICA: ${{ steps.despliegue.outputs.page_url }}
+        run: node reel/publicar.mjs
