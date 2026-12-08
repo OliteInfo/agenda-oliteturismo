@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08 07:17:58",
- "total": 7,
+ "generado": "2026-12-08 14:02:00",
+ "total": 6,
  "eventos": [
   {
    "id": "21a7dc389d8b6d7d",
@@ -19,24 +19,6 @@
    "precio": "No indicado",
    "descripcion": "Exposición artística abierta al público en la Casa de Cultura.",
    "enlace": "https://www.olite.es/eventos/"
-  },
-  {
-   "id": "fa89ca697a3bf586",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "celebración religiosa de santa maría",
-   "inicio": "2026-12-08 12:30:00",
-   "fin": "2026-12-08 12:30:00",
-   "todoElDia": false,
-   "lugar": "Santa María",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "visitas"
-   ],
-   "precio": "",
-   "descripcion": "Celebración religiosa en la iglesia de Santa María.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "3e19b81ac4606d57",

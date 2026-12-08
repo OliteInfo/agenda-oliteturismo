@@ -1,12 +1,12 @@
 # Informe del robot
 
-Última ejecución: 2026-12-08 07:17:58 (hora de Navarra)
+Última ejecución: 2026-12-08 14:02:00 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
 | Ayuntamiento de Olite (olite.es) | texto | 4 | 3 | ya ha pasado: 1 |  |
 | Visita Navarra Media (agenda del Consorcio) | pagina | 1 | 0 | ya ha pasado: 1 |  |
-| Olite.com.es (agenda de Olite) | pagina | 2 | 2 | 0 |  |
+| Olite.com.es (agenda de Olite) | pagina | 2 | 1 | ya ha pasado: 1 |  |
 | Navarra Cultural Weekend | noticias | 141 | 0 | fuera de la merindad o sin pueblo claro: 136, ya ha pasado: 5 |  |
 | Red de Actividades de la Zona Media | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Consorcio Zona Media | noticias | 9 | 0 | ya ha pasado: 7, fuera de la merindad o sin pueblo claro: 1, dato dudoso: 1 |  |
@@ -26,7 +26,7 @@
 | Ayuntamiento de Milagro | noticias | 0 | 0 | 0 | Sin eventos leídos |
 | Ayuntamiento de Funes | pagina | 0 | 0 | 0 | Sin eventos leídos |
 
-Total en la agenda: 7 eventos.
+Total en la agenda: 6 eventos.
 
 Consultas a la IA en esta ejecución: 3 (modelo: gemini-2.5-flash-lite).
 
