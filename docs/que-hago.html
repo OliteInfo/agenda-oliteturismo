@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué hago en Olite? · Agenda Olite</title>
+<meta name="description" content="Planes en Olite a tu medida: qué ver, Olite con niños, naturaleza, enoturismo, rutas BTT, fiestas y alrededores, con los eventos de la agenda.">
+<link href="fuentes/fuentes.css" rel="stylesheet">
+<style>
+:root{ --wine:#8B1A1F; --wine-deep:#5E1014; --soft:#F4ECEA; --bg:#F6F1EF; --surface:#FFFFFF; --ink:#161616; --muted:#5A5A5A; --line:#E4D9D6; --head-soft:#F3DADB }
+*{ box-sizing:border-box }
+[hidden]{ display:none !important }
+html{ scroll-behavior:smooth }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:"Outfit","Segoe UI",system-ui,sans-serif; font-size:17px; line-height:1.45 }
+.envoltorio{ max-width:680px; margin:0 auto; padding:0 20px 48px }
+.cab{ background:var(--wine); color:#fff; margin:0 calc(50% - 50vw); padding:24px max(20px, calc(50vw - 320px)) 0 }
+.cab h1{ margin:0; font-family:"Fraunces",Georgia,serif; font-weight:700; font-size:clamp(2.2rem,8vw,3rem); line-height:1; letter-spacing:-.02em }
+.cab p{ margin:8px 0 0; color:var(--head-soft); max-width:46ch }
+.cab svg{ display:block; width:calc(100% + 2 * max(20px, calc(50vw - 320px))); margin:16px calc(-1 * max(20px, calc(50vw - 320px))) 0; height:48px }
+fieldset{ border:0; margin:26px 0 0; padding:0 }
+legend{ font-family:"Fraunces",Georgia,serif; font-weight:700; font-size:1.3rem; margin-bottom:10px; padding:0 }
+legend small{ display:block; font-family:"Outfit",sans-serif; font-weight:400; font-size:.88rem; color:var(--muted); margin-top:2px }
+.opciones{ display:flex; flex-wrap:wrap; gap:8px }
+.op{ min-height:44px; padding:0 16px; border-radius:999px; border:1px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; font-size:.97rem; cursor:pointer }
+.op[aria-pressed="true"]{ background:var(--wine); border-color:var(--wine); color:#fff; font-weight:700 }
+.op:focus-visible, .boton:focus-visible, a:focus-visible{ outline:2px solid var(--wine); outline-offset:2px }
+.boton{ display:block; width:100%; margin-top:28px; min-height:52px; border:0; border-radius:999px; background:var(--wine); color:#fff; font:inherit; font-weight:700; font-size:1.05rem; cursor:pointer }
+.boton:hover{ background:var(--wine-deep) }
+.boton:disabled{ opacity:.5; cursor:default }
+.aviso{ margin:10px 0 0; font-size:.9rem; color:var(--muted); text-align:center }
+#resultado{ margin-top:36px; scroll-margin-top:16px }
+#resultado h2{ font-family:"Fraunces",Georgia,serif; font-size:1.7rem; line-height:1.1; margin:0 0 6px }
+#resultado h3{ font-family:"Fraunces",Georgia,serif; font-size:1.25rem; margin:28px 0 10px }
+.resumen{ color:var(--muted); margin:0 }
+.ficha{ display:grid; grid-template-columns:56px 1fr; gap:14px; background:var(--surface); border-radius:18px; padding:14px; box-shadow:0 2px 10px rgba(80,20,25,.08); margin-top:12px }
+.sello{ border-radius:12px; background:var(--soft); color:var(--wine); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8px 0; line-height:1; height:fit-content }
+.sello b{ font-family:"Fraunces",Georgia,serif; font-size:1.5rem }
+.sello span{ font-size:.7rem; font-weight:500; text-transform:uppercase; letter-spacing:.08em; margin-top:3px }
+.sello svg{ width:26px; height:26px }
+.meta{ display:block; font-size:.82rem; font-weight:700; color:var(--wine) }
+.titulo{ display:block; font-family:"Fraunces",Georgia,serif; font-weight:700; font-size:1.12rem; line-height:1.2; margin:2px 0 }
+.texto{ display:block; color:var(--muted); font-size:.93rem }
+.enlaces{ display:flex; gap:14px; margin-top:6px; font-size:.9rem }
+.enlaces a{ color:var(--wine); font-weight:700 }
+.vacio{ background:var(--surface); border-radius:18px; padding:16px; color:var(--muted); margin-top:12px }
+.consejo{ background:var(--soft); border-radius:18px; padding:16px 18px; margin-top:12px }
+.consejo b{ color:var(--wine) }
+.acciones{ display:flex; flex-wrap:wrap; gap:10px; margin-top:24px }
+.secundario{ min-height:44px; padding:0 18px; border-radius:999px; border:1px solid var(--wine); background:transparent; color:var(--wine); font:inherit; font-weight:700; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center }
+.pie{ margin-top:36px; font-size:.85rem; color:var(--muted) }
+.guia{ margin-top:44px; scroll-margin-top:16px }
+.guia > h2{ font-family:"Fraunces",Georgia,serif; font-size:1.7rem; line-height:1.1; margin:0 0 6px }
+.guia > p{ color:var(--muted); margin:0 }
+.guia h3{ font-family:"Fraunces",Georgia,serif; font-size:1.25rem; margin:26px 0 4px }
+.mapa{ display:block; width:100%; height:380px; border:0; border-radius:18px; margin-top:14px; background:var(--soft) }
+.etiqueta{ display:inline-block; margin-left:6px; padding:1px 8px; border-radius:999px; background:var(--wine); color:#fff; font-size:.72rem; font-weight:700; vertical-align:middle }
+.indice{ display:flex; flex-wrap:wrap; gap:8px; margin-top:22px }
+body.solo-guia .cab-form, body.solo-guia #formulario, body.solo-guia .temas-caja{ display:none }
+.temas-caja{ margin-top:40px }
+.temas-caja h2{ font-family:"Fraunces",Georgia,serif; font-size:1.4rem; margin:0 0 12px }
+.temas{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px }
+.tema{ display:flex; align-items:center; gap:10px; min-height:56px; padding:10px 12px; border-radius:14px; background:var(--surface); color:var(--ink); text-decoration:none; font-weight:700; font-size:.95rem; line-height:1.2; box-shadow:0 2px 8px rgba(80,20,25,.06) }
+.tema:hover{ background:var(--soft) }
+.tema svg{ width:22px; height:22px; flex-shrink:0; color:var(--wine) }
+.volver{ display:inline-block; margin-top:18px; color:var(--wine); font-weight:700 }
+.pie p{ margin:0 0 10px; max-width:62ch }
+.pie b{ color:var(--ink) }
+.pie-enlaces{ display:flex; flex-wrap:wrap; gap:6px 16px }
+.pie-enlaces a{ color:var(--wine); font-weight:700 }
+.mapa-aviso{ background:var(--soft); border-radius:18px; padding:16px 18px; margin-top:12px }
+.mapa-aviso p{ margin:0 0 10px; color:var(--muted); font-size:.92rem }
+.listado{ background:var(--surface); border-radius:18px; padding:6px 18px 14px; box-shadow:0 2px 10px rgba(80,20,25,.08); margin-top:10px }
+.listado h4{ margin:14px 0 6px; font-size:.82rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--wine) }
+.listado ul{ list-style:none; margin:0; padding:0; columns:2; column-gap:18px }
+.listado li{ break-inside:avoid; padding:3px 0; font-size:.95rem }
+.compartir{ margin-top:22px; background:var(--surface); border-radius:18px; padding:16px 18px; box-shadow:0 2px 10px rgba(80,20,25,.08) }
+.boton-wa{ display:inline-flex; align-items:center; min-height:44px; padding:0 18px; border-radius:999px; background:#1F7A45; color:#fff; font-weight:700; text-decoration:none }
+.boton-wa:hover{ background:#17603A }
+</style>
+</head>
+<body>
+<header class="cab">
+  <h1>¿Qué hago en Olite?</h1>
+  <p>Dinos con quién vienes, qué te gusta y cuándo, y te proponemos un plan en Olite y su zona.</p>
+  <svg viewBox="0 0 390 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#5E1014" d="M0 80V52h9.2v4h9.2v-4h9.2v4h9.2v-4h9.2V80Z M38 80V30h4.4v4h4.4v-4h4.4v4h4.4v-4h4.4V80Z M70 80V44h12v4h12v-4h12v4h12v-4h12V80Z M122 80V18h6v4h6v-4h6v4h6v-4h6V80Z M160 80V38h14v4h14v-4h14v4h14v-4h14V80Z M238 80V46h5.2v4h5.2v-4h5.2v4h5.2v-4h5.2V80Z M274 80V40h8v4h8v-4h8v4h8v-4h8V80Z M320 80V50h6v4h6v-4h6v4h6v-4h6V80Z M356 80V56h8v4h8v-4h8v4h8v-4h8V80Z M262 46 L276 16 L290 46Z M300 40 L316 6 L332 40Z"/></svg>
+</header>
+
+<main class="envoltorio">
+  <div id="formulario">
+  <fieldset>
+    <legend>¿Con quién vienes?</legend>
+    <div class="opciones" data-grupo="quien" data-tipo="uno">
+      <button type="button" class="op" data-valor="pareja" aria-pressed="false">En pareja</button>
+      <button type="button" class="op" data-valor="familia" aria-pressed="false">Con niños</button>
+      <button type="button" class="op" data-valor="amigos" aria-pressed="false">Con amigos</button>
+      <button type="button" class="op" data-valor="solo" aria-pressed="false">Solo</button>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>¿Qué te gusta?<small>Puedes elegir varias.</small></legend>
+    <div class="opciones" data-grupo="gustos" data-tipo="varios">
+      <button type="button" class="op" data-valor="historia" aria-pressed="false">Historia y patrimonio</button>
+      <button type="button" class="op" data-valor="vino" aria-pressed="false">Vino y enoturismo</button>
+      <button type="button" class="op" data-valor="naturaleza" aria-pressed="false">Naturaleza y excursiones</button>
+      <button type="button" class="op" data-valor="btt" aria-pressed="false">Rutas en bici (BTT)</button>
+      <button type="button" class="op" data-valor="fiestas" aria-pressed="false">Fiestas, música y teatro</button>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>¿Cuándo vienes?</legend>
+    <div class="opciones" data-grupo="cuando" data-tipo="uno">
+      <button type="button" class="op" data-valor="hoy" aria-pressed="false">Hoy</button>
+      <button type="button" class="op" data-valor="manana" aria-pressed="false">Mañana</button>
+      <button type="button" class="op" data-valor="finde" aria-pressed="false">Este fin de semana</button>
+      <button type="button" class="op" data-valor="semana" aria-pressed="false">En los próximos 7 días</button>
+    </div>
+  </fieldset>
+
+  <button type="button" class="boton" id="ver" disabled>Ver mi plan</button>
+  <p class="aviso" id="aviso">Elige una opción en cada pregunta.</p>
+
+  <section id="resultado" aria-live="polite" hidden></section>
+  </div>
+
+  <section class="temas-caja" aria-labelledby="t-temas">
+    <h2 id="t-temas">Explora Olite por temas</h2>
+    <div class="temas" id="temas"></div>
+  </section>
+
+  <div id="guias"></div>
+
+  <footer class="pie">
+    <p><b>De dónde sale la información.</b> Los eventos se recogen cada día, de forma automática, de agendas públicas de la zona (Ayuntamiento de Olite, Consorcio Zona Media, Turismo de Navarra, Cultura Navarra y otras) y cada uno indica su fuente. Los lugares, rutas, fiestas, bodegas, restaurantes y alojamientos son una selección de Oliteinfo. Horarios, precios y aperturas pueden cambiar: compruébalos antes de ir.</p>
+    <p><b>Tu privacidad.</b> Esta página no usa cookies ni guarda lo que eliges: tu plan se prepara en tu propio dispositivo. Solo si abres el mapa de parques se carga Google Maps, y si compartes el plan, se abre WhatsApp o la app que elijas.</p>
+    <p class="pie-enlaces">
+      <a href="#" data-pie="fuentes" target="_blank" rel="noopener">Fuentes de datos</a>
+      <a href="#" data-pie="privacidad" target="_blank" rel="noopener">Privacidad</a>
+      <a href="#" data-pie="aviso-legal" target="_blank" rel="noopener">Aviso legal</a>
+      <a href="#" data-pie="contacto" target="_top">¿Falta algo o hay un error? Escríbenos</a>
+    </p>
+    <p>© Oliteinfo · Información turística de Olite</p>
+  </footer>
+</main>
+
+<script>
+/* =====================================================================
+   CONTENIDO: lugares, parques, bodegas, rutas y fiestas.
+   Para añadir algo, copia una línea y cambia los textos.
+   guias: en qué guías aparece · tipos: con qué gustos encaja en el plan
+   ninos: true si encaja bien con niños · cerca: true si está fuera de Olite
+   enlace: página con más información (opcional) · destacado: true para quien pague por salir primero
+   ===================================================================== */
+const OLITEINFO = 'https://oliteinfo.com';
+const ITEMS = [
+  // Olite: historia y patrimonio
+  { nombre: 'Palacio Real de Olite', pueblo: 'Olite', icono: 'lugar', guias: ['historia', 'ninos'], tipos: ['historia'], ninos: true, enlace: OLITEINFO + '/palacio-real-de-olite/',
+    texto: 'El gran castillo-palacio de los reyes de Navarra, con sus torres, patios y galerías. La visita imprescindible.' },
+  { nombre: 'Iglesia de Santa María la Real', pueblo: 'Olite', icono: 'lugar', guias: ['historia'], tipos: ['historia'], enlace: OLITEINFO + '/iglesias-de-olite/',
+    texto: 'Junto al palacio, con una de las portadas góticas más bonitas de Navarra.' },
+  { nombre: 'Iglesia de San Pedro', pueblo: 'Olite', icono: 'lugar', guias: ['historia'], tipos: ['historia'], enlace: OLITEINFO + '/iglesias-de-olite/',
+    texto: 'Con su torre rematada en aguja, una de las siluetas más reconocibles de Olite.' },
+  { nombre: 'Torre del Chapitel', pueblo: 'Olite', icono: 'lugar', guias: ['historia', 'ninos'], tipos: ['historia'], ninos: true, enlace: OLITEINFO + '/torre-del-chapitel/',
+    texto: 'Torre medieval del casco antiguo, uno de los símbolos de Olite. Consulta si está abierta para subir.' },
+  { nombre: 'Galerías Medievales', pueblo: 'Olite', icono: 'lugar', guias: ['historia', 'ninos'], tipos: ['historia'], ninos: true,
+    texto: 'Galerías subterráneas bajo la Plaza Carlos III. Muy curiosas para ir con niños.' },
+  { nombre: 'Palacio de los Teobaldos', pueblo: 'Olite', icono: 'lugar', guias: ['historia'], tipos: ['historia'], enlace: OLITEINFO + '/palacio-de-los-teobaldos/',
+    texto: 'El palacio viejo de Olite, junto al Palacio Real.' },
+  { nombre: 'Conventos y monasterios', pueblo: 'Olite', icono: 'lugar', guias: ['historia'], tipos: ['historia'], sinMapa: true, enlace: OLITEINFO + '/conventos-y-monasterios/',
+    texto: 'Olite conserva varios conventos históricos, como el de San Francisco.' },
+  { nombre: 'Casco histórico, murallas y Plaza Carlos III', pueblo: 'Olite', icono: 'lugar', guias: ['historia'], tipos: ['historia', 'vino', 'fiestas'], ninos: true,
+    texto: 'Paseo por la Rúa Mayor y los restos de las murallas hasta la plaza, con terrazas a la sombra del palacio.' },
+  { nombre: 'Enozentrum y oficina de turismo', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo', 'historia', 'ninos'], tipos: ['vino', 'historia'], ninos: true,
+    enlace: 'https://enozentrum.navarra.es/es/',
+    texto: 'Centro de la cultura del vino de Navarra, en un edificio del siglo XVII junto al Palacio Real, en la Plaza de los Teobaldos. Entrada gratuita. Es también punto de información turística.' },
+
+  // Bodegas de Olite (fichas de oliteinfo.com/bodegas-olite)
+  { nombre: 'Bodegas Ochoa', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: ['vino'], visitas: true, enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'Bodega familiar fundada en 1845. Visitas guiadas y catas, y un espacio para tomar sus vinos con una tapa.' },
+  { nombre: 'Bodegas Marco Real', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: ['vino'], visitas: true, enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'Visitas guiadas con su Sala de los Aromas y cata. A dos minutos del centro, con aparcamiento.' },
+  { nombre: 'Bodegas Pagos de Araiz', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: ['vino'], visitas: true, enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'En un edificio de estilo château a las afueras de Olite, con pequeñas producciones. Catas y visitas.' },
+  { nombre: 'Bodegas Piedemonte', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: [], enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'Fundada en 1992 por un grupo de viticultores, en un edificio moderno a la entrada de Olite. Consulta si hacen visitas.' },
+  { nombre: 'Cooperativa Olitense – Vega del Castillo', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: [], enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'La primera bodega cooperativa de Navarra, fundada en 1910. Consulta si hacen visitas.' },
+  { nombre: 'Bodegas Cosecheros Reunidos', pueblo: 'Olite', icono: 'vino', guias: ['enoturismo'], tipos: [], enlace: OLITEINFO + '/bodegas-olite/',
+    texto: 'Fundada en 1913, una de las más antiguas de Navarra, con vinos artesanales. Consulta si hacen visitas.' },
+
+  // Parques de Olite (mapa de Oliteinfo)
+  { nombre: 'Parque de la Feria', pueblo: 'Olite', icono: 'parque', guias: ['ninos'], tipos: [], ninos: true, parque: true,
+    texto: 'Columpios, tobogán, tirolina y zona de juegos.' },
+  { nombre: 'Parque de la Moraleja', pueblo: 'Olite', icono: 'parque', guias: ['ninos'], tipos: [], ninos: true, parque: true,
+    texto: 'Zona de juegos con toboganes y columpios, muy cerca de un aparcamiento y del centro.' },
+  { nombre: 'Parque Municipal', pueblo: 'Olite', icono: 'parque', guias: ['ninos'], tipos: [], ninos: true, parque: true,
+    texto: 'Zonas de juegos, columpios, zona de recreo y jardín.' },
+
+  // Naturaleza y excursiones
+  { nombre: 'Paseo entre viñedos', pueblo: 'Alrededores de Olite', icono: 'ruta', guias: ['naturaleza', 'enoturismo'], tipos: ['naturaleza', 'vino'], ninos: true, sinMapa: true,
+    texto: 'Los caminos que rodean Olite se pierden entre viñas. Especialmente bonito en la vendimia, en septiembre y octubre.' },
+  { nombre: 'Laguna de Pitillas', pueblo: 'Pitillas', icono: 'ruta', guias: ['naturaleza', 'ninos', 'alrededores'], tipos: ['naturaleza'], ninos: true, cerca: true,
+    texto: 'Reserva natural con observatorios para ver aves. Paseo tranquilo y muy agradecido con niños.' },
+  { nombre: 'Ujué y sus miradores', pueblo: 'Ujué', icono: 'ruta', guias: ['naturaleza', 'historia', 'alrededores'], tipos: ['naturaleza', 'historia', 'vino'], ninos: true, cerca: true,
+    texto: 'Pueblo medieval en lo alto de un cerro, con su santuario-fortaleza y vistas enormes. Famoso también por sus migas.' },
+  { nombre: 'Dólmenes de Artajona', pueblo: 'Artajona', icono: 'ruta', guias: ['naturaleza', 'historia'], tipos: ['naturaleza', 'historia'], cerca: true,
+    texto: 'Dólmenes prehistóricos en la sierra de Artajona, buena excusa para una excursión por el campo.' },
+
+  // Rutas en bici (BTT)
+  { nombre: 'Red BTT de la Zona Media', pueblo: 'Zona Media', icono: 'bici', guias: ['btt'], tipos: ['btt'], sinMapa: true,
+    enlace: 'https://btt.navarramedia.es/es/index.html',
+    texto: 'Rutas señalizadas para bici de montaña, de fáciles a muy difíciles, y una gran ruta perimetral por toda la zona. Antes de salir, consulta sus avisos: algunas rutas tienen tramos afectados por las obras del tren.' },
+  { nombre: 'Ruta BTT por la Zona Media', pueblo: 'Desde Olite', icono: 'bici', guias: ['btt'], tipos: ['btt'], sinMapa: true,
+    enlace: OLITEINFO + '/ruta-btt-zona-media/',
+    texto: 'Nuestra propuesta de ruta en bici para descubrir la zona desde Olite.' },
+
+  // Alrededores
+  { nombre: 'Cerco de Artajona', pueblo: 'Artajona', icono: 'lugar', guias: ['alrededores', 'historia'], tipos: ['historia'], ninos: true, cerca: true,
+    texto: 'Recinto amurallado medieval con sus torreones, sobre el pueblo.' },
+  { nombre: 'Tafalla', pueblo: 'Tafalla', icono: 'lugar', guias: ['alrededores'], tipos: ['historia', 'fiestas', 'vino'], cerca: true,
+    texto: 'La capital de la merindad: Plaza de Navarra, la iglesia de Santa María y ambiente de bares.' },
+  { nombre: 'Ciudad romana de Andelos', pueblo: 'Mendigorría', icono: 'lugar', guias: ['alrededores', 'historia'], tipos: ['historia'], ninos: true, cerca: true,
+    texto: 'Yacimiento romano con restos de la ciudad y de su sistema de agua.' },
+  { nombre: 'San Martín de Unx', pueblo: 'San Martín de Unx', icono: 'lugar', guias: ['alrededores', 'enoturismo'], tipos: ['vino', 'historia'], cerca: true,
+    texto: 'Pueblo de bodegas y viñedos, con un casco antiguo en cuesta muy bonito.' },
+];
+
+/* Comer y dormir en Olite: solo se mencionan, sin enlaces a sus webs. Para saber más, a las páginas de oliteinfo.com.
+   Para añadir uno, escribe su nombre en el grupo que toque. */
+const COMER = {
+  'Restaurantes': ['Asador Sidrería Erri-Berri', 'Casa del Preboste', 'El Rincón de la Joyosa', 'La Muralla', 'Merindad de Olite',
+    'Parador de Olite', 'Restaurante Casa Zanito', 'Restaurante Ducay', 'Restaurante Gambarte'],
+  'Bares y pinchos': ['Bar Katixa', 'Bar La Fragua', 'Bar La Torre', 'Bar Orly', 'Bar Tokizar', 'Bar Txipi', 'Bar-Restaurante La Chica',
+    'Café & Tapas Olite', 'El Rincón de Fer', 'Los Lebreles de Don Carlos', 'Mesón el Sol'],
+  'Pastelerías y cafeterías': ['Cafetería Heladería Xabier', 'Casa Cayón', 'Casa Vidaurre', 'Degustación de Café', 'Panadería Ainara'],
+};
+const DORMIR = {
+  'Hoteles': ['Hotel Ducay', 'Hotel El Juglar', 'Hotel García-Ramírez', 'Hotel La Joyosa Guarda', 'Hotel Merindad de Olite', 'Parador de Turismo Príncipe de Viana'],
+  'Hostales y B&B': ['B&B La Atalaya', 'Hostal Rural Villavieja'],
+  'Apartamentos': ['Apartamento La Torre', 'Apartamentos Ducay', 'Apartamentos Lorione'],
+  'Casas rurales': ['Casa Ronda del Castillo', 'Casa Rosaenea', 'Casa Rural La Nava', 'Casa Rural Los Olivos'],
+  'Camping y autocaravanas': ['Camping de Olite', 'Área de autocaravanas de Olite'],
+};
+const PAGINA_RESTAURANTES = OLITEINFO + '/restaurantes-en-olite/';
+const PAGINA_ALOJAMIENTOS = OLITEINFO + '/alojamientos-en-olite-donde-dormir/';
+
+/* Fiestas de Olite (mes aproximado; las fechas exactas, en la agenda) */
+const FIESTAS = [
+  { nombre: 'Carnaval Rural', mes: 'Carnaval', texto: 'Fiesta que data del año 1600, con su comparsa de personajes persiguiendo al «malo» por las calles, acompañados por la Banda de Música.' },
+  { nombre: 'Semana Santa', mes: 'Semana Santa', texto: 'Actos en las iglesias de San Pedro y Santa María, Vía Crucis y procesión el Viernes Santo. Es cuando más visitantes recibe Olite.' },
+  { nombre: 'Romería a Santa Brígida', mes: 'Mayo', texto: 'El sábado más cercano al 22 de mayo: misa en la ermita del monte, reparto de panes y el típico caldero de cordero por cuadrillas.' },
+  { nombre: 'Fiestas de la Juventud', mes: 'Junio', texto: 'El último fin de semana de junio: comidas populares en la plaza, encierro de vacas, música y charanga.' },
+  { nombre: 'Festival de Teatro de Olite', mes: 'Julio', texto: 'Teatro en el escenario de la Cava, el Palacio Real y otros rincones, con compañías locales, nacionales e internacionales.' },
+  { nombre: 'Fiestas Medievales', mes: 'Agosto', texto: 'Entre el primer y el segundo fin de semana de agosto: mercado medieval, desfiles, torneos y cenas de época.' },
+  { nombre: 'Virgen del Cólera', mes: '26 de agosto', texto: 'Festividad de la patrona de Olite, con origen en 1885.' },
+  { nombre: 'Fiesta de la Vendimia', mes: 'Septiembre', texto: 'El primer fin de semana de septiembre: desfile, pregón, prensada de la uva y mosto. Las bodegas abren sus puertas.' },
+  { nombre: 'Fiestas del Día del Niño', mes: 'Septiembre', texto: 'El fin de semana antes de las patronales, dedicado a los niños: cohete txiki, hinchables, disfraces, carrozas y encierro txiki.', ninos: true },
+  { nombre: 'Fiestas Patronales', mes: '13 al 19 de septiembre', texto: 'En honor a la Exaltación de la Santa Cruz: cohete el día 13 a mediodía, charanga, gigantes y cabezudos, verbenas y comidas populares.' },
+  { nombre: 'Navidad en Olite', mes: 'Diciembre', texto: 'Belenes, conciertos, la llegada del Olentzero y la cabalgata de Reyes.' },
+];
+
+/* Guías: el orden aquí es el orden en la página */
+const GUIAS = [
+  { id: 'historia', icono: 'lugar', titulo: 'Qué ver en Olite', intro: 'Lo imprescindible de la villa medieval.', enlace: [OLITEINFO + '/que-ver-en-olite/', 'Más sobre qué ver en Olite'] },
+  { id: 'ninos', icono: 'parque', titulo: 'Olite con niños', intro: 'Parques, planes y sitios para disfrutar en familia.', mapa: true },
+  { id: 'naturaleza', icono: 'ruta', titulo: 'Naturaleza y excursiones', intro: 'Viñedos, lagunas, miradores y paseos por el campo.' },
+  { id: 'enoturismo', icono: 'vino', titulo: 'Enoturismo', intro: 'Olite es tierra de vino de la D.O. Navarra. Reserva siempre antes de ir a una visita o cata.', enlace: [OLITEINFO + '/bodegas-olite/', 'Más sobre las bodegas de Olite'] },
+  { id: 'btt', icono: 'bici', titulo: 'Rutas en BTT', intro: 'La Zona Media tiene una red de rutas señalizadas para bici de montaña.', enlace: ['https://btt.navarramedia.es/es/index.html', 'Ver todas las rutas BTT'] },
+  { id: 'fiestas', icono: 'fiesta', titulo: 'Fiestas de Olite', intro: 'Las fiestas de Olite a lo largo del año. Los programas y las fechas de cada edición, en la agenda.', enlace: [OLITEINFO + '/olite-y-sus-fiestas/', 'Más sobre las fiestas de Olite'] },
+  { id: 'comer', icono: 'plato', titulo: 'Comer y dormir', intro: 'Restaurantes, bares y alojamientos de Olite.' },
+  { id: 'alrededores', icono: 'lugar', titulo: 'Alrededores de Olite', intro: 'Pueblos y lugares a pocos minutos en coche.', enlace: [OLITEINFO + '/olite-y-alrededores/', 'Más sobre los alrededores de Olite'] },
+];
+const MAPA_PARQUES = 'https://www.google.com/maps/d/embed?mid=1r4TcMQQDOXlw6kDRboVnrmkahRM';
+const AGENDA = OLITEINFO + '/agenda-olite/';
+const PAGINA_PLANIFICADOR = OLITEINFO + '/que-hacer-en-olite/'; // la página de tu web donde está el planificador
+const BASE_AGENDA = 'https://oliteinfo.github.io/agenda-oliteturismo/'; // la app de la agenda, con fuentes, privacidad y aviso legal
+document.querySelectorAll('[data-pie]').forEach(a => {
+  a.href = a.dataset.pie === 'contacto' ? OLITEINFO + '/contacto/' : BASE_AGENDA + '#' + a.dataset.pie;
+});
+
+/* ---------- Qué categorías de la agenda encajan con cada gusto ---------- */
+const CATS = { historia: ['visitas', 'cultura'], vino: ['vino'], naturaleza: ['naturaleza'], btt: ['deporte', 'naturaleza'], fiestas: ['fiestas', 'musica', 'teatro', 'cultura'] };
+const NOMBRE_CAT = { fiestas:'Fiestas', teatro:'Teatro', musica:'Música', vino:'Vino', visitas:'Visitas', naturaleza:'Naturaleza', cultura:'Cultura', infantil:'Con niños', deporte:'Deporte', vida:'Vida local' };
+const GUSTO_TEXTO = { historia: 'la historia', vino: 'el vino', naturaleza: 'la naturaleza', btt: 'la bici', fiestas: 'el ambiente festivo' };
+const CONSEJOS = {
+  pareja: 'Termina el día con una cena en el casco histórico y un paseo nocturno junto al palacio iluminado.',
+  familia: 'El palacio, las Galerías Medievales y los parques encantan a los niños. Lleva calzado cómodo: hay muchas escaleras.',
+  amigos: 'Por la tarde, la Plaza Carlos III y la Rúa Mayor son el sitio para tomar algo y probar el vino de la zona.',
+  solo: 'Madruga para ver el palacio con calma y aprovecha para subir a Ujué al atardecer.',
+};
+
+/* =====================================================================
+   FUNCIONAMIENTO
+   ===================================================================== */
+const elegido = { quien: null, gustos: new Set(), cuando: null };
+const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+const dia = n => { const d = new Date(hoy); d.setDate(d.getDate() + n); return d; };
+const fmt = o => new Intl.DateTimeFormat('es-ES', o);
+const fecha = s => new Date(String(s).slice(0, 10) + 'T00:00:00');
+const mapa = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q + ', Navarra');
+let EVENTOS = [];
+fetch('eventos.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(j => { EVENTOS = j.eventos || []; }).catch(() => {});
+
+const ICONOS = {
+  lugar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+  parque: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20V8l4-4 4 4v12M14 20l6-10M14 14h5M4 20h16"/></svg>',
+  vino: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 01-6 0zM12 13v7M8.5 20h7"/></svg>',
+  ruta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-12 4 7 3-4 5 9z"/></svg>',
+  bici: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7M10 9l2 7h-6M13 6h3"/></svg>',
+  plato: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 3v8a2 2 0 004 0V3M7 11v10M17 3c-2 0-3 2-3 5s1 4 3 4v9"/></svg>',
+  fiesta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20l5-14 9 9zM14 4l1 2M19 6l-2 1M20 11l-2-.5"/></svg>',
+};
+
+function fichaItem(i) {
+  const meta = i.visitas ? 'Visitas y catas · ' + i.pueblo : (i.parque ? 'Parque · Olite' : i.pueblo);
+  const enlaces = [];
+  if (!i.sinMapa) enlaces.push(`<a href="${mapa(i.nombre + ', ' + i.pueblo)}" target="_blank" rel="noopener">Cómo llegar</a>`);
+  if (i.enlace) enlaces.push(`<a href="${esc(i.enlace)}" target="${i.enlace.startsWith(OLITEINFO) ? '_top' : '_blank'}" rel="noopener">Más información</a>`);
+  return `<article class="ficha">
+    <div class="sello" aria-hidden="true">${ICONOS[i.icono] || ICONOS.lugar}</div>
+    <div><span class="meta">${esc(meta)}</span><span class="titulo">${esc(i.nombre)}${i.destacado ? '<span class="etiqueta">Recomendado</span>' : ''}</span>
+    <span class="texto">${esc(i.texto)}</span>${enlaces.length ? `<span class="enlaces">${enlaces.join('')}</span>` : ''}</div>
+  </article>`;
+}
+const fichaFiesta = f => `<article class="ficha">
+  <div class="sello" aria-hidden="true">${ICONOS.fiesta}</div>
+  <div><span class="meta">${esc(f.mes)} · Olite</span><span class="titulo">${esc(f.nombre)}</span><span class="texto">${esc(f.texto)}</span></div>
+</article>`;
+const ordenar = l => [...l].sort((a, b) => (b.destacado ? 2 : 0) + (b.visitas ? 1 : 0) - (a.destacado ? 2 : 0) - (a.visitas ? 1 : 0));
+
+/* ---------- Guías ---------- */
+function pintarGuias(solo) {
+  document.getElementById('temas').innerHTML = GUIAS.map(g => `<a class="tema" href="?seccion=${g.id}" data-seccion="${g.id}">${ICONOS[g.icono]}<span>${esc(g.titulo)}</span></a>`).join('');
+  if (!solo) { document.getElementById('guias').innerHTML = ''; return; }
+  document.getElementById('guias').innerHTML = GUIAS.filter(g => !solo || g.id === solo).map(g => {
+    let cuerpo = '';
+    if (g.id === 'comer') {
+      const listado = (grupos, titulo, pagina) => `<h3>${titulo}</h3><div class="listado">` +
+        Object.entries(grupos).map(([grupo, nombres]) => `<h4>${esc(grupo)}</h4><ul>${nombres.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`).join('') +
+        `</div><div class="acciones"><a class="secundario" href="${pagina}" target="_top">Más información en Oliteinfo</a></div>`;
+      cuerpo = listado(COMER, 'Dónde comer', PAGINA_RESTAURANTES) + listado(DORMIR, 'Dónde dormir', PAGINA_ALOJAMIENTOS);
+    } else if (g.id === 'fiestas') cuerpo = FIESTAS.map(fichaFiesta).join('') + `<div class="acciones"><a class="secundario" href="${AGENDA}" target="_top">Ver la agenda</a></div>`;
+    else if (g.id === 'ninos') {
+      const parques = ITEMS.filter(i => i.parque), otros = ITEMS.filter(i => i.guias.includes('ninos') && !i.parque);
+      const fiestaNinos = FIESTAS.filter(f => f.ninos).map(fichaFiesta).join('');
+      cuerpo = `<h3>Mapa de parques</h3><div class="mapa-aviso" id="mapa-aviso">
+          <p>El mapa es de Google Maps. Al abrirlo, Google puede usar sus propias cookies.</p>
+          <button type="button" class="secundario" data-cargar-mapa>Ver el mapa de parques</button></div>`
+        + parques.map(fichaItem).join('') + `<h3>Planes que les encantan</h3>` + otros.map(fichaItem).join('') + fiestaNinos;
+    } else cuerpo = ordenar(ITEMS.filter(i => i.guias.includes(g.id))).map(fichaItem).join('');
+    const enlace = g.enlace ? `<div class="acciones"><a class="secundario" href="${esc(g.enlace[0])}" target="${g.enlace[0].startsWith(OLITEINFO) ? '_top' : '_blank'}" rel="noopener">${esc(g.enlace[1])}</a></div>` : '';
+    return `<section class="guia" id="${g.id}" aria-label="${esc(g.titulo)}">
+      ${cuerpo}${enlace}
+      <a class="volver" href="?" data-volver>← Volver al planificador</a>
+    </section>`;
+  }).join('');
+}
+
+/* ---------- Botones de opciones ---------- */
+document.querySelectorAll('.opciones').forEach(g => {
+  g.addEventListener('click', e => {
+    const b = e.target.closest('.op'); if (!b) return;
+    const grupo = g.dataset.grupo;
+    if (g.dataset.tipo === 'uno') {
+      g.querySelectorAll('.op').forEach(x => x.setAttribute('aria-pressed', x === b));
+      elegido[grupo] = b.dataset.valor;
+    } else {
+      const activo = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', activo);
+      activo ? elegido.gustos.add(b.dataset.valor) : elegido.gustos.delete(b.dataset.valor);
+    }
+    const listo = elegido.quien && elegido.cuando && elegido.gustos.size;
+    document.getElementById('ver').disabled = !listo;
+    document.getElementById('aviso').hidden = !!listo;
+  });
+});
+
+function rango(cuando) {
+  if (cuando === 'hoy') return [hoy, hoy, 'hoy'];
+  if (cuando === 'manana') return [dia(1), dia(1), 'mañana'];
+  if (cuando === 'semana') return [hoy, dia(6), 'los próximos 7 días'];
+  const wd = hoy.getDay();
+  const ini = wd === 0 || wd >= 5 ? new Date(hoy) : dia(5 - wd);
+  const fin = wd === 0 ? new Date(hoy) : dia(7 - wd);
+  return [ini, fin, 'este fin de semana'];
+}
+
+/* ---------- El plan ---------- */
+function plan() {
+  const [ini, fin, texto] = rango(elegido.cuando);
+  const gustos = elegido.gustos;
+  const cats = new Set([...gustos].flatMap(g => CATS[g]));
+  const conNinos = elegido.quien === 'familia';
+
+  const eventos = EVENTOS.map(e => ({ ...e, i: fecha(e.inicio), f: fecha(e.fin || e.inicio) }))
+    .filter(e => e.f >= ini && e.i <= fin)
+    .map(e => {
+      const c = e.categorias || [];
+      let p = c.some(x => cats.has(x)) ? 3 : 0;
+      if (conNinos && c.includes('infantil')) p += 3;
+      if (!conNinos && c.includes('infantil')) p -= 1;
+      if (e.pueblo === 'olite') p += 1;
+      return { ...e, p, visto: e.i < ini ? ini : e.i };
+    })
+    .filter(e => e.p > 0).sort((a, b) => b.p - a.p || a.visto - b.visto).slice(0, 5)
+    .sort((a, b) => a.visto - b.visto || a.inicio.localeCompare(b.inicio));
+
+  const variosDias = +ini !== +fin;
+  const lugares = ITEMS
+    .filter(i => !i.parque && (i.nombre === 'Palacio Real de Olite' || i.tipos.some(t => gustos.has(t))))
+    .filter(i => !conNinos || i.ninos)
+    .map(i => ({ ...i, p: i.tipos.filter(t => gustos.has(t)).length * 2 + (i.cerca ? 0 : 2) + (i.nombre === 'Palacio Real de Olite' ? 3 : 0) + (i.destacado ? 2 : 0) + (i.visitas ? 1 : 0) }))
+    .sort((a, b) => b.p - a.p)
+    .slice(0, variosDias ? 7 : 5);
+
+  return { texto, eventos, lugares, conNinos };
+}
+
+function textoPlan(texto, eventos, lugares) {
+  const l = [`Nuestro plan en Olite para ${texto}:`, ''];
+  for (const e of eventos) {
+    const d = fmt({ weekday: 'short', day: 'numeric' }).format(e.visto);
+    const h = e.todoElDia || +e.i !== +e.f ? '' : ' ' + e.inicio.slice(11, 16).replace(/^0/, '');
+    l.push(`• ${d}${h}: ${e.titulo} (${e.puebloNombre})`);
+  }
+  for (const i of lugares) l.push(`• ${i.nombre}${i.cerca ? ' (' + i.pueblo + ')' : ''}`);
+  l.push('', 'Hazte el tuyo en ' + PAGINA_PLANIFICADOR);
+  return l.join('\n');
+}
+
+function pintar() {
+  const { texto, eventos, lugares, conNinos } = plan();
+  const quien = { pareja: 'en pareja', familia: 'con niños', amigos: 'con amigos', solo: 'solo' }[elegido.quien];
+  const gustos = [...elegido.gustos].map(g => GUSTO_TEXTO[g]).join(', ').replace(/, ([^,]*)$/, ' y $1');
+  const caja = document.getElementById('resultado');
+  caja.innerHTML = `
+    <h2>Tu plan para ${esc(texto)}</h2>
+    <p class="resumen">Vienes ${esc(quien)} y te gusta ${esc(gustos)}.</p>
+
+    <h3>Qué hay esos días</h3>
+    ${eventos.length ? eventos.map(e => {
+      const varios = +e.i !== +e.f;
+      const hora = varios ? 'Hasta el ' + fmt({ day: 'numeric', month: 'long' }).format(e.f) : (e.todoElDia ? 'Todo el día' : e.inicio.slice(11, 16).replace(/^0/, ''));
+      const lugar = e.lugar && e.lugar !== e.puebloNombre ? `${e.lugar}, ${e.puebloNombre}` : e.puebloNombre;
+      return `<article class="ficha">
+        <div class="sello" aria-hidden="true"><b>${e.visto.getDate()}</b><span>${fmt({ month: 'short' }).format(e.visto).replace('.', '')}</span></div>
+        <div><span class="meta">${esc(hora)} · ${esc(NOMBRE_CAT[(e.categorias || [])[0]] || 'Plan')}</span>
+        <span class="titulo">${esc(e.titulo)}</span><span class="texto">${esc(lugar)}</span>
+        ${e.enlace ? `<span class="enlaces"><a href="${esc(e.enlace)}" target="_blank" rel="noopener">Más información</a></span>` : ''}</div>
+      </article>`;
+    }).join('') : `<div class="vacio">No hemos encontrado eventos de ese tipo para ${esc(texto)}, pero con estas propuestas tienes plan de sobra. Echa también un vistazo a la agenda completa.</div>`}
+
+    <h3>Imprescindibles para ti</h3>
+    ${lugares.map(fichaItem).join('')}
+    ${conNinos ? `<h3>Parques para que jueguen</h3>${ITEMS.filter(i => i.parque).map(fichaItem).join('')}` : ''}
+
+    <div class="consejo"><b>Un consejo:</b> ${esc(CONSEJOS[elegido.quien])}</div>
+    <div class="consejo"><b>Para comer y dormir:</b> mira nuestra selección de <a href="${PAGINA_RESTAURANTES}" target="_top">restaurantes</a> y <a href="${PAGINA_ALOJAMIENTOS}" target="_top">alojamientos</a> en Olite.</div>
+
+    <div class="compartir">
+      <b>¿Vienes con alguien? Compárteles el plan</b>
+      <div class="acciones" style="margin-top:10px">
+        <a class="boton-wa" href="https://wa.me/?text=${encodeURIComponent(textoPlan(texto, eventos, lugares))}" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+        ${navigator.share ? '<button type="button" class="secundario" id="compartir">Compartir…</button>' : ''}
+      </div>
+    </div>
+
+    <div class="acciones">
+      <a class="secundario" href="${AGENDA}" target="_top">Ver toda la agenda</a>
+      <button type="button" class="secundario" id="otra">Probar otra combinación</button>
+    </div>`;
+  caja.hidden = false;
+  caja.scrollIntoView({ behavior: 'smooth' });
+  const bc = document.getElementById('compartir');
+  if (bc) bc.onclick = () => navigator.share({ title: 'Nuestro plan en Olite', text: textoPlan(texto, eventos, lugares) }).catch(() => {});
+  document.getElementById('otra').onclick = () => { window.scrollTo({ top: 0, behavior: 'smooth' }); if (window.parent !== window) window.parent.postMessage({ agendaOliteArriba: true }, '*'); };
+}
+document.getElementById('ver').addEventListener('click', pintar);
+
+/* ---------- Guías: se abren en la misma página (y con ?seccion=… directamente, para páginas propias) ---------- */
+const CAB = { h1: document.querySelector('.cab h1').textContent, p: document.querySelector('.cab p').textContent, title: document.title };
+
+function mostrar(id, desdeClic) {
+  const g = GUIAS.find(x => x.id === id);
+  pintarGuias(g ? g.id : null);
+  document.body.classList.toggle('solo-guia', !!g);
+  document.querySelector('.cab h1').textContent = g ? g.titulo : CAB.h1;
+  document.querySelector('.cab p').textContent = g ? g.intro : CAB.p;
+  document.title = g ? g.titulo + ' · Agenda Olite' : CAB.title;
+  if (desdeClic) {
+    try { history.pushState({ seccion: id || null }, '', g ? '?seccion=' + g.id : location.pathname); } catch (e) {}
+    window.scrollTo(0, 0);
+    if (window.parent !== window) window.parent.postMessage({ agendaOliteArriba: true }, '*');
+  }
+}
+
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-cargar-mapa]')) {
+    document.getElementById('mapa-aviso').outerHTML = `<iframe class="mapa" title="Mapa de los parques de Olite" src="${MAPA_PARQUES}"></iframe>`;
+    return;
+  }
+  const tema = e.target.closest('[data-seccion]');
+  if (tema) { e.preventDefault(); mostrar(tema.dataset.seccion, true); return; }
+  if (e.target.closest('[data-volver]')) { e.preventDefault(); mostrar(null, true); }
+});
+window.addEventListener('popstate', () => mostrar(new URLSearchParams(location.search).get('seccion')));
+mostrar(new URLSearchParams(location.search).get('seccion'));
+
+/* Si la página está incrustada en oliteinfo.com, avisa de su altura para que el marco se ajuste solo. */
+if (window.parent !== window) {
+  const avisar = () => window.parent.postMessage({ agendaOliteAltura: document.documentElement.scrollHeight }, '*');
+  new ResizeObserver(avisar).observe(document.body);
+  window.addEventListener('load', avisar);
+}
+</script>
+</body>
+</html>
