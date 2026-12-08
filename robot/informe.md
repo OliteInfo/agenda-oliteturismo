@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última ejecución: 2026-12-08 01:06:47 (hora de Navarra)
+Última ejecución: 2026-12-08 07:17:58 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
@@ -28,6 +28,6 @@
 
 Total en la agenda: 7 eventos.
 
-Consultas a la IA en esta ejecución: 10 (modelo: gemini-2.5-flash-lite).
+Consultas a la IA en esta ejecución: 3 (modelo: gemini-2.5-flash-lite).
 
 Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2026-12-08)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2026-12-08))

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 01:06:47",
+ "generado": "2026-12-08 07:17:58",
  "total": 7,
  "eventos": [
   {
@@ -21,20 +21,20 @@
    "enlace": "https://www.olite.es/eventos/"
   },
   {
-   "id": "6d53dd1095a99f0f",
+   "id": "fa89ca697a3bf586",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Celebración religiosa",
+   "titulo": "celebración religiosa de santa maría",
    "inicio": "2026-12-08 12:30:00",
    "fin": "2026-12-08 12:30:00",
    "todoElDia": false,
-   "lugar": "Iglesia de Santa María",
+   "lugar": "Santa María",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "visitas"
    ],
-   "precio": "Gratuito",
+   "precio": "",
    "descripcion": "Celebración religiosa en la iglesia de Santa María.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
@@ -93,21 +93,21 @@
    "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
-   "id": "471e7d8f9bb67628",
+   "id": "79cdb1eb6df61cdd",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Olentzero",
+   "titulo": "olentzero",
    "inicio": "2026-12-24 18:00:00",
    "fin": "2026-12-24 18:00:00",
    "todoElDia": false,
-   "lugar": "Recorrido por el pueblo y Plaza",
+   "lugar": "Plaza y Casa de Cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "fiestas"
    ],
-   "precio": "Gratuito",
-   "descripcion": "Recorrido del Olentzero por el pueblo con bailables en la plaza y final en la Casa de Cultura.",
+   "precio": "",
+   "descripcion": "Recorrido de Olentzero por el pueblo, bailables en la plaza y regreso a la Casa de Cultura.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
