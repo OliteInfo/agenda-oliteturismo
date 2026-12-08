@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Próximos planes · Agenda Olite</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Bloque para incrustar en la portada de oliteinfo.com. Opciones en la dirección:
+   ?n=4           cuántos planes mostrar (de 1 a 8)
+   ?pueblo=olite  solo los de un pueblo (por defecto, toda la merindad)
+   ?agenda=URL    a dónde lleva el botón (por defecto, la página Agenda Olite) */
+:root{ --wine:#8B1A1F; --wine-deep:#5E1014; --soft:#F4ECEA; --bg:#FFFFFF; --ink:#161616; --muted:#5A5A5A; --line:#EDE4E1; }
+*{ box-sizing:border-box }
+html,body{ margin:0; background:transparent }
+body{ font-family:"Outfit","Segoe UI",system-ui,sans-serif; color:var(--ink) }
+.bloque{ background:var(--bg); border:1px solid var(--line); border-radius:20px; overflow:hidden; max-width:720px; margin:0 auto }
+.cab{ background:var(--wine); color:#fff; padding:18px 20px 16px; display:flex; justify-content:space-between; align-items:flex-end; gap:12px }
+.cab h2{ margin:0; font-family:"Fraunces",Georgia,serif; font-weight:700; font-size:clamp(1.35rem,4.5vw,1.7rem); line-height:1.05; letter-spacing:-.01em }
+.cab p{ margin:4px 0 0; font-size:.9rem; color:#F3DADB }
+.lista{ list-style:none; margin:0; padding:6px 8px }
+.lista li + li{ border-top:1px solid var(--line) }
+.plan{ display:grid; grid-template-columns:52px 1fr; gap:14px; align-items:center; padding:12px; color:inherit; text-decoration:none; border-radius:12px }
+.plan:hover{ background:#FBF7F6 }
+.plan:focus-visible{ outline:2px solid var(--wine); outline-offset:2px }
+.sello{ border-radius:10px; background:var(--soft); color:var(--wine); text-align:center; padding:7px 0; line-height:1 }
+.sello.hoy{ background:var(--wine); color:#fff }
+.sello b{ display:block; font-family:"Fraunces",Georgia,serif; font-size:1.4rem }
+.sello span{ display:block; margin-top:3px; font-size:.68rem; font-weight:500; text-transform:uppercase; letter-spacing:.08em }
+.meta{ display:block; font-size:.8rem; font-weight:700; color:var(--wine) }
+.titulo{ display:block; margin-top:2px; font-family:"Fraunces",Georgia,serif; font-weight:700; font-size:1.05rem; line-height:1.2 }
+.lugar{ display:block; margin-top:2px; font-size:.88rem; color:var(--muted) }
+.pie{ padding:6px 20px 18px }
+.boton{ display:block; text-align:center; background:var(--wine); color:#fff; text-decoration:none; font-weight:700; border-radius:999px; padding:12px 18px }
+.boton:hover{ background:var(--wine-deep) }
+.vacio{ padding:22px 20px; color:var(--muted); text-align:center }
+</style>
+</head>
+<body>
+<section class="bloque" aria-labelledby="titulo-bloque">
+  <div class="cab">
+    <div>
+      <h2 id="titulo-bloque">Próximos planes en Olite</h2>
+      <p>y en los pueblos de su merindad</p>
+    </div>
+  </div>
+  <ul class="lista" id="lista" aria-live="polite"><li class="vacio">Cargando la agenda…</li></ul>
+  <div class="pie"><a class="boton" id="boton" href="https://oliteinfo.com/agenda-olite/" target="_top">Ver toda la agenda</a></div>
+</section>
+<script>
+const P = new URLSearchParams(location.search);
+const N = Math.min(8, Math.max(1, parseInt(P.get('n') || '4', 10) || 4));
+const PUEBLO = (P.get('pueblo') || '').toLowerCase();
+const AGENDA = P.get('agenda') || 'https://oliteinfo.com/agenda-olite/';
+const NOMBRES = { fiestas:'Fiestas', teatro:'Teatro', musica:'Música', vino:'Vino', visitas:'Visitas', naturaleza:'Naturaleza', cultura:'Cultura', infantil:'Con niños', deporte:'Deporte', vida:'Vida local' };
+
+document.getElementById('boton').href = AGENDA;
+if (PUEBLO && PUEBLO !== 'olite') document.querySelector('.cab p').textContent = '';
+
+const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+const fecha = s => new Date(String(s).slice(0, 10) + 'T00:00:00');
+const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+const manana = new Date(hoy); manana.setDate(manana.getDate() + 1);
+const mes = d => new Intl.DateTimeFormat('es-ES', { month: 'short' }).format(d).replace('.', '');
+const largo = d => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long' }).format(d);
+
+async function cargar(){
+  const lista = document.getElementById('lista');
+  try {
+    const r = await fetch('eventos.json?v=' + Date.now(), { cache: 'no-store' });
+    const { eventos = [] } = await r.json();
+    const planes = eventos
+      .filter(e => !PUEBLO || e.pueblo === PUEBLO)
+      .map(e => ({ ...e, ini: fecha(e.inicio), fin: fecha(e.fin || e.inicio) }))
+      .filter(e => e.fin >= hoy)
+      .map(e => ({ ...e, visto: e.ini < hoy ? hoy : e.ini }))
+      .sort((a, b) => a.visto - b.visto || a.inicio.localeCompare(b.inicio))
+      .slice(0, N);
+    if (!planes.length){ lista.innerHTML = '<li class="vacio">Pronto habrá nuevos planes. ¡Vuelve en unos días!</li>'; return; }
+    lista.innerHTML = planes.map(e => {
+      const esHoy = +e.visto === +hoy, esManana = +e.visto === +manana;
+      const varios = +e.ini !== +e.fin;
+      const partes = [];
+      if (esHoy) partes.push('Hoy'); else if (esManana) partes.push('Mañana');
+      partes.push(varios ? 'Hasta el ' + largo(e.fin) : (e.todoElDia ? 'Todo el día' : e.inicio.slice(11, 16).replace(/^0/, '')));
+      partes.push(NOMBRES[(e.categorias || [])[0]] || 'Plan');
+      const lugar = e.lugar && e.lugar !== e.puebloNombre ? `${e.lugar}, ${e.puebloNombre}` : e.puebloNombre;
+      return `<li><a class="plan" href="${esc(AGENDA)}" target="_top">
+        <span class="sello${esHoy ? ' hoy' : ''}" aria-hidden="true"><b>${e.visto.getDate()}</b><span>${mes(e.visto)}</span></span>
+        <span><span class="meta">${esc(partes.join(' · '))}</span><span class="titulo">${esc(e.titulo)}</span><span class="lugar">${esc(lugar)}</span></span>
+      </a></li>`;
+    }).join('');
+  } catch (err){
+    lista.innerHTML = '<li class="vacio">Consulta todos los planes en la agenda.</li>';
+  }
+}
+cargar();
+</script>
+</body>
+</html>
