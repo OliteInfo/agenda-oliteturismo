@@ -11,6 +11,8 @@
 //   pagina   → texto de una página de agenda o actividades; también lo lee la IA
 //   texto    → texto pegado a mano en un archivo del repositorio (por ejemplo, copiado de una web
 //              que no deja entrar al robot); también lo lee la IA
+//   buzon    → las respuestas de un formulario de Google (la hoja publicada como CSV), donde se pegan
+//              los mensajes de WhatsApp, carteles o bandos; cada mensaje lo lee la IA
 // Las fuentes con tipo "explorar" se prueban solas y se apunta qué formato tienen.
 // La IA solo se usa si existe el secreto GEMINI_API_KEY, y solo con textos nuevos o cambiados:
 // lo ya leído se guarda en robot/cache-ia.json para no gastar cupo.
@@ -364,6 +366,54 @@ async function leerTexto(f) {
   return out;
 }
 
+/* ---------- Buzón: respuestas de un formulario de Google publicadas como CSV ---------- */
+const DIAS_BUZON = 60; // solo se leen los mensajes enviados en los últimos días
+
+function leerCsv(texto) {
+  const filas = [];
+  let fila = [], campo = '', comillas = false;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (comillas) {
+      if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
+      else if (c === '"') comillas = false;
+      else campo += c;
+    } else if (c === '"') comillas = true;
+    else if (c === ',') { fila.push(campo); campo = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && texto[i + 1] === '\n') i++;
+      fila.push(campo); filas.push(fila); fila = []; campo = '';
+    } else campo += c;
+  }
+  if (campo || fila.length) { fila.push(campo); filas.push(fila); }
+  return filas.filter(f => f.some(x => x.trim()));
+}
+
+/** «9/12/2026 10:15:32» o «2026-12-09 10:15:32» → «2026-12-09». */
+function fechaMarca(m) {
+  const a = String(m || '').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+  if (a) return `${a[3]}-${a[2].padStart(2, '0')}-${a[1].padStart(2, '0')}`;
+  const b = String(m || '').match(/(\d{4})-(\d{2})-(\d{2})/);
+  return b ? b[0] : '';
+}
+
+async function leerBuzon(f) {
+  const r = await get(f.url);
+  if (!r.ok) throw new Error('no se pudo leer la hoja del buzón (¿está publicada como CSV?)');
+  const filas = leerCsv(r.text).slice(1); // la primera fila son los títulos de las columnas
+  const desde = sumarDias(horaNavarra().slice(0, 10), -DIAS_BUZON);
+  const out = [];
+  for (const fila of filas) {
+    const enviado = fechaMarca(fila[0]);
+    const mensaje = fila.slice(1).join('\n').trim();
+    if (!mensaje || (enviado && enviado < desde)) continue;
+    const contexto = `Fuente: ${f.nombre}. Mensaje con avisos de eventos enviado el ${enviado || 'día de hoy'} (usa esa fecha para entender «hoy», «mañana», «este sábado»…). No incluyas eventos anteriores a hoy.` + (f.pueblo ? ` Si no se indica otro pueblo, los eventos son de ${PUEBLOS[f.pueblo]?.nombre || f.pueblo}.` : '');
+    const id = huella(fila[0] + '|' + mensaje);
+    out.push(...await leerConIa(`${f.nombre}|buzon|${id}`, recortar(mensaje, 8000), contexto, { id: `${f.nombre}|${id}`, enlace: f.enlace || '' }));
+  }
+  return out;
+}
+
 /* ---------- Explorador: averigua qué formato tiene una web ---------- */
 async function explorar(url) {
   const base = url.replace(/\/+$/, '');
@@ -414,7 +464,8 @@ function preparar(n, f, ahora, limite) {
   if (!PUEBLOS[pueblo]) return { motivo: 'fuera de la merindad o sin pueblo claro' };
   if (!/^\d{4}-\d{2}-\d{2}/.test(n.inicio || '')) return { motivo: 'fecha no válida' };
   const fin = n.fin || n.inicio;
-  if (fin < ahora) return { motivo: 'ya ha pasado' };
+  // Un evento sin hora de final sigue en la agenda hasta que acaba su día.
+  if ((fin === n.inicio ? fin.slice(0, 10) + ' 23:59:59' : fin) < ahora) return { motivo: 'ya ha pasado' };
   if (n.inicio.slice(0, 10) > limite) return { motivo: 'demasiado lejano' };
   return {
     ev: {
@@ -461,7 +512,7 @@ function calendarioIcal(eventos, ahora) {
 /* ---------- Principal ---------- */
 const fuentes = JSON.parse(await readFile(RUTA_FUENTES, 'utf8'));
 try { cache = JSON.parse(await readFile(RUTA_CACHE, 'utf8')); } catch { cache = {}; }
-const TIPOS = ['tec', 'ical', 'jsonld', 'noticias', 'pagina', 'texto'];
+const TIPOS = ['tec', 'ical', 'jsonld', 'noticias', 'pagina', 'texto', 'buzon'];
 const ahora = horaNavarra();
 const hoy = ahora.slice(0, 10);
 const limite = sumarDias(hoy, DIAS_ADELANTE);
@@ -485,12 +536,13 @@ const ya = new Set();
 for (const f of fuentes.filter(f => f.activa && TIPOS.includes(f.tipo))) {
   let lista = [], nota = '';
   try {
-    if (['noticias', 'pagina', 'texto'].includes(f.tipo) && !GEMINI_KEY) throw new Error('falta la clave GEMINI_API_KEY');
+    if (['noticias', 'pagina', 'texto', 'buzon'].includes(f.tipo) && !GEMINI_KEY) throw new Error('falta la clave GEMINI_API_KEY');
     lista = f.tipo === 'tec' ? await leerTec(f, hoy, limite)
       : f.tipo === 'ical' ? await leerIcal(f)
       : f.tipo === 'jsonld' ? await leerJsonLd(f)
       : f.tipo === 'noticias' ? await leerNoticias(f)
       : f.tipo === 'texto' ? await leerTexto(f)
+      : f.tipo === 'buzon' ? await leerBuzon(f)
       : await leerPagina(f);
   } catch (e) {
     nota = 'Error: ' + e.message;
