@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08 14:02:00",
- "total": 6,
+ "generado": "2026-12-09 07:56:29",
+ "total": 4,
  "eventos": [
   {
    "id": "21a7dc389d8b6d7d",
@@ -71,46 +71,8 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Celebración de diversas actividades navideñas en la localidad de Olite.",
+   "descripcion": "Programación de actividades navideñas en la localidad de Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
-  },
-  {
-   "id": "79cdb1eb6df61cdd",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "olentzero",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Plaza y Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "fiestas"
-   ],
-   "precio": "",
-   "descripcion": "Recorrido de Olentzero por el pueblo, bailables en la plaza y regreso a la Casa de Cultura.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
-   "id": "d072e81cac039bf9",
-   "fuente": "D.O. Navarra",
-   "fuenteUrl": "https://navarrawine.com",
-   "titulo": "Ruta Syrah - Navargira",
-   "inicio": "2027-01-16 09:00:00",
-   "fin": "2027-01-16 09:00:00",
-   "todoElDia": false,
-   "lugar": "Salida desde Pamplona y Tafalla",
-   "pueblo": "tafalla",
-   "puebloNombre": "Tafalla",
-   "categorias": [
-    "musica",
-    "vino",
-    "naturaleza"
-   ],
-   "precio": "60 euros",
-   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
-   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
   }
  ]
 }

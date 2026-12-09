@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:21a7dc389d8b6d7d@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
+DTSTAMP:20261209T071923Z
 DTSTART;TZID=Europe/Madrid:20261206T160000
 DTEND;TZID=Europe/Madrid:20261213T200000
 SUMMARY:Exposición Corte & Esencia
@@ -37,7 +37,7 @@ CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
 UID:3e19b81ac4606d57@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
+DTSTAMP:20261209T071923Z
 DTSTART;TZID=Europe/Madrid:20261211T180000
 SUMMARY:Txotxongilo eta objektu antzerkia
 LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
@@ -49,7 +49,7 @@ CATEGORIES:teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:b91a9bc8394aaeba@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
+DTSTAMP:20261209T071923Z
 DTSTART;TZID=Europe/Madrid:20261211T180000
 DTEND;TZID=Europe/Madrid:20261215T200000
 SUMMARY:Curso contra rumores y discursos de odio
@@ -62,41 +62,15 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
+DTSTAMP:20261209T071923Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
 LOCATION:Olite\, Olite-Erriberri
-DESCRIPTION:Celebración de diversas actividades navideñas en la localidad 
- de Olite.\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y precio 
- con el organizador.
+DESCRIPTION:Programación de actividades navideñas en la localidad de Olite
+ .\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el o
+ rganizador.
 URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
-UID:79cdb1eb6df61cdd@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
-DTSTART;TZID=Europe/Madrid:20261224T180000
-SUMMARY:olentzero
-LOCATION:Plaza y Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Recorrido de Olentzero por el pueblo\, bailables en la plaza y
-  regreso a la Casa de Cultura.\n\nFuente: Olite.com.es (agenda de Olite).
-  Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:fiestas
-END:VEVENT
-BEGIN:VEVENT
-UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261208T132622Z
-DTSTART;TZID=Europe/Madrid:20270116T090000
-SUMMARY:Ruta Syrah - Navargira
-LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
-DESCRIPTION:Ruta enoturística que incluye visitas guiadas\, paseo entre vi
- ñas\, comida local y cata con música en directo en la Ribera Baja.\n\nPre
- cio: 60 euros\n\nFuente: D.O. Navarra. Comprueba fecha\, hora y precio co
- n el organizador.
-URL:https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino
- -patrimonio-y-musica/
-CATEGORIES:musica,vino,naturaleza
 END:VEVENT
 END:VCALENDAR
