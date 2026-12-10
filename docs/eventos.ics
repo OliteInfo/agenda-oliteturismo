@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:21a7dc389d8b6d7d@agenda-oliteinfo
-DTSTAMP:20261209T071923Z
+DTSTAMP:20261210T072619Z
 DTSTART;TZID=Europe/Madrid:20261206T160000
 DTEND;TZID=Europe/Madrid:20261213T200000
 SUMMARY:Exposición Corte & Esencia
@@ -36,8 +36,38 @@ URL:https://www.olite.es/eventos/
 CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
+UID:984c8c797fda99c0@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20261210T170000
+DTEND;TZID=Europe/Madrid:20261214T190000
+SUMMARY:Exposición Cosiendo lazos
+LOCATION:Torre del Chapitel\, Olite-Erriberri
+DESCRIPTION:Exposición de fotos y trajes de casera con visión intercultura
+ l que promueve la convivencia.\n\nPrecio: Gratuito\n\nFuente: Ayuntamient
+ o de Olite (avisos). Comprueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:cultura
+END:VEVENT
+BEGIN:VEVENT
+UID:5585575c80e22eb3@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Curso contra rumores y discursos de odio
+LOCATION:Casa de cultura\, Olite-Erriberri
+DESCRIPTION:Curso formativo para mayores de 17 años sobre cómo combatir ru
+ mores y discursos de odio.\n\nPrecio: No indicado\n\nFuente: Ayuntamiento
+  de Olite (avisos). Comprueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
 UID:3e19b81ac4606d57@agenda-oliteinfo
-DTSTAMP:20261209T071923Z
+DTSTAMP:20261210T072619Z
 DTSTART;TZID=Europe/Madrid:20261211T180000
 SUMMARY:Txotxongilo eta objektu antzerkia
 LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
@@ -48,29 +78,118 @@ URL:https://www.olite.es/eventos/
 CATEGORIES:teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:b91a9bc8394aaeba@agenda-oliteinfo
-DTSTAMP:20261209T071923Z
-DTSTART;TZID=Europe/Madrid:20261211T180000
-DTEND;TZID=Europe/Madrid:20261215T200000
+UID:0df571d2b1864a22@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Recuerdo en el aire: Ana Osés + José Luis Echechipía & TUBALA ENSE
+ MBLE
+LOCATION:Online\, Olite-Erriberri
+DESCRIPTION:Concierto de Ana Osés\, José Luis Echechipía y Tubala Ensemble
+  que podrá seguirse en directo por YouTube.\n\nPrecio: Gratuito\n\nFuente
+ : Ayuntamiento de Olite (avisos). Comprueba fecha\, hora y precio con el 
+ organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:musica
+END:VEVENT
+BEGIN:VEVENT
+UID:113d4e74cbeacb6f@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20261214T180000
+SUMMARY:Taller de aperitivos de Navidad
+LOCATION:La Fuente del Chorrón\, Olite-Erriberri
+DESCRIPTION:Taller práctico de cocina para aprender a preparar aperitivos 
+ navideños.\n\nPrecio: 10 €\n\nFuente: Ayuntamiento de Olite (avisos). Com
+ prueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3c37564eb19fbf@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Curso contra rumores y discursos de odio
-LOCATION:Casa de Cultura / Kultur etxea\, Olite-Erriberri
-DESCRIPTION:Taller formativo para combatir discursos de odio\, dirigido a 
- mayores de 17 años.\n\nPrecio: No indicado\n\nFuente: Ayuntamiento de Oli
- te (olite.es). Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.olite.es/eventos/
+LOCATION:Casa de cultura\, Olite-Erriberri
+DESCRIPTION:Curso formativo para mayores de 17 años sobre cómo combatir ru
+ mores y discursos de odio.\n\nPrecio: No indicado\n\nFuente: Ayuntamiento
+  de Olite (avisos). Comprueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:d19ff2df16064e1a@agenda-oliteinfo
-DTSTAMP:20261209T071923Z
+DTSTAMP:20261210T072619Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270107
 SUMMARY:Navidad en Olite
 LOCATION:Olite\, Olite-Erriberri
-DESCRIPTION:Programación de actividades navideñas en la localidad de Olite
- .\n\nFuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el o
- rganizador.
+DESCRIPTION:Programa de actividades navideñas en la localidad de Olite.\n\
+ nFuente: Turismo de Navarra. Comprueba fecha\, hora y precio con el organ
+ izador.
 URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
+UID:5486b8895963573c@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+SUMMARY:Taller de aperitivos de aprovechamiento navideño
+LOCATION:La Fuente del Chorrón\, Olite-Erriberri
+DESCRIPTION:Taller de cocina enfocado en el aprovechamiento de alimentos d
+ urante las fiestas navideñas.\n\nPrecio: 10 €\n\nFuente: Ayuntamiento de 
+ Olite (avisos). Comprueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:fiestas,vida
+END:VEVENT
+BEGIN:VEVENT
+UID:d5684a64e77abac1@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20261221T170000
+SUMMARY:Taller de manualidades navideñas
+LOCATION:La Fuente del Chorrón\, Olite-Erriberri
+DESCRIPTION:Taller para realizar un pino navideño de madera. Incluye mater
+ ial y merienda.\n\nPrecio: 20 €\n\nFuente: Ayuntamiento de Olite (avisos)
+ . Comprueba fecha\, hora y precio con el organizador.
+URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
+ GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
+ 304&single=true&output=csv
+CATEGORIES:vida
+END:VEVENT
+BEGIN:VEVENT
+UID:471e7d8f9bb67628@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20261224T180000
+SUMMARY:Olentzero
+LOCATION:Recorrido por el pueblo\, Plaza y Casa de Cultura\, Olite-Erriber
+ ri
+DESCRIPTION:Recorrido del Olentzero por el pueblo con bailables en la Plaz
+ a y final en la Casa de Cultura.\n\nPrecio: Gratuito\n\nFuente: Olite.com
+ .es (agenda de Olite). Comprueba fecha\, hora y precio con el organizador
+ .
+URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
+CATEGORIES:fiestas
+END:VEVENT
+BEGIN:VEVENT
+UID:d072e81cac039bf9@agenda-oliteinfo
+DTSTAMP:20261210T072619Z
+DTSTART;TZID=Europe/Madrid:20270116T090000
+SUMMARY:Ruta Syrah - Navargira
+LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
+DESCRIPTION:Ruta enoturística que incluye visitas guiadas\, paseo entre vi
+ ñas\, comida local y cata con música en directo en la Ribera Baja.\n\nPre
+ cio: 60 euros\n\nFuente: D.O. Navarra. Comprueba fecha\, hora y precio co
+ n el organizador.
+URL:https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino
+ -patrimonio-y-musica/
+CATEGORIES:musica,vino,naturaleza
 END:VEVENT
 END:VCALENDAR

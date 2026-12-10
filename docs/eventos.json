@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09 07:56:29",
- "total": 4,
+ "generado": "2026-12-10 08:01:48",
+ "total": 12,
  "eventos": [
   {
    "id": "21a7dc389d8b6d7d",
@@ -21,6 +21,42 @@
    "enlace": "https://www.olite.es/eventos/"
   },
   {
+   "id": "984c8c797fda99c0",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Exposición Cosiendo lazos",
+   "inicio": "2026-12-10 17:00:00",
+   "fin": "2026-12-14 19:00:00",
+   "todoElDia": false,
+   "lugar": "Torre del Chapitel",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "cultura"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Exposición de fotos y trajes de casera con visión intercultural que promueve la convivencia.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "5585575c80e22eb3",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Curso contra rumores y discursos de odio",
+   "inicio": "2026-12-11 00:00:00",
+   "fin": "2026-12-11 23:59:59",
+   "todoElDia": true,
+   "lugar": "Casa de cultura",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "No indicado",
+   "descripcion": "Curso formativo para mayores de 17 años sobre cómo combatir rumores y discursos de odio.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
    "id": "3e19b81ac4606d57",
    "fuente": "Ayuntamiento de Olite (olite.es)",
    "fuenteUrl": "https://www.olite.es/eventos/",
@@ -39,22 +75,58 @@
    "enlace": "https://www.olite.es/eventos/"
   },
   {
-   "id": "b91a9bc8394aaeba",
-   "fuente": "Ayuntamiento de Olite (olite.es)",
-   "fuenteUrl": "https://www.olite.es/eventos/",
-   "titulo": "Curso contra rumores y discursos de odio",
-   "inicio": "2026-12-11 18:00:00",
-   "fin": "2026-12-15 20:00:00",
+   "id": "0df571d2b1864a22",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Recuerdo en el aire: Ana Osés + José Luis Echechipía & TUBALA ENSEMBLE",
+   "inicio": "2026-12-12 00:00:00",
+   "fin": "2026-12-12 23:59:59",
+   "todoElDia": true,
+   "lugar": "Online",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "musica"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Concierto de Ana Osés, José Luis Echechipía y Tubala Ensemble que podrá seguirse en directo por YouTube.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "113d4e74cbeacb6f",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Taller de aperitivos de Navidad",
+   "inicio": "2026-12-14 18:00:00",
+   "fin": "2026-12-14 18:00:00",
    "todoElDia": false,
-   "lugar": "Casa de Cultura / Kultur etxea",
+   "lugar": "La Fuente del Chorrón",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "10 €",
+   "descripcion": "Taller práctico de cocina para aprender a preparar aperitivos navideños.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "4d3c37564eb19fbf",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Curso contra rumores y discursos de odio",
+   "inicio": "2026-12-15 00:00:00",
+   "fin": "2026-12-15 23:59:59",
+   "todoElDia": true,
+   "lugar": "Casa de cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "vida"
    ],
    "precio": "No indicado",
-   "descripcion": "Taller formativo para combatir discursos de odio, dirigido a mayores de 17 años.",
-   "enlace": "https://www.olite.es/eventos/"
+   "descripcion": "Curso formativo para mayores de 17 años sobre cómo combatir rumores y discursos de odio.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
    "id": "d19ff2df16064e1a",
@@ -71,8 +143,83 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Programación de actividades navideñas en la localidad de Olite.",
+   "descripcion": "Programa de actividades navideñas en la localidad de Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
+  },
+  {
+   "id": "5486b8895963573c",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Taller de aperitivos de aprovechamiento navideño",
+   "inicio": "2026-12-17 18:00:00",
+   "fin": "2026-12-17 18:00:00",
+   "todoElDia": false,
+   "lugar": "La Fuente del Chorrón",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "fiestas",
+    "vida"
+   ],
+   "precio": "10 €",
+   "descripcion": "Taller de cocina enfocado en el aprovechamiento de alimentos durante las fiestas navideñas.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "d5684a64e77abac1",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Taller de manualidades navideñas",
+   "inicio": "2026-12-21 17:00:00",
+   "fin": "2026-12-21 17:00:00",
+   "todoElDia": false,
+   "lugar": "La Fuente del Chorrón",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "20 €",
+   "descripcion": "Taller para realizar un pino navideño de madera. Incluye material y merienda.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "471e7d8f9bb67628",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Olentzero",
+   "inicio": "2026-12-24 18:00:00",
+   "fin": "2026-12-24 18:00:00",
+   "todoElDia": false,
+   "lugar": "Recorrido por el pueblo, Plaza y Casa de Cultura",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "fiestas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Recorrido del Olentzero por el pueblo con bailables en la Plaza y final en la Casa de Cultura.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
+  },
+  {
+   "id": "d072e81cac039bf9",
+   "fuente": "D.O. Navarra",
+   "fuenteUrl": "https://navarrawine.com",
+   "titulo": "Ruta Syrah - Navargira",
+   "inicio": "2027-01-16 09:00:00",
+   "fin": "2027-01-16 09:00:00",
+   "todoElDia": false,
+   "lugar": "Salida desde Pamplona y Tafalla",
+   "pueblo": "tafalla",
+   "puebloNombre": "Tafalla",
+   "categorias": [
+    "musica",
+    "vino",
+    "naturaleza"
+   ],
+   "precio": "60 euros",
+   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
+   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
   }
  ]
 }
