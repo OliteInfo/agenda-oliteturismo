@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-11 07:53:02",
- "total": 84,
+ "generado": "2026-12-12 07:42:19",
+ "total": 81,
  "eventos": [
   {
    "id": "21a7dc389d8b6d7d",
@@ -39,59 +39,22 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "5585575c80e22eb3",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "id": "b91a9bc8394aaeba",
+   "fuente": "Ayuntamiento de Olite (olite.es)",
+   "fuenteUrl": "https://www.olite.es/eventos/",
    "titulo": "Curso contra rumores y discursos de odio",
-   "inicio": "2026-12-11 00:00:00",
-   "fin": "2026-12-11 23:59:59",
-   "todoElDia": true,
-   "lugar": "Casa de cultura",
+   "inicio": "2026-12-11 18:00:00",
+   "fin": "2026-12-15 20:00:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura / Kultur etxea",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "vida"
    ],
    "precio": "No indicado",
-   "descripcion": "Curso formativo para mayores de 17 años sobre cómo combatir rumores y discursos de odio.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "3e19b81ac4606d57",
-   "fuente": "Ayuntamiento de Olite (olite.es)",
-   "fuenteUrl": "https://www.olite.es/eventos/",
-   "titulo": "Txotxongilo eta objektu antzerkia",
-   "inicio": "2026-12-11 18:00:00",
-   "fin": "2026-12-11 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura / Kultur etxea",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "teatro"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Espectáculo de teatro de marionetas y objetos.",
+   "descripcion": "Taller formativo para combatir discursos de odio, dirigido a mayores de 17 años.",
    "enlace": "https://www.olite.es/eventos/"
-  },
-  {
-   "id": "6ecd446ff8b5c8b1",
-   "fuente": "Navarra Cultural Weekend",
-   "fuenteUrl": "https://www.navarraweekend.com",
-   "titulo": "La Reina Brava",
-   "inicio": "2026-12-11 20:00:00",
-   "fin": "2026-12-11 20:00:00",
-   "todoElDia": false,
-   "lugar": "Tafalla Kulturgunea",
-   "pueblo": "tafalla",
-   "puebloNombre": "Tafalla",
-   "categorias": [
-    "fiestas",
-    "infantil"
-   ],
-   "precio": "12 €",
-   "descripcion": "Obra de Las Niñas de Cádiz que mezcla tragedia clásica, carnaval y humor.",
-   "enlace": "https://www.navarraweekend.com/navarra-cultural-weekend-11-13-diciembre-2026/"
   },
   {
    "id": "0df571d2b1864a22",
@@ -110,6 +73,24 @@
    "precio": "Gratuito",
    "descripcion": "Concierto de Ana Osés, José Luis Echechipía y Tubala Ensemble que podrá seguirse en directo por YouTube.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "de3577aa7275d728",
+   "fuente": "Turismo de Navarra",
+   "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
+   "titulo": "Navidad en Olite",
+   "inicio": "2026-12-13 00:00:00",
+   "fin": "2027-01-07 23:59:59",
+   "todoElDia": true,
+   "lugar": "Olite",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "",
+   "descripcion": "Programación de actividades navideñas en la localidad de Olite.",
+   "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
    "id": "41511a7463e98132",
@@ -144,7 +125,7 @@
     "visitas"
    ],
    "precio": "",
-   "descripcion": "Actividad de visita familiar guiada por el Palacio de Olite.",
+   "descripcion": "Visita guiada familiar por el Palacio Real de Olite.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -166,10 +147,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "2f814e58f6b2de22",
+   "id": "722aaf8c8a9d24d5",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Concierto Cantárte",
+   "titulo": "Concierto Cant'arte",
    "inicio": "2026-12-13 13:00:00",
    "fin": "2026-12-13 13:00:00",
    "todoElDia": false,
@@ -180,7 +161,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Concierto a cargo del grupo Cantárte.",
+   "descripcion": "Actuación musical del grupo Cant'arte.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -256,24 +237,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d19ff2df16064e1a",
-   "fuente": "Turismo de Navarra",
-   "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
-   "titulo": "Navidad en Olite",
-   "inicio": "2026-12-15 00:00:00",
-   "fin": "2027-01-06 23:59:59",
-   "todoElDia": true,
-   "lugar": "Olite",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Programa de actividades navideñas en la localidad de Olite.",
-   "enlace": "https://www.visitnavarra.es/es/agenda"
-  },
-  {
    "id": "c37c21a9c5c29f0c",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -306,7 +269,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Sesión formativa sobre la lucha contra los discursos de odio.",
+   "descripcion": "Sesión formativa sobre la prevención de discursos de odio.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -358,11 +321,10 @@
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
-    "vino",
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller y degustación sobre cocina de aprovechamiento en Navidad.",
+   "descripcion": "Taller de cocina de aprovechamiento y aperitivos navideños.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -492,10 +454,10 @@
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
-   "id": "bb6bba035e455607",
+   "id": "78d24ab53d281bfc",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Villancicos con Cantárte",
+   "titulo": "Villancicos con Cant'arte",
    "inicio": "2026-12-18 19:00:00",
    "fin": "2026-12-18 19:00:00",
    "todoElDia": false,
@@ -506,7 +468,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Actuación de villancicos por el grupo Cantárte.",
+   "descripcion": "Actuación de villancicos por el grupo Cant'arte.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -654,10 +616,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d9bf6ceaa0a72d7c",
+   "id": "59736b8cc3d8ce87",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Colocación de estrellas contra la violencia",
+   "titulo": "Colocación de estrellas: feminicidios y violencia vicaria",
    "inicio": "2026-12-21 16:00:00",
    "fin": "2026-12-21 16:00:00",
    "todoElDia": false,
@@ -668,7 +630,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto conmemorativo sobre feminicidios y violencia vicaria.",
+   "descripcion": "Acto conmemorativo y de recuerdo.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -722,7 +684,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller creativo de Navidad con Cristina Losarcos.",
+   "descripcion": "Taller creativo navideño con Cristina Losarcos.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -755,10 +717,10 @@
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
-    "teatro"
+    "vida"
    ],
    "precio": "",
-   "descripcion": "Espectáculo de monólogo dirigido a adolescentes.",
+   "descripcion": "Monólogo dirigido al público adolescente.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -1004,7 +966,7 @@
    "inicio": "2026-12-26 12:00:00",
    "fin": "2026-12-26 12:00:00",
    "todoElDia": false,
-   "lugar": "Casco Antiguo",
+   "lugar": "Casco antiguo",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
@@ -1085,24 +1047,6 @@
    "precio": "No indicado",
    "descripcion": "Concierto de Navidad a cargo de la Coral Olitense.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "2f2cad5e757ed255",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Concierto de Navidad Coral Olitense",
-   "inicio": "2026-12-27 19:30:00",
-   "fin": "2026-12-27 19:30:00",
-   "todoElDia": false,
-   "lugar": "Iglesia de Santa María",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Concierto navideño de la Coral Olitense.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "1d57d5ec59923191",
@@ -1215,24 +1159,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "19022bf478399175",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Taller calcetines y bolas de Navidad",
-   "inicio": "2026-12-29 18:15:00",
-   "fin": "2026-12-29 18:15:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Taller de manualidades navideñas.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "ec6189245a193928",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -1265,7 +1191,7 @@
     "cultura"
    ],
    "precio": "",
-   "descripcion": "Proyección sobre la historia de Olite-Erriberri.",
+   "descripcion": "Proyección sobre la historia de Olite.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -1522,6 +1448,26 @@
    "precio": "No indicado",
    "descripcion": "Cabalgata de Reyes con acompañamiento musical.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "d072e81cac039bf9",
+   "fuente": "D.O. Navarra",
+   "fuenteUrl": "https://navarrawine.com",
+   "titulo": "Ruta Syrah - Navargira",
+   "inicio": "2027-01-16 09:00:00",
+   "fin": "2027-01-16 09:00:00",
+   "todoElDia": false,
+   "lugar": "Salida desde Pamplona y Tafalla",
+   "pueblo": "tafalla",
+   "puebloNombre": "Tafalla",
+   "categorias": [
+    "musica",
+    "vino",
+    "naturaleza"
+   ],
+   "precio": "60 euros",
+   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
+   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
   }
  ]
 }
