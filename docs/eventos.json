@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-12 07:42:19",
- "total": 81,
+ "generado": "2026-12-13 08:17:58",
+ "total": 78,
  "eventos": [
   {
    "id": "21a7dc389d8b6d7d",
@@ -57,24 +57,6 @@
    "enlace": "https://www.olite.es/eventos/"
   },
   {
-   "id": "0df571d2b1864a22",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Recuerdo en el aire: Ana Osés + José Luis Echechipía & TUBALA ENSEMBLE",
-   "inicio": "2026-12-12 00:00:00",
-   "fin": "2026-12-12 23:59:59",
-   "todoElDia": true,
-   "lugar": "Online",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "Gratuito",
-   "descripcion": "Concierto de Ana Osés, José Luis Echechipía y Tubala Ensemble que podrá seguirse en directo por YouTube.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
    "id": "de3577aa7275d728",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
@@ -118,7 +100,7 @@
    "inicio": "2026-12-13 10:15:00",
    "fin": "2026-12-13 10:15:00",
    "todoElDia": false,
-   "lugar": "Palacio",
+   "lugar": "Palacio Real",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
@@ -269,7 +251,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Sesión formativa sobre la prevención de discursos de odio.",
+   "descripcion": "Sesión formativa sobre la lucha contra los discursos de odio.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -324,7 +306,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller de cocina de aprovechamiento y aperitivos navideños.",
+   "descripcion": "Aperitivos navideños centrados en la cocina de aprovechamiento.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -360,7 +342,7 @@
     "infantil"
    ],
    "precio": "",
-   "descripcion": "Actividad infantil con hinchables en la plaza.",
+   "descripcion": "Actividad de hinchables para el público infantil.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -396,7 +378,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Actuación de villancicos a cargo de la Escuela de Jotas.",
+   "descripcion": "Interpretación de villancicos a cargo de la Escuela de Jotas.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -504,7 +486,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto de colocación del belén tradicional.",
+   "descripcion": "Acto de colocación del belén en la placeta.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -558,7 +540,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Bendición del belén instalado en la Placeta.",
+   "descripcion": "Bendición del belén instalado en la placeta.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -616,10 +598,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "59736b8cc3d8ce87",
+   "id": "f765c1249cfbac00",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Colocación de estrellas: feminicidios y violencia vicaria",
+   "titulo": "Colocación de estrellas conmemorativas",
    "inicio": "2026-12-21 16:00:00",
    "fin": "2026-12-21 16:00:00",
    "todoElDia": false,
@@ -630,7 +612,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto conmemorativo y de recuerdo.",
+   "descripcion": "Acto conmemorativo sobre feminicidios y violencia vicaria.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -684,7 +666,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller creativo navideño con Cristina Losarcos.",
+   "descripcion": "Taller navideño impartido por Cristina Losarcos.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -704,24 +686,6 @@
    "precio": "No indicado",
    "descripcion": "Espectáculo de monólogo dirigido a adolescentes.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "727eba91aef1791c",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Monólogo adolescentes",
-   "inicio": "2026-12-21 18:00:00",
-   "fin": "2026-12-21 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Monólogo dirigido al público adolescente.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "002a530720892fdb",
@@ -761,24 +725,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d442f1aea9014993",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Cine adolescentes",
-   "inicio": "2026-12-22 19:30:00",
-   "fin": "2026-12-22 19:30:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "cultura"
-   ],
-   "precio": "",
-   "descripcion": "Sesión de cine para adolescentes.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "d65d7a25a32b69fc",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -811,7 +757,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
+   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música Jesús García Leoz.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -858,7 +804,7 @@
    "inicio": "2026-12-23 18:00:00",
    "fin": "2026-12-23 18:00:00",
    "todoElDia": false,
-   "lugar": "No especificado",
+   "lugar": "Casa de Cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
@@ -919,7 +865,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Poteo amenizado por Txibiri Dantza Taldea.",
+   "descripcion": "Poteo amenizado con danzas por Txibiri Dantza Taldea.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -1099,7 +1045,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
+   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música Jesús García Leoz.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -1191,7 +1137,7 @@
     "cultura"
    ],
    "precio": "",
-   "descripcion": "Proyección sobre la historia de Olite.",
+   "descripcion": "Proyección sobre la historia de Olite-Erriberri.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
