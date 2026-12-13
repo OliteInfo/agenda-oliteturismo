@@ -110,12 +110,12 @@ window.preparar = async function(datos, modo){
   if (modo === 'portada'){
     const filas = datos.dias.flatMap(d => d.eventos.map(ev => ({ dia: d.corto, ...ev }))).slice(0, 7);
     add('portada', 1, `<div class="plate" style="left:190px;top:260px;width:700px"><img src="${LOGO}" alt=""></div>
-      <h1 class="title" style="top:620px">Este finde en Olite</h1>
+      <h1 class="title" style="top:620px">${esc(datos.titulo || 'Este finde en Olite')}</h1>
       <div class="cover-list">${filas.map(f => `<div class="cover-row"><b>${esc(f.dia)} ${esc(f.hora)}</b><span>${esc(f.titulo)}</span></div>`).join('')}</div>`);
     document.getElementById('foot').style.top = '1720px';
   } else {
     add('abre', 3, `<div class="plate" style="left:130px;top:330px;width:820px"><img src="${LOGO}" alt=""></div>
-      <h1 class="title" style="top:760px">${'Este finde en Olite'.split(' ').map(w => `<span>${w}</span>`).join(' ')}</h1>
+      <h1 class="title" style="top:760px">${(datos.titulo || 'Este finde en Olite').split(' ').map(w => `<span>${esc(w)}</span>`).join(' ')}</h1>
       <p class="sub" style="top:1060px">y en los pueblos de su merindad</p>`);
     datos.dias.forEach(d => {
       const n = d.eventos.length;
