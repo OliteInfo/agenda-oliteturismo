@@ -1,14 +1,20 @@
-name: Reel semanal para Instagram
+name: Historias para Instagram (lunes y viernes)
 
 on:
   schedule:
-    - cron: '0 8 * * 4'    # cada jueves hacia las 9:00 en invierno (10:00 en verano), hora de Navarra
+    - cron: '0 8 * * 1'    # lunes hacia las 9:00 (10:00 en verano): «Esta semana en Olite»
+    - cron: '0 8 * * 5'    # viernes hacia las 9:00 (10:00 en verano): «Este finde en Olite»
   workflow_dispatch:
     inputs:
       publicar:
         description: 'Publicar en Instagram (desmárcalo para fabricar solo el vídeo y revisarlo)'
         type: boolean
         default: false
+      tipo:
+        description: 'Qué vídeo hacer (automático: los lunes «semana», el resto de días «finde»)'
+        type: choice
+        options: [automatico, semana, finde]
+        default: automatico
 
 permissions:
   contents: write
@@ -44,8 +50,10 @@ jobs:
           npx playwright install --with-deps chromium
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
-      - name: Fabricar el reel
+      - name: Fabricar el vídeo
         id: reel
+        env:
+          TIPO: ${{ inputs.tipo != 'automatico' && inputs.tipo || '' }}
         run: node reel/fabricar.mjs
 
       - name: Guardar el reel
