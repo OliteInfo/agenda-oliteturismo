@@ -1,13 +1,13 @@
 # Informe del robot
 
-Última ejecución: 2026-12-16 06:53:56 (hora de Navarra)
+Última ejecución: 2026-12-16 09:39:14 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
-| Ayuntamiento de Olite (avisos) | buzon | 56 | 46 | ya ha pasado: 10 |  |
+| Ayuntamiento de Olite (avisos) | buzon | 69 | 50 | ya ha pasado: 10, repetido: 9 |  |
 | Ayuntamiento de Olite (olite.es) | texto | 4 | 0 | ya ha pasado: 4 |  |
 | Visita Navarra Media (agenda del Consorcio) | pagina | 1 | 0 | ya ha pasado: 1 |  |
-| Olite.com.es (agenda de Olite) | pagina | 34 | 18 | repetido: 16 |  |
+| Olite.com.es (agenda de Olite) | pagina | 34 | 21 | repetido: 13 |  |
 | Navarra Cultural Weekend | noticias | 171 | 0 | fuera de la merindad o sin pueblo claro: 165, ya ha pasado: 6 |  |
 | Red de Actividades de la Zona Media | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Consorcio Zona Media | noticias | 11 | 0 | ya ha pasado: 10, fuera de la merindad o sin pueblo claro: 1 |  |
@@ -27,8 +27,8 @@
 | Ayuntamiento de Milagro | noticias | 0 | 0 | 0 | Sin eventos leídos |
 | Ayuntamiento de Funes | pagina | 0 | 0 | 0 | Sin eventos leídos |
 
-Total en la agenda: 66 eventos.
+Total en la agenda: 73 eventos.
 
-Consultas a la IA en esta ejecución: 8 (modelo: gemini-2.5-flash-lite).
+Consultas a la IA en esta ejecución: 6 (modelo: gemini-2.5-flash-lite).
 
 Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2026-12-16)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2026-12-16))
