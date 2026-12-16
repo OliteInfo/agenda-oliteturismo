@@ -1,96 +1,24 @@
 {
- "generado": "2026-12-15 07:56:06",
- "total": 67,
+ "generado": "2026-12-16 06:53:56",
+ "total": 66,
  "eventos": [
   {
-   "id": "b91a9bc8394aaeba",
-   "fuente": "Ayuntamiento de Olite (olite.es)",
-   "fuenteUrl": "https://www.olite.es/eventos/",
-   "titulo": "Curso contra rumores y discursos de odio",
-   "inicio": "2026-12-11 18:00:00",
-   "fin": "2026-12-15 20:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura / Kultur etxea",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Taller formativo para combatir discursos de odio, dirigido a mayores de 17 años.",
-   "enlace": "https://www.olite.es/eventos/"
-  },
-  {
-   "id": "4d3c37564eb19fbf",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Curso contra rumores y discursos de odio",
-   "inicio": "2026-12-15 00:00:00",
-   "fin": "2026-12-15 23:59:59",
-   "todoElDia": true,
-   "lugar": "Casa de cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Curso formativo para mayores de 17 años sobre cómo combatir rumores y discursos de odio.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "d19ff2df16064e1a",
+   "id": "d9622ad0718b9b2b",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
    "titulo": "Navidad en Olite",
-   "inicio": "2026-12-15 00:00:00",
+   "inicio": "2026-12-16 00:00:00",
    "fin": "2027-01-07 23:59:59",
    "todoElDia": true,
-   "lugar": "Varios lugares",
+   "lugar": "Olite",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "vida"
    ],
-   "precio": "",
+   "precio": "No especificado",
    "descripcion": "Programación especial de Navidad en la localidad de Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
-  },
-  {
-   "id": "c37c21a9c5c29f0c",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Formación contra los rumores y discursos de odio",
-   "inicio": "2026-12-15 18:00:00",
-   "fin": "2026-12-15 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Sesión formativa sobre la prevención de discursos de odio.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "cbdeab61f5c633ef",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Formación contra rumores y discursos de odio",
-   "inicio": "2026-12-15 18:00:00",
-   "fin": "2026-12-15 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Sesión formativa sobre la lucha contra los rumores y los discursos de odio.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "5486b8895963573c",
@@ -144,7 +72,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller práctico sobre cocina de aprovechamiento con aperitivos navideños.",
+   "descripcion": "Taller de cocina de aprovechamiento con aperitivos navideños.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -177,10 +105,10 @@
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
-    "infantil"
+    "vida"
    ],
    "precio": "",
-   "descripcion": "Actividad infantil con hinchables en la plaza.",
+   "descripcion": "Actividad de hinchables para disfrutar en la plaza.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -270,7 +198,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Lectura del pregón navideño.",
+   "descripcion": "Lectura del pregón de Navidad.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -378,7 +306,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto de bendición del Belén de la Placeta.",
+   "descripcion": "Bendición del Belén instalado en la Placeta.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -436,10 +364,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d9bf6ceaa0a72d7c",
+   "id": "9c8724d4d9545410",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Colocación de estrellas contra la violencia",
+   "titulo": "Colocación de estrellas",
    "inicio": "2026-12-21 16:00:00",
    "fin": "2026-12-21 16:00:00",
    "todoElDia": false,
@@ -450,7 +378,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto conmemorativo contra los feminicidios y la violencia vicaria.",
+   "descripcion": "Acto conmemorativo sobre feminicidios y violencia vicaria.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -526,6 +454,24 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
+   "id": "727eba91aef1791c",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Monólogo adolescentes",
+   "inicio": "2026-12-21 18:00:00",
+   "fin": "2026-12-21 18:00:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "",
+   "descripcion": "Monólogo dirigido a adolescentes.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
+  },
+  {
    "id": "002a530720892fdb",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -563,6 +509,24 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
+   "id": "d442f1aea9014993",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Cine adolescentes",
+   "inicio": "2026-12-22 19:30:00",
+   "fin": "2026-12-22 19:30:00",
+   "todoElDia": false,
+   "lugar": "Casa de Cultura",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "cultura"
+   ],
+   "precio": "",
+   "descripcion": "Sesión de cine para adolescentes.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
+  },
+  {
    "id": "d65d7a25a32b69fc",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -595,7 +559,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música Jesús García Leoz.",
+   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -633,6 +597,24 @@
    "precio": "Gratuito",
    "descripcion": "Masterclass de pintura para todas las edades. Inscripción previa.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "077e7e11c8f987f3",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Taller de pintura",
+   "inicio": "2026-12-23 18:00:00",
+   "fin": "2026-12-23 18:00:00",
+   "todoElDia": false,
+   "lugar": "No especificado",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "",
+   "descripcion": "Taller de pintura con Alberto Chueca.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "02d3987e98e1c3d3",
@@ -685,7 +667,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Poteo amenizado con danzas populares por Txibiri Dantza Taldea.",
+   "descripcion": "Poteo amenizado por Txibiri Dantza Taldea.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -725,24 +707,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "fa4e79bfa47038e4",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Gigantes y cabezudos",
-   "inicio": "2026-12-26 12:00:00",
-   "fin": "2026-12-26 12:00:00",
-   "todoElDia": false,
-   "lugar": "Casco antiguo",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Salida de la comparsa de gigantes y cabezudos por el casco antiguo.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "593e821314ceacb4",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -775,7 +739,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Concierto de Navidad por la Banda de Música de Olite.",
+   "descripcion": "Concierto a cargo de la Banda de Música de Olite.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -865,7 +829,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música Jesús García Leoz.",
+   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -957,7 +921,7 @@
     "cultura"
    ],
    "precio": "",
-   "descripcion": "Proyección sobre la historia de Olite-Erriberri.",
+   "descripcion": "Proyección sobre la historia de Olite.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -977,6 +941,24 @@
    "precio": "Gratuito",
    "descripcion": "Actividad de ajedrez para niños a partir de 6 años.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "553a63c7512c6f33",
+   "fuente": "Olite.com.es (agenda de Olite)",
+   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
+   "titulo": "Tarde de ajedrez",
+   "inicio": "2026-12-30 17:00:00",
+   "fin": "2026-12-30 17:00:00",
+   "todoElDia": false,
+   "lugar": "No especificado",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "vida"
+   ],
+   "precio": "",
+   "descripcion": "Actividad organizada por la Asociación de Ajedrez de Olite.",
+   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "6b7a471601e49c27",
