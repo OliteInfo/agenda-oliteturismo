@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16 09:39:14",
- "total": 73,
+ "generado": "2026-12-17 06:55:25",
+ "total": 69,
  "eventos": [
   {
    "id": "df8fcc4a467f440c",
@@ -21,11 +21,11 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d9622ad0718b9b2b",
+   "id": "9ab491d67006e734",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
    "titulo": "Navidad en Olite",
-   "inicio": "2026-12-16 00:00:00",
+   "inicio": "2026-12-17 00:00:00",
    "fin": "2027-01-07 23:59:59",
    "todoElDia": true,
    "lugar": "Olite",
@@ -35,7 +35,7 @@
     "vida"
    ],
    "precio": "No especificado",
-   "descripcion": "Programación especial de Navidad en la localidad de Olite.",
+   "descripcion": "Programación de eventos y actividades navideñas en Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
   },
   {
@@ -76,10 +76,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "a0e95a3f3983586b",
+   "id": "e8dee6bde211353d",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Aperitivos navideños, cocina de aprovechamiento",
+   "titulo": "Aperitivos navideños y cocina de aprovechamiento",
    "inicio": "2026-12-17 18:00:00",
    "fin": "2026-12-17 18:00:00",
    "todoElDia": false,
@@ -90,7 +90,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller de cocina de aprovechamiento con aperitivos navideños.",
+   "descripcion": "Aperitivos navideños centrados en la cocina de aprovechamiento.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -202,42 +202,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "e36f3613b55b48d5",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Pregón navideño",
-   "inicio": "2026-12-18 19:00:00",
-   "fin": "2026-12-18 19:00:00",
-   "todoElDia": false,
-   "lugar": "Plaza Carlos III",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Lectura del pregón de Navidad.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
-   "id": "9da0afb9c0c7dfcc",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Villancicos con Cant'Arte",
-   "inicio": "2026-12-18 19:00:00",
-   "fin": "2026-12-18 19:00:00",
-   "todoElDia": false,
-   "lugar": "Plaza Carlos III",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Concierto de villancicos a cargo del grupo Cant'Arte.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "bb14fcac459ffe2c",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -324,7 +288,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Acto de bendición del Belén de la Placeta.",
+   "descripcion": "Ceremonia de bendición del Belén de la Placeta.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -505,7 +469,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Monólogo dirigido a adolescentes.",
+   "descripcion": "Monólogo dirigido al público adolescente.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -776,7 +740,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Salida de la comparsa desde la Casa de Cultura por el casco antiguo.",
+   "descripcion": "Salida de la comparsa de gigantes y cabezudos por el casco antiguo.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -850,24 +814,6 @@
    "precio": "No indicado",
    "descripcion": "Concierto de Navidad a cargo de la Coral Olitense.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "2f2cad5e757ed255",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Concierto de Navidad Coral Olitense",
-   "inicio": "2026-12-27 19:30:00",
-   "fin": "2026-12-27 19:30:00",
-   "todoElDia": false,
-   "lugar": "Iglesia de Santa María",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Concierto de Navidad de la Coral Olitense.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "1d57d5ec59923191",
@@ -996,24 +942,6 @@
    "precio": "4 €",
    "descripcion": "Taller infantil para niños de 5 a 10 años.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "19022bf478399175",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Taller calcetines y bolas de Navidad",
-   "inicio": "2026-12-29 18:15:00",
-   "fin": "2026-12-29 18:15:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Taller de decoración navideña.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "ec6189245a193928",
