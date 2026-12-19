@@ -1,14 +1,14 @@
 # Informe del robot
 
-Última ejecución: 2026-12-18 06:54:43 (hora de Navarra)
+Última ejecución: 2026-12-19 06:49:30 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
-| Ayuntamiento de Olite (avisos) | buzon | 69 | 48 | ya ha pasado: 13, repetido: 8 |  |
+| Ayuntamiento de Olite (avisos) | buzon | 69 | 44 | ya ha pasado: 17, repetido: 8 |  |
 | Ayuntamiento de Olite (olite.es) | texto | 4 | 0 | ya ha pasado: 4 |  |
 | Visita Navarra Media (agenda del Consorcio) | pagina | 1 | 0 | ya ha pasado: 1 |  |
-| Olite.com.es (agenda de Olite) | pagina | 34 | 20 | repetido: 14 |  |
-| Navarra Cultural Weekend | noticias | 0 | 0 | 0 | Sin eventos leídos |
+| Olite.com.es (agenda de Olite) | pagina | 29 | 13 | repetido: 16 |  |
+| Navarra Cultural Weekend | noticias | 203 | 1 | fuera de la merindad o sin pueblo claro: 194, ya ha pasado: 7, dato dudoso: 1 |  |
 | Red de Actividades de la Zona Media | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Consorcio Zona Media | noticias | 11 | 0 | ya ha pasado: 10, fuera de la merindad o sin pueblo claro: 1 |  |
 | Turismo de Navarra | pagina | 8 | 1 | fuera de la merindad o sin pueblo claro: 7 |  |
@@ -23,12 +23,12 @@
 | Ayuntamiento de Pitillas | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Ayuntamiento de Beire | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Ayuntamiento de Larraga | noticias | 1 | 0 | ya ha pasado: 1 |  |
-| Ayuntamiento de Miranda de Arga | pagina | 1 | 0 | dato dudoso: 1 |  |
+| Ayuntamiento de Miranda de Arga | pagina | 1 | 1 | 0 |  |
 | Ayuntamiento de Milagro | noticias | 0 | 0 | 0 | Sin eventos leídos |
 | Ayuntamiento de Funes | pagina | 0 | 0 | 0 | Sin eventos leídos |
 
-Total en la agenda: 70 eventos.
+Total en la agenda: 61 eventos.
 
-Consultas a la IA en esta ejecución: 6 (modelo: gemini-2.5-flash-lite).
+Consultas a la IA en esta ejecución: 8 (modelo: gemini-2.5-flash-lite).
 
-Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2026-12-18)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2026-12-18))
+Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2026-12-19)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2026-12-19))
