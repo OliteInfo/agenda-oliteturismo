@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21 09:49:01",
- "total": 61,
+ "generado": "2026-12-21 12:57:19",
+ "total": 60,
  "eventos": [
   {
    "id": "df8fcc4a467f440c",
@@ -57,10 +57,10 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "784758000617031d",
+   "id": "42f5010ee9f66516",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Colocación estrellas: os recordamos en navidad",
+   "titulo": "Colocación Estrellas: Os recordamos en Navidad",
    "inicio": "2026-12-21 16:00:00",
    "fin": "2026-12-21 16:00:00",
    "todoElDia": false,
@@ -125,7 +125,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Taller creativo de temática navideña impartido por Cristina Losarcos.",
+   "descripcion": "Taller creativo de temática navideña.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -176,10 +176,10 @@
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
-    "teatro"
+    "vida"
    ],
    "precio": "",
-   "descripcion": "Espectáculo de monólogo dirigido a adolescentes.",
+   "descripcion": "Monólogo dirigido al público adolescente.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -271,7 +271,7 @@
     "cultura"
    ],
    "precio": "",
-   "descripcion": "Sesión de cine dirigida al público adolescente.",
+   "descripcion": "Sesión de cine para adolescentes.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -325,7 +325,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Ronda de villancicos a cargo de la Escuela Municipal de Música Jesús García Leoz.",
+   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música Jesús García Leoz.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -469,7 +469,7 @@
     "vida"
    ],
    "precio": "",
-   "descripcion": "Actuación de danzas populares a cargo de Txibiri Dantza Taldea.",
+   "descripcion": "Actuación de Txibiri Dantza Taldea.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -489,24 +489,6 @@
    "precio": "No indicado",
    "descripcion": "Recorrido de Olentzero y Mari Domingi con bailables.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "2a1c3fec34973528",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Olentzero y Mari Domingui",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Recorrido por el pueblo y Plaza",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "fiestas"
-   ],
-   "precio": "",
-   "descripcion": "Recorrido tradicional del Olentzero y Mari Domingui con bailables.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "c86d83c97c4f9050",
@@ -559,7 +541,7 @@
     "musica"
    ],
    "precio": "",
-   "descripcion": "Concierto navideño a cargo de la Banda de Música de Olite.",
+   "descripcion": "Concierto a cargo de la Banda de Música de Olite.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -606,14 +588,14 @@
    "inicio": "2026-12-28 11:00:00",
    "fin": "2026-12-28 11:00:00",
    "todoElDia": false,
-   "lugar": "Iglesia de Santa María",
+   "lugar": "Santa María",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
     "vida"
    ],
    "precio": "",
-   "descripcion": "Celebración religiosa de la Novenica.",
+   "descripcion": "Celebración de la Novenica.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
@@ -795,7 +777,7 @@
     "cultura"
    ],
    "precio": "",
-   "descripcion": "Proyección sobre la historia de Olite a través de la fotografía.",
+   "descripcion": "Proyección sobre la historia de Olite-Erriberri.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
