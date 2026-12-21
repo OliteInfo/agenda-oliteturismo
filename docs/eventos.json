@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20 06:48:20",
- "total": 56,
+ "generado": "2026-12-21 07:12:17",
+ "total": 40,
  "eventos": [
   {
    "id": "df8fcc4a467f440c",
@@ -21,29 +21,11 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "c3c7229306a3891f",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Sorteo de cestas de Navidad",
-   "inicio": "2026-12-20 00:00:00",
-   "fin": "2026-12-20 23:59:59",
-   "todoElDia": true,
-   "lugar": "Plaza Carlos III",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Sorteo de cestas de Navidad del C.D. Erriberri.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "ce58d4e4ca8568d7",
+   "id": "0cb005b95a1345cb",
    "fuente": "Turismo de Navarra",
    "fuenteUrl": "https://www.visitnavarra.es/es/agenda",
    "titulo": "Navidad en Olite",
-   "inicio": "2026-12-20 00:00:00",
+   "inicio": "2026-12-21 00:00:00",
    "fin": "2027-01-07 23:59:59",
    "todoElDia": true,
    "lugar": "Olite",
@@ -53,45 +35,8 @@
     "vida"
    ],
    "precio": "No especificado",
-   "descripcion": "Programación especial de Navidad en la localidad de Olite.",
+   "descripcion": "Actividades culturales y festivas con motivo de la Navidad en Olite.",
    "enlace": "https://www.visitnavarra.es/es/agenda"
-  },
-  {
-   "id": "b1e14c39b7719ced",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Visita en euskera al castillo de Olite",
-   "inicio": "2026-12-20 10:05:00",
-   "fin": "2026-12-20 10:05:00",
-   "todoElDia": false,
-   "lugar": "Puerta del palacio",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "visitas",
-    "cultura"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Visita guiada en euskera al castillo. Requiere contacto previo con la organización.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "8211353c2a057e9d",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Festival de villancicos y jotas",
-   "inicio": "2026-12-20 19:00:00",
-   "fin": "2026-12-20 19:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Festival a cargo de la Escuela de Jotas.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
    "id": "b03a6abd9e8194dd",
@@ -110,24 +55,6 @@
    "precio": "No indicado",
    "descripcion": "Acto conmemorativo por las víctimas de violencia de género.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "29fc54f4c4364a76",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Colocación de estrellas: recordatorio de víctimas",
-   "inicio": "2026-12-21 16:00:00",
-   "fin": "2026-12-21 16:00:00",
-   "todoElDia": false,
-   "lugar": "Placeta",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Acto de recuerdo por feminicidios y violencia vicaria.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "d5684a64e77abac1",
@@ -166,24 +93,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "38ee32acc1611667",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Taller navideño con Cristina Losarcos",
-   "inicio": "2026-12-21 17:00:00",
-   "fin": "2026-12-21 17:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Taller creativo de temática navideña impartido por Cristina Losarcos.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "0b2a3d7c21980140",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -200,24 +109,6 @@
    "precio": "No indicado",
    "descripcion": "Espectáculo de monólogo dirigido a adolescentes.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "727eba91aef1791c",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Monólogo adolescentes",
-   "inicio": "2026-12-21 18:00:00",
-   "fin": "2026-12-21 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "teatro"
-   ],
-   "precio": "",
-   "descripcion": "Espectáculo de monólogo dirigido al público adolescente.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "002a530720892fdb",
@@ -257,24 +148,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "d442f1aea9014993",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Cine adolescentes",
-   "inicio": "2026-12-22 19:30:00",
-   "fin": "2026-12-22 19:30:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "cultura"
-   ],
-   "precio": "",
-   "descripcion": "Sesión de cine dirigida a adolescentes.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "d65d7a25a32b69fc",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -291,24 +164,6 @@
    "precio": "Gratuito",
    "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "89fb8a4b593696c4",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Ronda de villancicos",
-   "inicio": "2026-12-23 12:00:00",
-   "fin": "2026-12-23 12:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Música en la calle con la Escuela Municipal de Música Jesús García Leoz.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "6edda07b215698c1",
@@ -365,24 +220,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "fd755fdb366d0698",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Taller de pintura con Alberto Chueca",
-   "inicio": "2026-12-23 18:00:00",
-   "fin": "2026-12-23 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Taller artístico impartido por Alberto Chueca.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "02d3987e98e1c3d3",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -437,24 +274,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "2a1c3fec34973528",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Olentzero y Mari Domingui",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Recorrido por el pueblo",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "fiestas"
-   ],
-   "precio": "",
-   "descripcion": "Recorrido del Olentzero y Mari Domingui con bailables en la plaza.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "c86d83c97c4f9050",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -489,24 +308,6 @@
    "precio": "No indicado",
    "descripcion": "Concierto navideño de la Banda de Música de Olite.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "ae333cf36eb68cc4",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Concierto de Navidad",
-   "inicio": "2026-12-26 19:45:00",
-   "fin": "2026-12-26 19:45:00",
-   "todoElDia": false,
-   "lugar": "Iglesia de San Pedro",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Concierto a cargo de la Banda de Música de Olite.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "72844a789ab16101",
@@ -545,24 +346,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "6b31b34dd599f3c5",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Novenica",
-   "inicio": "2026-12-28 11:00:00",
-   "fin": "2026-12-28 11:00:00",
-   "todoElDia": false,
-   "lugar": "Santa María",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Celebración de la Novenica.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "1d57d5ec59923191",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -597,24 +380,6 @@
    "precio": "No indicado",
    "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "5e83d22d0ab073fc",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Ronda de villancicos",
-   "inicio": "2026-12-28 17:00:00",
-   "fin": "2026-12-28 17:00:00",
-   "todoElDia": false,
-   "lugar": "Escuela de Música",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "",
-   "descripcion": "Música en la calle por la Escuela Municipal de Música.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "83c179492ae6adf4",
@@ -709,24 +474,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "04a4dc9949c7a8e3",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Proyección: Fotoberri tres décadas de historia",
-   "inicio": "2026-12-29 19:30:00",
-   "fin": "2026-12-29 19:30:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "cultura"
-   ],
-   "precio": "",
-   "descripcion": "Proyección sobre la historia de Olite.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "f7505a5d12e82a7b",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -743,24 +490,6 @@
    "precio": "Gratuito",
    "descripcion": "Actividad de ajedrez para niños a partir de 6 años.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "553a63c7512c6f33",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Tarde de ajedrez",
-   "inicio": "2026-12-30 17:00:00",
-   "fin": "2026-12-30 17:00:00",
-   "todoElDia": false,
-   "lugar": "No especificado",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Actividad organizada por la Asociación de Ajedrez de Olite.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "6b7a471601e49c27",
@@ -998,26 +727,6 @@
    "precio": "No indicado",
    "descripcion": "Cabalgata de Reyes con acompañamiento musical.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "d072e81cac039bf9",
-   "fuente": "D.O. Navarra",
-   "fuenteUrl": "https://navarrawine.com",
-   "titulo": "Ruta Syrah - Navargira",
-   "inicio": "2027-01-16 09:00:00",
-   "fin": "2027-01-16 09:00:00",
-   "todoElDia": false,
-   "lugar": "Salida desde Pamplona y Tafalla",
-   "pueblo": "tafalla",
-   "puebloNombre": "Tafalla",
-   "categorias": [
-    "musica",
-    "vino",
-    "naturaleza"
-   ],
-   "precio": "60 euros",
-   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
-   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
   }
  ]
 }

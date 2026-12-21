@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:df8fcc4a467f440c@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261222
 SUMMARY:Exposición: Esclavas del Siglo XXI
@@ -38,64 +38,21 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
-UID:c3c7229306a3891f@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Sorteo de cestas de Navidad
-LOCATION:Plaza Carlos III\, Olite-Erriberri
-DESCRIPTION:Sorteo de cestas de Navidad del C.D. Erriberri.\n\nPrecio: No 
- indicado\n\nFuente: Ayuntamiento de Olite (avisos). Comprueba fecha\, hor
- a y precio con el organizador.
-URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
- GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
- 304&single=true&output=csv
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
-UID:ce58d4e4ca8568d7@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;VALUE=DATE:20261220
+UID:0cb005b95a1345cb@agenda-oliteinfo
+DTSTAMP:20261221T063634Z
+DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270108
 SUMMARY:Navidad en Olite
 LOCATION:Olite\, Olite-Erriberri
-DESCRIPTION:Programación especial de Navidad en la localidad de Olite.\n\n
- Precio: No especificado\n\nFuente: Turismo de Navarra. Comprueba fecha\, 
- hora y precio con el organizador.
+DESCRIPTION:Actividades culturales y festivas con motivo de la Navidad en 
+ Olite.\n\nPrecio: No especificado\n\nFuente: Turismo de Navarra. Comprueb
+ a fecha\, hora y precio con el organizador.
 URL:https://www.visitnavarra.es/es/agenda
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
-UID:b1e14c39b7719ced@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261220T100500
-SUMMARY:Visita en euskera al castillo de Olite
-LOCATION:Puerta del palacio\, Olite-Erriberri
-DESCRIPTION:Visita guiada en euskera al castillo. Requiere contacto previo
-  con la organización.\n\nPrecio: No indicado\n\nFuente: Ayuntamiento de O
- lite (avisos). Comprueba fecha\, hora y precio con el organizador.
-URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
- GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
- 304&single=true&output=csv
-CATEGORIES:visitas,cultura
-END:VEVENT
-BEGIN:VEVENT
-UID:8211353c2a057e9d@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261220T190000
-SUMMARY:Festival de villancicos y jotas
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Festival a cargo de la Escuela de Jotas.\n\nPrecio: No indicad
- o\n\nFuente: Ayuntamiento de Olite (avisos). Comprueba fecha\, hora y pre
- cio con el organizador.
-URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
- GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
- 304&single=true&output=csv
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:b03a6abd9e8194dd@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261221T160000
 SUMMARY:Colocación de estrellas en memoria de víctimas
 LOCATION:Plaza Teobaldos\, Olite-Erriberri
@@ -108,20 +65,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
-UID:29fc54f4c4364a76@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261221T160000
-SUMMARY:Colocación de estrellas: recordatorio de víctimas
-LOCATION:Placeta\, Olite-Erriberri
-DESCRIPTION:Acto de recuerdo por feminicidios y violencia vicaria.\n\nFuen
- te: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con e
- l organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:d5684a64e77abac1@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261221T170000
 SUMMARY:Taller de manualidades navideñas
 LOCATION:La Fuente del Chorrón\, Olite-Erriberri
@@ -135,7 +80,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:df3689f7bd6e92e2@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261221T170000
 SUMMARY:Taller navideño: pino de madera
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -148,20 +93,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
-UID:38ee32acc1611667@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261221T170000
-SUMMARY:Taller navideño con Cristina Losarcos
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Taller creativo de temática navideña impartido por Cristina Lo
- sarcos.\n\nFuente: Olite.com.es (agenda de Olite). Comprueba fecha\, hora
-  y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:0b2a3d7c21980140@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261221T180000
 SUMMARY:Monólogo para adolescentes
 LOCATION:No indicado\, Olite-Erriberri
@@ -174,20 +107,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:teatro
 END:VEVENT
 BEGIN:VEVENT
-UID:727eba91aef1791c@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261221T180000
-SUMMARY:Monólogo adolescentes
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Espectáculo de monólogo dirigido al público adolescente.\n\nFu
- ente: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con
-  el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:teatro
-END:VEVENT
-BEGIN:VEVENT
 UID:002a530720892fdb@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261222T170000
 SUMMARY:Cine: Mascotas al rescate
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -201,7 +122,7 @@ CATEGORIES:cultura,infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:54c8ab6b4182796b@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261222T193000
 SUMMARY:Cine para adolescentes
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -214,19 +135,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
-UID:d442f1aea9014993@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261222T193000
-SUMMARY:Cine adolescentes
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Sesión de cine dirigida a adolescentes.\n\nFuente: Olite.com.e
- s (agenda de Olite). Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:cultura
-END:VEVENT
-BEGIN:VEVENT
 UID:d65d7a25a32b69fc@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261223T120000
 SUMMARY:Música en la calle: ronda de villancicos
 LOCATION:Salida desde Casa de Cultura\, Olite-Erriberri
@@ -239,20 +149,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
-UID:89fb8a4b593696c4@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261223T120000
-SUMMARY:Ronda de villancicos
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Música en la calle con la Escuela Municipal de Música Jesús Ga
- rcía Leoz.\n\nFuente: Olite.com.es (agenda de Olite). Comprueba fecha\, h
- ora y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:musica
-END:VEVENT
-BEGIN:VEVENT
 UID:6edda07b215698c1@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261223T173000
 SUMMARY:Cuentacuentos intercultural
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -266,7 +164,7 @@ CATEGORIES:infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:2e35dee237b8126c@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261223T180000
 DTEND;TZID=Europe/Madrid:20261223T200000
 SUMMARY:Tardeo navideño: masterclass de pintura
@@ -281,7 +179,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:3e91857d64ed5e94@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261223T180000
 DTEND;TZID=Europe/Madrid:20261223T200000
 SUMMARY:Masterclass de pintura con Alberto Chueca
@@ -295,20 +193,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
-UID:fd755fdb366d0698@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261223T180000
-SUMMARY:Taller de pintura con Alberto Chueca
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Taller artístico impartido por Alberto Chueca.\n\nFuente: Olit
- e.com.es (agenda de Olite). Comprueba fecha\, hora y precio con el organi
- zador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:02d3987e98e1c3d3@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 SUMMARY:Decoración de galletas navideñas
 LOCATION:No indicado\, Olite-Erriberri
@@ -322,7 +208,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:fd70e1e17b7a675f@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261224T130000
 SUMMARY:Poteo con dantzas populares
 LOCATION:Plaza Carlos III\, Olite-Erriberri
@@ -336,7 +222,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:88560885e177ce34@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261224T180000
 SUMMARY:Olentzero y Mari Domingi
 LOCATION:Recorrido por el pueblo\, Olite-Erriberri
@@ -349,20 +235,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:fiestas
 END:VEVENT
 BEGIN:VEVENT
-UID:2a1c3fec34973528@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261224T180000
-SUMMARY:Olentzero y Mari Domingui
-LOCATION:Recorrido por el pueblo\, Olite-Erriberri
-DESCRIPTION:Recorrido del Olentzero y Mari Domingui con bailables en la pl
- aza.\n\nFuente: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y 
- precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:fiestas
-END:VEVENT
-BEGIN:VEVENT
 UID:c86d83c97c4f9050@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261226T120000
 SUMMARY:Comparsa de Gigantes y Cabezudos
 LOCATION:Casco antiguo\, Olite-Erriberri
@@ -376,7 +250,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:593e821314ceacb4@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261226T194500
 SUMMARY:Concierto de Navidad de la Banda de Música
 LOCATION:Iglesia de San Pedro\, Olite-Erriberri
@@ -389,20 +263,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
-UID:ae333cf36eb68cc4@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261226T194500
-SUMMARY:Concierto de Navidad
-LOCATION:Iglesia de San Pedro\, Olite-Erriberri
-DESCRIPTION:Concierto a cargo de la Banda de Música de Olite.\n\nFuente: O
- lite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con el org
- anizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:musica
-END:VEVENT
-BEGIN:VEVENT
 UID:72844a789ab16101@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261227T180000
 SUMMARY:Espectáculo de magia
 LOCATION:No indicado\, Olite-Erriberri
@@ -416,7 +278,7 @@ CATEGORIES:teatro
 END:VEVENT
 BEGIN:VEVENT
 UID:83a0d79e9eecf231@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261227T193000
 SUMMARY:Concierto de Navidad de la Coral Olitense
 LOCATION:Iglesia de Santa María\, Olite-Erriberri
@@ -429,19 +291,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
-UID:6b31b34dd599f3c5@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261228T110000
-SUMMARY:Novenica
-LOCATION:Santa María\, Olite-Erriberri
-DESCRIPTION:Celebración de la Novenica.\n\nFuente: Olite.com.es (agenda de
-  Olite). Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:1d57d5ec59923191@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261228T120000
 SUMMARY:Novenica del Niño
 LOCATION:Iglesia de Santa María\, Olite-Erriberri
@@ -455,7 +306,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:4c28eb80d2784ba2@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261228T170000
 SUMMARY:Música en la calle: ronda de villancicos
 LOCATION:Salida desde Escuela de Música\, Olite-Erriberri
@@ -468,20 +319,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
-UID:5e83d22d0ab073fc@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261228T170000
-SUMMARY:Ronda de villancicos
-LOCATION:Escuela de Música\, Olite-Erriberri
-DESCRIPTION:Música en la calle por la Escuela Municipal de Música.\n\nFuen
- te: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio con e
- l organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:musica
-END:VEVENT
-BEGIN:VEVENT
 UID:83c179492ae6adf4@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261228T180000
 DTEND;TZID=Europe/Madrid:20261228T193000
 SUMMARY:Taller de pintura
@@ -496,7 +335,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:5d8ddb91f2b63eb8@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261228T180000
 DTEND;TZID=Europe/Madrid:20261228T193000
 SUMMARY:Taller de pintura con Alberto Chueca
@@ -511,7 +350,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:a7aadca51170bf88@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261229T163000
 DTEND;TZID=Europe/Madrid:20261229T180000
 SUMMARY:Taller de arenas de colores y marcapáginas
@@ -526,7 +365,7 @@ CATEGORIES:infantil,vida
 END:VEVENT
 BEGIN:VEVENT
 UID:435036bba426ee85@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261229T181500
 DTEND;TZID=Europe/Madrid:20261229T194500
 SUMMARY:Taller de calcetines y bolas de Navidad
@@ -541,7 +380,7 @@ CATEGORIES:infantil,vida
 END:VEVENT
 BEGIN:VEVENT
 UID:ec6189245a193928@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261229T193000
 SUMMARY:Proyección Fotoberri
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -554,19 +393,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
-UID:04a4dc9949c7a8e3@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261229T193000
-SUMMARY:Proyección: Fotoberri tres décadas de historia
-LOCATION:Casa de Cultura\, Olite-Erriberri
-DESCRIPTION:Proyección sobre la historia de Olite.\n\nFuente: Olite.com.es
-  (agenda de Olite). Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:cultura
-END:VEVENT
-BEGIN:VEVENT
 UID:f7505a5d12e82a7b@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261230T170000
 DTEND;TZID=Europe/Madrid:20261230T180000
 SUMMARY:Tarde de ajedrez infantil
@@ -580,20 +408,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:infantil
 END:VEVENT
 BEGIN:VEVENT
-UID:553a63c7512c6f33@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20261230T170000
-SUMMARY:Tarde de ajedrez
-LOCATION:No especificado\, Olite-Erriberri
-DESCRIPTION:Actividad organizada por la Asociación de Ajedrez de Olite.\n\
- nFuente: Olite.com.es (agenda de Olite). Comprueba fecha\, hora y precio 
- con el organizador.
-URL:https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php
-CATEGORIES:vida
-END:VEVENT
-BEGIN:VEVENT
 UID:6b7a471601e49c27@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261230T180000
 DTEND;TZID=Europe/Madrid:20261230T190000
 SUMMARY:Tardeo de ajedrez
@@ -608,7 +424,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:350a63d18bc03eca@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261230T190000
 SUMMARY:Taller de fotografía light painting
 LOCATION:Cofradía del Vino\, Olite-Erriberri
@@ -622,7 +438,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:fb906f27c0f8eb06@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261230T190000
 SUMMARY:Flekyss en concierto
 LOCATION:No indicado\, Olite-Erriberri
@@ -636,7 +452,7 @@ CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea2e35cc218debb@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:XIII San Silvestre
@@ -650,7 +466,7 @@ CATEGORIES:deporte
 END:VEVENT
 BEGIN:VEVENT
 UID:216c365a63b84aa1@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20261231T170000
 SUMMARY:XXXII Carrera de San Silvestre
 LOCATION:No indicado\, Olite-Erriberri
@@ -664,7 +480,7 @@ CATEGORIES:deporte
 END:VEVENT
 BEGIN:VEVENT
 UID:1a63d48b94780d3d@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270102T170000
 SUMMARY:Cine infantil: Como cabras
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -678,7 +494,7 @@ CATEGORIES:cultura,infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:06b6fedb64749ba5@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270103T170000
 SUMMARY:Música con Ízaro\, café y roscón
 LOCATION:Centro Cívico\, Olite-Erriberri
@@ -692,7 +508,7 @@ CATEGORIES:musica,vino
 END:VEVENT
 BEGIN:VEVENT
 UID:22254f6e172fe127@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270103T190000
 SUMMARY:Concierto de Cant'Arte
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -706,7 +522,7 @@ CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
 UID:ba49b39b3531caae@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270104T123000
 SUMMARY:Recogida de cartas del Paje Real
 LOCATION:Patio del Palacio Real\, Olite-Erriberri
@@ -720,7 +536,7 @@ CATEGORIES:infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:8c3d60e2c13bd8a0@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270104T163000
 DTEND;TZID=Europe/Madrid:20270104T180000
 SUMMARY:Taller de Lego
@@ -735,7 +551,7 @@ CATEGORIES:infantil,vida
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9d6be2d03c073d@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270104T181500
 DTEND;TZID=Europe/Madrid:20270104T194500
 SUMMARY:Taller de robótica
@@ -750,7 +566,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:4feb2759dc14c3be@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270105T120000
 SUMMARY:Visita de los pajes y recogida de cartas
 LOCATION:Parador\, Olite-Erriberri
@@ -764,7 +580,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:9844a26698c2e23f@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
+DTSTAMP:20261221T063634Z
 DTSTART;TZID=Europe/Madrid:20270105T190000
 SUMMARY:Cabalgata de los Reyes Magos
 LOCATION:Ayuntamiento\, Olite-Erriberri
@@ -775,19 +591,5 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
  GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
  304&single=true&output=csv
 CATEGORIES:fiestas
-END:VEVENT
-BEGIN:VEVENT
-UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261220T061127Z
-DTSTART;TZID=Europe/Madrid:20270116T090000
-SUMMARY:Ruta Syrah - Navargira
-LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
-DESCRIPTION:Ruta enoturística que incluye visitas guiadas\, paseo entre vi
- ñas\, comida local y cata con música en directo en la Ribera Baja.\n\nPre
- cio: 60 euros\n\nFuente: D.O. Navarra. Comprueba fecha\, hora y precio co
- n el organizador.
-URL:https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino
- -patrimonio-y-musica/
-CATEGORIES:musica,vino,naturaleza
 END:VEVENT
 END:VCALENDAR
