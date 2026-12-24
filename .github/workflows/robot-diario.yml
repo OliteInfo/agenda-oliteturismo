@@ -2,7 +2,7 @@ name: Robot diario de la agenda
 
 on:
   schedule:
-    - cron: '15 5 * * *'   # cada día hacia las 6:15 en invierno (7:15 en verano), hora de Navarra
+    - cron: '0 3 * * *'    # cada día hacia las 4:00 en invierno, hora de Navarra
   workflow_dispatch:
 
 permissions:
