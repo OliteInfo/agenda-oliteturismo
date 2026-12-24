@@ -111,3 +111,27 @@ export function sumarDias(textoFecha, dias) {
 export function claveDuplicado(ev) {
   return ev.inicio.slice(0, 10) + '|' + ev.pueblo + '|' + normalizar(ev.titulo).replace(/[^a-z0-9]/g, '').slice(0, 25);
 }
+
+/* ---------- Repetidos: el mismo acto contado con títulos distintos ---------- */
+const VACIAS = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'e', 'con', 'por', 'para', 'a', 'al', 'un', 'una', 'su', 'sus', 'o', 'u', 'que', 'taller', 'navidad', 'navideno', 'navidena', 'olite', 'erriberri']);
+function palabras(t) {
+  return new Set(normalizar(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)
+    .filter(w => w.length > 2 && !VACIAS.has(w)).map(w => w.replace(/(es|s)$/, '')));
+}
+function parecido(a, b) {
+  const A = palabras(a), B = palabras(b);
+  if (!A.size || !B.size) return normalizar(a) === normalizar(b) ? 1 : 0;
+  let comunes = 0;
+  for (const w of A) if (B.has(w)) comunes++;
+  return comunes / Math.min(A.size, B.size);
+}
+const minutos = ev => ev.todoElDia ? -1 : (+ev.inicio.slice(11, 13)) * 60 + (+ev.inicio.slice(14, 16));
+
+/** ¿Es el mismo acto? Mismo día y pueblo, y título parecido a la misma hora (o casi igual con menos de una hora de diferencia). */
+export function mismoEvento(a, b) {
+  if (a.inicio.slice(0, 10) !== b.inicio.slice(0, 10) || a.pueblo !== b.pueblo) return false;
+  const ma = minutos(a), mb = minutos(b), p = parecido(a.titulo, b.titulo);
+  if (ma === mb) return p >= 0.5;
+  if (ma >= 0 && mb >= 0 && Math.abs(ma - mb) <= 60) return p >= 0.8;
+  return false;
+}

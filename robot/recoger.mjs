@@ -20,7 +20,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import {
-  PUEBLOS, buscarPueblo, categoriasDe, limpiar, recortar, horaNavarra, sumarDias, claveDuplicado,
+  PUEBLOS, buscarPueblo, categoriasDe, limpiar, recortar, horaNavarra, sumarDias, claveDuplicado, mismoEvento,
 } from './comun.mjs';
 
 const DIAS_ADELANTE = 120;
@@ -471,7 +471,7 @@ function preparar(n, f, ahora, limite) {
     ev: {
       id: huella(f.nombre + '|' + n.id), fuente: f.nombre, fuenteUrl: f.url,
       titulo, inicio: n.inicio, fin, todoElDia: !!n.todoElDia,
-      lugar: limpiar(n.lugar), pueblo, puebloNombre: PUEBLOS[pueblo].nombre,
+      lugar: /^(no indicad|sin indicar|sin especificar|no especificad|desconocid|n\/a$|null$|-$)/i.test(limpiar(n.lugar)) ? '' : limpiar(n.lugar), pueblo, puebloNombre: PUEBLOS[pueblo].nombre,
       categorias: categoriasDe(titulo + ' ' + (n.descripcion || '')),
       precio: limpiar(n.precio), descripcion: recortar(limpiar(n.descripcion), 300),
       enlace: n.enlace || f.url,
@@ -553,7 +553,12 @@ for (const f of fuentes.filter(f => f.activa && TIPOS.includes(f.tipo))) {
     const r = preparar(n, f, ahora, limite);
     if (!r.ev) { motivos[r.motivo] = (motivos[r.motivo] || 0) + 1; continue; }
     const k = claveDuplicado(r.ev);
-    if (ya.has(k)) { motivos.repetido = (motivos.repetido || 0) + 1; continue; }
+    const previo = ya.has(k) ? true : eventos.find(e => mismoEvento(e, r.ev));
+    if (previo) {
+      // Si la versión que ya teníamos no dice dónde es y esta sí, se completa.
+      if (previo !== true && (!previo.lugar || previo.lugar === previo.puebloNombre) && r.ev.lugar && r.ev.lugar !== r.ev.puebloNombre) previo.lugar = r.ev.lugar;
+      motivos.repetido = (motivos.repetido || 0) + 1; continue;
+    }
     ya.add(k);
     eventos.push(r.ev);
     ok++;
