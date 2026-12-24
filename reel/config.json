@@ -4,5 +4,11 @@
   "hashtags": "#Olite #Erriberri #Navarra #ZonaMedia #NavarraMedia #QueHacerEnNavarra #PlanesEnNavarra #Oliteinfo",
   "publicarHistoria": true,
   "publicarReel": false,
-  "reelEnFeed": false
+  "reelEnFeed": false,
+  "diario": {
+    "desde": "2026-12-24",
+    "hasta": "2027-01-06",
+    "pueblo": "olite",
+    "maxEventos": 8
+  }
 }
