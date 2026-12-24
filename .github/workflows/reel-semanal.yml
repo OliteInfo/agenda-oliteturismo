@@ -1,9 +1,14 @@
-name: Historias para Instagram (lunes y viernes)
+name: Historias para Instagram
 
+# Cuándo sale la historia:
+#  - Lo ideal: un aviso externo (cron-job.org) la lanza cada día a las 8:55 en punto → sale hacia las 9:00.
+#  - De reserva: GitHub la lanza sola cada día a las 9:30 (suele llegar con retraso). Si la historia
+#    de ese día ya se publicó, no se repite.
+#  - Qué se publica lo decide reel/config.json: en temporada (Navidad) «Hoy en Olite» cada día;
+#    fuera de ella, «Esta semana en Olite» los lunes y «Este finde en Olite» los viernes.
 on:
   schedule:
-    - cron: '0 8 * * 1'    # lunes hacia las 9:00 (10:00 en verano): «Esta semana en Olite»
-    - cron: '0 8 * * 5'    # viernes hacia las 9:00 (10:00 en verano): «Este finde en Olite»
+    - cron: '30 8 * * *'   # reserva: cada día hacia las 9:30 en invierno (10:30 en verano), hora de Navarra
   workflow_dispatch:
     inputs:
       publicar:
@@ -11,9 +16,9 @@ on:
         type: boolean
         default: false
       tipo:
-        description: 'Qué vídeo hacer (automático: los lunes «semana», el resto de días «finde»)'
+        description: 'Qué vídeo hacer (automático: según la temporada y el día de la semana)'
         type: choice
-        options: [automatico, semana, finde]
+        options: [automatico, dia, semana, finde]
         default: automatico
 
 permissions:
@@ -54,22 +59,27 @@ jobs:
         id: reel
         env:
           TIPO: ${{ inputs.tipo != 'automatico' && inputs.tipo || '' }}
+          COMPROBAR_PUBLICADO: ${{ (github.event_name == 'schedule' || inputs.publicar) && 'true' || 'false' }}
         run: node reel/fabricar.mjs
 
-      - name: Guardar el reel
+      - name: Guardar el vídeo
+        if: steps.reel.outputs.hay_reel == 'true'
         run: |
           git config user.name "robot-agenda"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
-          git diff --cached --quiet || git commit -m "Reel semanal $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Historia $(date -u +%F)"
           git pull --rebase -X theirs
           git push
 
       - uses: actions/configure-pages@v5
+        if: steps.reel.outputs.hay_reel == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.reel.outputs.hay_reel == 'true'
         with:
           path: docs
       - name: Publicar la app y el vídeo
+        if: steps.reel.outputs.hay_reel == 'true'
         id: despliegue
         uses: actions/deploy-pages@v4
 
@@ -80,3 +90,12 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           URL_PUBLICA: ${{ steps.despliegue.outputs.page_url }}
         run: node reel/publicar.mjs
+
+      - name: Apuntar que la historia de hoy ya está publicada
+        if: steps.reel.outputs.hay_reel == 'true' && (github.event_name == 'schedule' || inputs.publicar)
+        run: |
+          node -e "const u=require('./docs/media/ultimo.json');require('fs').writeFileSync('docs/media/publicado.json',JSON.stringify({fecha:u.fecha,tipo:u.tipo,hora:new Date().toLocaleString('es-ES',{timeZone:'Europe/Madrid'})},null,2)+'\n')"
+          git add docs/media/publicado.json
+          git diff --cached --quiet || git commit -m "Historia publicada $(date -u +%F)"
+          git pull --rebase -X theirs
+          git push
