@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24 20:27:06",
- "total": 36,
+ "generado": "2026-12-25 04:41:16",
+ "total": 31,
  "eventos": [
   {
    "id": "a3e43b17ee47bc76",
@@ -18,24 +18,6 @@
    ],
    "precio": "Gratuito",
    "descripcion": "Exposición fotográfica abierta al público en el Bar Katixa.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "02d3987e98e1c3d3",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Decoración de galletas navideñas",
-   "inicio": "2026-12-24 11:00:00",
-   "fin": "2026-12-24 11:00:00",
-   "todoElDia": false,
-   "lugar": "Caseta antigua de la MSSB",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Taller de decoración de galletas de Navidad.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
@@ -57,78 +39,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "fd70e1e17b7a675f",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Poteo con dantzas populares",
-   "inicio": "2026-12-24 13:00:00",
-   "fin": "2026-12-24 13:00:00",
-   "todoElDia": false,
-   "lugar": "Plaza Carlos III",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Poteo amenizado por Txibiri dantza taldea.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "88560885e177ce34",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Olentzero y Mari Domingi",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Recorrido por el pueblo",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "fiestas"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Recorrido de Olentzero y Mari Domingi con bailables.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "9aab755ebb15b56b",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Recorrido de Olentzero y Maridomingi",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Recorrido por el pueblo",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "fiestas"
-   ],
-   "precio": "",
-   "descripcion": "Recorrido de Olentzero y Maridomingi con bailables en la plaza y regreso a la Casa de Cultura.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
-   "id": "908b7ab58bb28bc1",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Misa del Gallo",
-   "inicio": "2026-12-24 18:00:00",
-   "fin": "2026-12-24 18:00:00",
-   "todoElDia": false,
-   "lugar": "Las Clarisas",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "",
-   "descripcion": "Celebración de la Misa del Gallo en el convento de las Clarisas.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
-  },
-  {
    "id": "98d8a814f93b42fb",
    "fuente": "Olite.com.es (agenda de Olite)",
    "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
@@ -143,7 +53,7 @@
     "visitas"
    ],
    "precio": "",
-   "descripcion": "Celebración de la Misa de Navidad en la iglesia de San Pedro.",
+   "descripcion": "Celebración de la misa de Navidad en la iglesia de San Pedro.",
    "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
