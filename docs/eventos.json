@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25 04:41:16",
- "total": 31,
+ "generado": "2026-12-26 04:34:42",
+ "total": 30,
  "eventos": [
   {
    "id": "a3e43b17ee47bc76",
@@ -37,24 +37,6 @@
    "precio": "Gratuito",
    "descripcion": "El patio del colegio permanece abierto al público todos los días para uso recreativo.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "98d8a814f93b42fb",
-   "fuente": "Olite.com.es (agenda de Olite)",
-   "fuenteUrl": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php",
-   "titulo": "Misa de Navidad",
-   "inicio": "2026-12-25 12:30:00",
-   "fin": "2026-12-25 12:30:00",
-   "todoElDia": false,
-   "lugar": "Iglesia de San Pedro",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "visitas"
-   ],
-   "precio": "",
-   "descripcion": "Celebración de la misa de Navidad en la iglesia de San Pedro.",
-   "enlace": "https://www.olite.com.es/TURISMO/INFORMACION/Agenda.php"
   },
   {
    "id": "c86d83c97c4f9050",
@@ -119,7 +101,7 @@
    "inicio": "2026-12-27 18:00:00",
    "fin": "2026-12-27 18:00:00",
    "todoElDia": false,
-   "lugar": "",
+   "lugar": "Casa de Cultura",
    "pueblo": "olite",
    "puebloNombre": "Olite-Erriberri",
    "categorias": [
