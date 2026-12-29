@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28 04:48:11",
- "total": 24,
+ "generado": "2026-12-29 05:55:16",
+ "total": 21,
  "eventos": [
   {
    "id": "a3e43b17ee47bc76",
@@ -36,78 +36,6 @@
    ],
    "precio": "Gratuito",
    "descripcion": "El patio del colegio permanece abierto al público todos los días para uso recreativo.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "057ea23bc0767f3c",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Villancicos por las calles",
-   "inicio": "2026-12-28 00:00:00",
-   "fin": "2026-12-28 23:59:59",
-   "todoElDia": true,
-   "lugar": "Calles de Olite",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "Gratuito",
-   "descripcion": "La escuela de música sale a tocar villancicos por las calles de la localidad.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "1d57d5ec59923191",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Novenica del Niño",
-   "inicio": "2026-12-28 12:00:00",
-   "fin": "2026-12-28 12:00:00",
-   "todoElDia": false,
-   "lugar": "Iglesia de Santa María",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Inicio de la novenica del Niño.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "4c28eb80d2784ba2",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Música en la calle: ronda de villancicos",
-   "inicio": "2026-12-28 17:00:00",
-   "fin": "2026-12-28 17:00:00",
-   "todoElDia": false,
-   "lugar": "Salida desde Escuela de Música",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Ronda de villancicos por la Escuela Municipal de Música.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "83c179492ae6adf4",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Taller de pintura",
-   "inicio": "2026-12-28 18:00:00",
-   "fin": "2026-12-28 19:30:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "Gratuito",
-   "descripcion": "Taller de pintura para mayores de 8 años. Inscripción previa.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
@@ -438,6 +366,26 @@
    "precio": "No indicado",
    "descripcion": "Cabalgata de Reyes con acompañamiento musical.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "d072e81cac039bf9",
+   "fuente": "D.O. Navarra",
+   "fuenteUrl": "https://navarrawine.com",
+   "titulo": "Ruta Syrah - Navargira",
+   "inicio": "2027-01-16 09:00:00",
+   "fin": "2027-01-16 09:00:00",
+   "todoElDia": false,
+   "lugar": "Salida desde Pamplona y Tafalla",
+   "pueblo": "tafalla",
+   "puebloNombre": "Tafalla",
+   "categorias": [
+    "musica",
+    "vino",
+    "naturaleza"
+   ],
+   "precio": "60 euros",
+   "descripcion": "Ruta enoturística que incluye visitas guiadas, paseo entre viñas, comida local y cata con música en directo en la Ribera Baja.",
+   "enlace": "https://navarrawine.com/la-d-o-navarra-impulsa-navargira-rutas-de-vino-patrimonio-y-musica/"
   }
  ]
 }
