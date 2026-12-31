@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30 04:43:15",
- "total": 18,
+ "generado": "2026-12-31 04:42:16",
+ "total": 19,
  "eventos": [
   {
    "id": "a3e43b17ee47bc76",
@@ -39,78 +39,6 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
-   "id": "f7505a5d12e82a7b",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Tarde de ajedrez infantil",
-   "inicio": "2026-12-30 17:00:00",
-   "fin": "2026-12-30 18:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "infantil"
-   ],
-   "precio": "Gratuito",
-   "descripcion": "Actividad de ajedrez para niños a partir de 6 años.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "6b7a471601e49c27",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Tardeo de ajedrez",
-   "inicio": "2026-12-30 18:00:00",
-   "fin": "2026-12-30 19:00:00",
-   "todoElDia": false,
-   "lugar": "Casa de Cultura",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "Gratuito",
-   "descripcion": "Tardeo de ajedrez para todas las edades.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "350a63d18bc03eca",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Taller de fotografía light painting",
-   "inicio": "2026-12-30 19:00:00",
-   "fin": "2026-12-30 19:00:00",
-   "todoElDia": false,
-   "lugar": "Cofradía del Vino",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "vida"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Taller de técnica fotográfica light painting.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
-   "id": "fb906f27c0f8eb06",
-   "fuente": "Ayuntamiento de Olite (avisos)",
-   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
-   "titulo": "Flekyss en concierto",
-   "inicio": "2026-12-30 19:00:00",
-   "fin": "2026-12-30 19:00:00",
-   "todoElDia": false,
-   "lugar": "",
-   "pueblo": "olite",
-   "puebloNombre": "Olite-Erriberri",
-   "categorias": [
-    "musica"
-   ],
-   "precio": "No indicado",
-   "descripcion": "Concierto de Flekyss.",
-   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
-  },
-  {
    "id": "0ea2e35cc218debb",
    "fuente": "Ayuntamiento de Miranda de Arga",
    "fuenteUrl": "https://www.mirandadearga.es",
@@ -129,6 +57,24 @@
    "enlace": "https://www.mirandadearga.es"
   },
   {
+   "id": "6ccd6cb3432b12b7",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Novena en Santa María",
+   "inicio": "2026-12-31 12:00:00",
+   "fin": "2026-12-31 12:00:00",
+   "todoElDia": false,
+   "lugar": "Iglesia de Santa María",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "visitas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Celebración de la novena en la iglesia de Santa María.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
    "id": "216c365a63b84aa1",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -144,6 +90,42 @@
    ],
    "precio": "No indicado",
    "descripcion": "Carrera popular de fin de año.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "6468a3d11548fd6b",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Novena en San Pedro",
+   "inicio": "2027-01-01 12:30:00",
+   "fin": "2027-01-01 12:30:00",
+   "todoElDia": false,
+   "lugar": "Iglesia de San Pedro",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "visitas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Celebración de la novena en la iglesia de San Pedro.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "2d996d012740ab3e",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Novena en Santa María",
+   "inicio": "2027-01-02 12:00:00",
+   "fin": "2027-01-02 12:00:00",
+   "todoElDia": false,
+   "lugar": "Iglesia de Santa María",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "visitas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Celebración de la novena en la iglesia de Santa María.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
@@ -184,6 +166,24 @@
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
+   "id": "9d0368ec36fedd8b",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Novena en San Pedro",
+   "inicio": "2027-01-03 12:30:00",
+   "fin": "2027-01-03 12:30:00",
+   "todoElDia": false,
+   "lugar": "Iglesia de San Pedro",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "visitas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Celebración de la novena en la iglesia de San Pedro.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
    "id": "06b6fedb64749ba5",
    "fuente": "Ayuntamiento de Olite (avisos)",
    "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
@@ -218,6 +218,24 @@
    ],
    "precio": "No indicado",
    "descripcion": "Concierto del grupo Cant'Arte.",
+   "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
+  },
+  {
+   "id": "8a1838eb8b73cef4",
+   "fuente": "Ayuntamiento de Olite (avisos)",
+   "fuenteUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv",
+   "titulo": "Novena en Santa María",
+   "inicio": "2027-01-04 12:00:00",
+   "fin": "2027-01-04 12:00:00",
+   "todoElDia": false,
+   "lugar": "Iglesia de Santa María",
+   "pueblo": "olite",
+   "puebloNombre": "Olite-Erriberri",
+   "categorias": [
+    "visitas"
+   ],
+   "precio": "Gratuito",
+   "descripcion": "Celebración de la novena en la iglesia de Santa María.",
    "enlace": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJqGXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595304&single=true&output=csv"
   },
   {
