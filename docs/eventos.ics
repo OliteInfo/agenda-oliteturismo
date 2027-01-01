@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a3e43b17ee47bc76@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20270112
 SUMMARY:Exposición de fotos
@@ -39,7 +39,7 @@ CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
 UID:adec88880886c091@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 DTEND;TZID=Europe/Madrid:20270111T190000
 SUMMARY:Apertura del patio del colegio
@@ -53,50 +53,8 @@ URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
 CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
-UID:0ea2e35cc218debb@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:XIII San Silvestre
-LOCATION:Miranda de Arga
-DESCRIPTION:Carrera popular tradicional de fin de año celebrada en Miranda
-  de Arga. Inscripciones disponibles en la plataforma RockTheSport.\n\nPre
- cio: Consultar en web de inscripciones\n\nFuente: Ayuntamiento de Miranda
-  de Arga. Comprueba fecha\, hora y precio con el organizador.
-URL:https://www.mirandadearga.es
-CATEGORIES:deporte
-END:VEVENT
-BEGIN:VEVENT
-UID:6ccd6cb3432b12b7@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
-DTSTART;TZID=Europe/Madrid:20261231T120000
-SUMMARY:Novena en Santa María
-LOCATION:Iglesia de Santa María\, Olite-Erriberri
-DESCRIPTION:Celebración de la novena en la iglesia de Santa María.\n\nPrec
- io: Gratuito\n\nFuente: Ayuntamiento de Olite (avisos). Comprueba fecha\,
-  hora y precio con el organizador.
-URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
- GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
- 304&single=true&output=csv
-CATEGORIES:visitas
-END:VEVENT
-BEGIN:VEVENT
-UID:216c365a63b84aa1@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
-DTSTART;TZID=Europe/Madrid:20261231T170000
-SUMMARY:XXXII Carrera de San Silvestre
-LOCATION:Plaza Carlos III el Noble\, Olite-Erriberri
-DESCRIPTION:Carrera popular de fin de año.\n\nPrecio: No indicado\n\nFuent
- e: Ayuntamiento de Olite (avisos). Comprueba fecha\, hora y precio con el
-  organizador.
-URL:https://docs.google.com/spreadsheets/d/e/2PACX-1vTrXz7e81uBOCSmKeFiKJq
- GXxMndukNutq2yFqdXAe9lay891pf_l4VvrsB1rEwa1TydXX7Z0OBTIEK/pub?gid=1084595
- 304&single=true&output=csv
-CATEGORIES:deporte
-END:VEVENT
-BEGIN:VEVENT
 UID:6468a3d11548fd6b@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270101T123000
 SUMMARY:Novena en San Pedro
 LOCATION:Iglesia de San Pedro\, Olite-Erriberri
@@ -110,7 +68,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:2d996d012740ab3e@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270102T120000
 SUMMARY:Novena en Santa María
 LOCATION:Iglesia de Santa María\, Olite-Erriberri
@@ -124,7 +82,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:1a63d48b94780d3d@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270102T170000
 SUMMARY:Cine infantil: Como cabras
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -138,7 +96,7 @@ CATEGORIES:cultura,infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:553f46e97a58a9eb@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270102T170000
 SUMMARY:Cine: Mascotas al Rescate
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -152,7 +110,7 @@ CATEGORIES:cultura
 END:VEVENT
 BEGIN:VEVENT
 UID:9d0368ec36fedd8b@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270103T123000
 SUMMARY:Novena en San Pedro
 LOCATION:Iglesia de San Pedro\, Olite-Erriberri
@@ -166,7 +124,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:06b6fedb64749ba5@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270103T170000
 SUMMARY:Música con Ízaro\, café y roscón
 LOCATION:Centro Cívico\, Olite-Erriberri
@@ -180,7 +138,7 @@ CATEGORIES:musica,vino
 END:VEVENT
 BEGIN:VEVENT
 UID:22254f6e172fe127@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270103T190000
 SUMMARY:Concierto de Cant'Arte
 LOCATION:Casa de Cultura\, Olite-Erriberri
@@ -194,7 +152,7 @@ CATEGORIES:musica
 END:VEVENT
 BEGIN:VEVENT
 UID:8a1838eb8b73cef4@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270104T120000
 SUMMARY:Novena en Santa María
 LOCATION:Iglesia de Santa María\, Olite-Erriberri
@@ -208,7 +166,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:ba49b39b3531caae@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270104T123000
 SUMMARY:Recogida de cartas del Paje Real
 LOCATION:Patio del Palacio Real\, Olite-Erriberri
@@ -222,7 +180,7 @@ CATEGORIES:infantil
 END:VEVENT
 BEGIN:VEVENT
 UID:8c3d60e2c13bd8a0@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270104T163000
 DTEND;TZID=Europe/Madrid:20270104T180000
 SUMMARY:Taller de Lego
@@ -237,7 +195,7 @@ CATEGORIES:infantil,vida
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9d6be2d03c073d@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270104T181500
 DTEND;TZID=Europe/Madrid:20270104T194500
 SUMMARY:Taller de robótica
@@ -252,7 +210,7 @@ CATEGORIES:vida
 END:VEVENT
 BEGIN:VEVENT
 UID:4feb2759dc14c3be@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270105T120000
 SUMMARY:Visita de los pajes y recogida de cartas
 LOCATION:Parador\, Olite-Erriberri
@@ -266,7 +224,7 @@ CATEGORIES:visitas
 END:VEVENT
 BEGIN:VEVENT
 UID:9844a26698c2e23f@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270105T190000
 SUMMARY:Cabalgata de los Reyes Magos
 LOCATION:Ayuntamiento\, Olite-Erriberri
@@ -280,7 +238,7 @@ CATEGORIES:fiestas
 END:VEVENT
 BEGIN:VEVENT
 UID:d072e81cac039bf9@agenda-oliteinfo
-DTSTAMP:20261231T040516Z
+DTSTAMP:20270101T040938Z
 DTSTART;TZID=Europe/Madrid:20270116T090000
 SUMMARY:Ruta Syrah - Navargira
 LOCATION:Salida desde Pamplona y Tafalla\, Tafalla
