@@ -1,13 +1,13 @@
 # Informe del robot
 
-Última ejecución: 2027-01-01 04:46:37 (hora de Navarra)
+Última ejecución: 2027-01-02 04:37:32 (hora de Navarra)
 
 | Fuente | Tipo | Leídos | Publicados | Descartados | Nota |
 |---|---|---|---|---|---|
-| Ayuntamiento de Olite (avisos) | buzon | 95 | 15 | ya ha pasado: 76, repetido: 4 |  |
+| Ayuntamiento de Olite (avisos) | buzon | 95 | 14 | ya ha pasado: 77, repetido: 4 |  |
 | Ayuntamiento de Olite (olite.es) | texto | 4 | 0 | ya ha pasado: 4 |  |
 | Visita Navarra Media (agenda del Consorcio) | pagina | 0 | 0 | 0 | Sin eventos leídos |
-| Olite.com.es (agenda de Olite) | pagina | 12 | 0 | repetido: 8, demasiado lejano: 4 |  |
+| Olite.com.es (agenda de Olite) | pagina | 12 | 1 | repetido: 7, demasiado lejano: 4 |  |
 | Navarra Cultural Weekend | noticias | 203 | 0 | fuera de la merindad o sin pueblo claro: 194, ya ha pasado: 8, dato dudoso: 1 |  |
 | Red de Actividades de la Zona Media | pagina | 0 | 0 | 0 | Sin eventos leídos |
 | Consorcio Zona Media | noticias | 8 | 0 | fuera de la merindad o sin pueblo claro: 1, ya ha pasado: 7 |  |
@@ -29,6 +29,6 @@
 
 Total en la agenda: 16 eventos.
 
-Consultas a la IA en esta ejecución: 4 (modelo: gemini-2.5-flash-lite).
+Consultas a la IA en esta ejecución: 6 (modelo: gemini-2.5-flash-lite).
 
-Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2027-01-01)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2027-01-01))
+Fuentes no activas: Ayuntamiento de Ujué (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Santacara (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Caparroso (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Murillo el Fruto (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Pueyo (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Peralta (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Marcilla (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Olite (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Tafalla (La web no responde; se volverá a probar mañana (2027-01-02)); Ayuntamiento de Artajona (La web no responde; se volverá a probar mañana (2027-01-02))
